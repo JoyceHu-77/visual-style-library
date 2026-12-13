@@ -1,0 +1,401 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "recipe.schema.json",
+  "title": "Guanxiang · recipe v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "target": {
+      "enum": [
+        "image",
+        "video",
+        "web",
+        "app"
+      ]
+    },
+    "art": {
+      "enum": [
+        "",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17"
+      ]
+    },
+    "medium": {
+      "enum": [
+        "",
+        "I01",
+        "I02",
+        "I03",
+        "I04",
+        "I05",
+        "I06",
+        "I07",
+        "I08",
+        "I09",
+        "I10",
+        "I11",
+        "I12",
+        "I13",
+        "I14"
+      ]
+    },
+    "ui": {
+      "enum": [
+        "",
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06",
+        "U07",
+        "U08",
+        "U09",
+        "U10",
+        "U11",
+        "U12",
+        "U13",
+        "U14",
+        "U15"
+      ]
+    },
+    "video": {
+      "enum": [
+        "",
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19"
+      ]
+    },
+    "surface": {
+      "enum": [
+        "",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U07",
+        "U10",
+        "U12",
+        "U14",
+        "U15"
+      ]
+    },
+    "mood": {
+      "enum": [
+        "quiet",
+        "warm",
+        "alone",
+        "tense",
+        "soft",
+        "electric",
+        "dramatic"
+      ]
+    },
+    "motion": {
+      "enum": [
+        "",
+        "push",
+        "pull",
+        "left",
+        "right",
+        "hand",
+        "rise",
+        "race",
+        "lock"
+      ]
+    },
+    "ratio": {
+      "enum": [
+        "16:9",
+        "4:3",
+        "3:2",
+        "1:1",
+        "3:4",
+        "4:5",
+        "9:16"
+      ]
+    },
+    "frame": {
+      "enum": [
+        "diagonal",
+        "center",
+        "space",
+        "close"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "maxLength": 800
+    },
+    "subjectEn": {
+      "type": "string",
+      "maxLength": 800
+    }
+  },
+  "required": [
+    "version",
+    "target",
+    "art",
+    "medium",
+    "ui",
+    "video",
+    "surface",
+    "mood",
+    "motion",
+    "ratio",
+    "frame",
+    "subject",
+    "subjectEn"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "target": {
+            "const": "video"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "video": {
+            "enum": [
+              "V01",
+              "V02",
+              "V03",
+              "V04",
+              "V05",
+              "V06",
+              "V07",
+              "V08",
+              "V09",
+              "V10",
+              "V11",
+              "V12",
+              "V13",
+              "V14",
+              "V15",
+              "V16",
+              "V17",
+              "V18",
+              "V19"
+            ]
+          },
+          "motion": {
+            "enum": [
+              "push",
+              "pull",
+              "left",
+              "right",
+              "hand",
+              "rise",
+              "race",
+              "lock"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "motion": {
+            "const": ""
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "target": {
+            "enum": [
+              "web",
+              "app"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "ui": {
+            "enum": [
+              "U01",
+              "U02",
+              "U03",
+              "U04",
+              "U05",
+              "U06",
+              "U07",
+              "U08",
+              "U09",
+              "U10",
+              "U11",
+              "U12",
+              "U13",
+              "U14",
+              "U15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ui": {
+            "const": ""
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "surface": {
+            "const": ""
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U02"
+          },
+          "surface": {
+            "const": "U02"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U03"
+          },
+          "surface": {
+            "const": "U03"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U04"
+          },
+          "surface": {
+            "const": "U04"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U05"
+          },
+          "surface": {
+            "const": "U05"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U07"
+          },
+          "surface": {
+            "const": "U07"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U10"
+          },
+          "surface": {
+            "const": "U10"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U12"
+          },
+          "surface": {
+            "const": "U12"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U14"
+          },
+          "surface": {
+            "const": "U14"
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "properties": {
+          "ui": {
+            "const": "U15"
+          },
+          "surface": {
+            "const": "U15"
+          }
+        }
+      }
+    }
+  ]
+}

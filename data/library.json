@@ -1,0 +1,3771 @@
+{
+  "version": 1,
+  "moves": {
+    "push": [
+      "沿光轴缓慢前推",
+      "slow dolly in"
+    ],
+    "pull": [
+      "沿光轴缓慢拉远",
+      "slow dolly out"
+    ],
+    "left": [
+      "向左匀速横移",
+      "steady track left"
+    ],
+    "right": [
+      "向右匀速横移",
+      "steady track right"
+    ],
+    "hand": [
+      "肩扛缓步向前",
+      "slow handheld advance"
+    ],
+    "rise": [
+      "垂直缓升",
+      "slow vertical rise"
+    ],
+    "race": [
+      "向右快速跟拍",
+      "fast lateral tracking right"
+    ],
+    "lock": [
+      "固定机位，速度为零",
+      "locked camera, zero travel"
+    ]
+  },
+  "moods": {
+    "quiet": [
+      "静谧",
+      "柔和漫射，冷蓝阴影",
+      "tranquil, soft diffusion with cool blue shadows"
+    ],
+    "warm": [
+      "怀旧",
+      "蜂蜜色夕光，杏色高光与紫灰暗部",
+      "nostalgic honey sunset, apricot light and lavender shadows"
+    ],
+    "alone": [
+      "孤寂",
+      "大面积白雾，远景消隐",
+      "solitary, pale fog dissolves the distance"
+    ],
+    "tense": [
+      "紧张",
+      "冷暗压低，朱红强光划破阴影",
+      "tense, compressed darks cut by scarlet light"
+    ],
+    "soft": [
+      "轻盈",
+      "柔和光影，薄粉色反光",
+      "airy soft light with blush reflections"
+    ],
+    "electric": [
+      "电气",
+      "深蓝夜色，青紫轮廓光",
+      "electric midnight blues and cyan-violet rim light"
+    ],
+    "dramatic": [
+      "戏剧",
+      "电影光影，暗部中透出一束金光",
+      "cinematic contrast with a shaft of gold"
+    ]
+  },
+  "frames": {
+    "diagonal": [
+      "对角线",
+      "斜向引导，焦点在右侧三分线",
+      "diagonal lead toward the right third"
+    ],
+    "center": [
+      "中央对称",
+      "主形置中，左右配重",
+      "central focus with balanced sides"
+    ],
+    "space": [
+      "上方留白",
+      "压低主体，上方留出一半空间",
+      "lower the subject, leave half the image open above"
+    ],
+    "close": [
+      "近景裁切",
+      "放大前景，局部延伸出画",
+      "tight crop, foreground extending beyond frame"
+    ]
+  },
+  "presets": [
+    {
+      "name": "雨桥 · 静谧",
+      "recipe": {
+        "version": 1,
+        "target": "image",
+        "art": "A01",
+        "medium": "I02",
+        "mood": "quiet",
+        "frame": "diagonal",
+        "ratio": "3:4",
+        "video": "",
+        "motion": "",
+        "ui": "",
+        "surface": "",
+        "subject": "细雨河口，木拱桥从左下斜跨河面，靛蓝远岸有松树与低屋，桥上一人撑一把朱红伞，向右走。上方留白，无文字和印章",
+        "subjectEn": "Rain over an estuary, a timber arch bridge from lower left toward the right, pines and roofs on a distant indigo bank. One walker heading right under a single vermilion umbrella. Open sky, no lettering or seals"
+      }
+    },
+    {
+      "name": "雨桥 · 怀旧",
+      "recipe": {
+        "version": 1,
+        "target": "image",
+        "art": "A02",
+        "medium": "I04",
+        "mood": "warm",
+        "frame": "diagonal",
+        "ratio": "3:4",
+        "video": "",
+        "motion": "",
+        "ui": "",
+        "surface": "",
+        "subject": "夏雨初歇，木拱桥斜跨河面，远岸松林与屋顶，桥上一人撑一把朱红伞向右走，夕阳碎光洒在水上，无字",
+        "subjectEn": "After a summer shower, a diagonal timber arch bridge, distant pines and rooftops, one walker going right under a vermilion umbrella. Broken sunset reflections, no text"
+      }
+    },
+    {
+      "name": "雨桥 · 孤寂",
+      "recipe": {
+        "version": 1,
+        "target": "image",
+        "art": "A03",
+        "medium": "I06",
+        "mood": "alone",
+        "frame": "diagonal",
+        "ratio": "3:4",
+        "video": "",
+        "motion": "",
+        "ui": "",
+        "surface": "",
+        "subject": "木桥斜跨雾中河面，远岸松屋隐现，桥上一人撑伞右行。仅伞为朱红色，余处黑白，大片空白，无字",
+        "subjectEn": "A diagonal wooden bridge in mist with faint distant pines and roofs. A lone walker heads right. Only the vermilion umbrella in color, all else monochrome. Vast blank space, no lettering"
+      }
+    },
+    {
+      "name": "Still. · 静读",
+      "recipe": {
+        "version": 1,
+        "target": "web",
+        "art": "A03",
+        "medium": "I06",
+        "mood": "quiet",
+        "frame": "diagonal",
+        "ratio": "16:9",
+        "video": "",
+        "motion": "",
+        "ui": "U01",
+        "surface": "U02",
+        "subject": "冥想阅读站 Still.，左栏大字标、细横线、朱红圆点和阅读箭头，右侧水墨群峰与小舟，留白充足",
+        "subjectEn": "Still. meditation reading site with a large left logotype, hairline, vermilion dot and reading arrow, misty peaks and a tiny boat at right, generous space"
+      }
+    },
+    {
+      "name": "ORBIT · 轨道",
+      "recipe": {
+        "version": 1,
+        "target": "video",
+        "art": "",
+        "medium": "I10",
+        "mood": "soft",
+        "frame": "diagonal",
+        "ratio": "16:9",
+        "video": "V19",
+        "motion": "lock",
+        "ui": "U08",
+        "surface": "",
+        "subject": "ORBIT 科普片，古典雕像侧面与钴蓝纸片，金黄圆形弹入，卫星沿虚线纸片轨道运行，在标题旁停稳",
+        "subjectEn": "ORBIT science short, a classical bust cutout and cobalt scraps. A yellow disk pops in, a satellite follows a dotted paper orbit and eases to rest by the title"
+      }
+    },
+    {
+      "name": "花岸 · 暮帆",
+      "recipe": {
+        "version": 1,
+        "target": "video",
+        "art": "A02",
+        "medium": "I04",
+        "mood": "warm",
+        "frame": "diagonal",
+        "ratio": "16:9",
+        "video": "V04",
+        "motion": "right",
+        "ui": "",
+        "surface": "",
+        "subject": "旅行短片，黄昏湖面，近处花枝掠过画边露出远方白帆，金色波光轻颤，微风吹动花瓣",
+        "subjectEn": "Travel film at dusk, flowering branches at the edge reveal a white sail on a lake, golden ripples shimmer, petals stir in the breeze"
+      }
+    },
+    {
+      "name": "DAY 07 · 生长",
+      "recipe": {
+        "version": 1,
+        "target": "app",
+        "art": "",
+        "medium": "I07",
+        "mood": "soft",
+        "frame": "center",
+        "ratio": "9:16",
+        "video": "",
+        "motion": "",
+        "ui": "U11",
+        "surface": "",
+        "subject": "复古电子习惯打卡 DAY 07，浮空花盆嫩芽、爱心与七段进度。按亮绿勾后芽长一格，连签数字递增",
+        "subjectEn": "DAY 07 retro electronic habit tracker with a sprout in a floating pot, hearts and seven segments. A lime check grows the sprout one step and increments the streak"
+      }
+    },
+    {
+      "name": "PULSE · 声场",
+      "recipe": {
+        "version": 1,
+        "target": "app",
+        "art": "",
+        "medium": "",
+        "mood": "electric",
+        "frame": "center",
+        "ratio": "9:16",
+        "video": "V14",
+        "motion": "",
+        "ui": "U10",
+        "surface": "",
+        "subject": "PULSE 音乐播放器，青紫线框声波随节拍起伏，粉色进度点，底部白色圆形暂停键，暂停时波形静止",
+        "subjectEn": "PULSE music player, cyan and magenta wire waves moving with the beat, pink playhead, round white pause at bottom that freezes the waves"
+      }
+    },
+    {
+      "name": "LIMEN · 门",
+      "recipe": {
+        "version": 1,
+        "target": "image",
+        "art": "A15",
+        "medium": "I03",
+        "mood": "dramatic",
+        "frame": "center",
+        "ratio": "4:5",
+        "video": "",
+        "motion": "",
+        "ui": "U02",
+        "surface": "",
+        "subject": "品牌海报，无边海面立一道门，满月悬在门上，暖光映向前景。底部仅排一行小号宽字距 LIMEN",
+        "subjectEn": "Brand poster, one doorway on an endless sea, full moon overhead, warm light spilling toward camera. Only a tiny widely tracked LIMEN at the foot"
+      }
+    }
+  ],
+  "styles": [
+    {
+      "id": "A01",
+      "category": "A",
+      "name": "浮世绘",
+      "en": "Ukiyo-e",
+      "keywords": [
+        "江户",
+        "木版画",
+        "葛饰北斋",
+        "神奈川冲浪里",
+        "歌川广重",
+        "日本",
+        "和风",
+        "woodblock"
+      ],
+      "mood": "静谧",
+      "usage": "海报、旅行封面",
+      "features": "靛蓝色面，墨线套印，浪尖化作钩爪",
+      "composition": "前景斜切远景，压低地平线",
+      "light": "平光，木纹隐透，天际薄晕",
+      "palette": [
+        "#182F4C",
+        "#37618A",
+        "#88A7BC",
+        "#D5CCAE",
+        "#F7EED8"
+      ],
+      "reference": {
+        "title": "Katsushika Hokusai · Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) · The Met, JP1847",
+        "url": "https://www.metmuseum.org/art/collection/search/45434"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A01.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/as/original/DP130155.jpg"
+      },
+      "positive": {
+        "zh": "浮世绘，靛蓝色面，墨线套印，浪尖化作钩爪，前景斜切远景，压低地平线，平光，木纹隐透，天际薄晕",
+        "en": "Ukiyo-e, hooked silhouettes in indigo blocks, keyed ink contours, a diagonal foreground against a low horizon, flat light and faint wood grain"
+      },
+      "avoid": {
+        "zh": "立体渲染、金属反光",
+        "en": "volumetric rendering or metallic shine"
+      },
+      "blend": {
+        "zh": "靛蓝与纸白大色面，以墨线套印定形，边缘有木版肌理",
+        "en": "indigo and paper-white shapes keyed with ink contours, faint wood grain at the edges"
+      }
+    },
+    {
+      "id": "A02",
+      "category": "A",
+      "name": "印象派",
+      "en": "Impressionism",
+      "keywords": [
+        "马奈",
+        "莫奈",
+        "雷诺阿",
+        "户外",
+        "油画",
+        "光斑",
+        "plein-air"
+      ],
+      "mood": "轻盈",
+      "usage": "午后花园、城市散步",
+      "features": "短促并置的补色笔触，阴影有色温",
+      "composition": "截取日常一隅，散点分布",
+      "light": "逆光穿过树荫，边缘融进空气",
+      "palette": [
+        "#394E46",
+        "#719064",
+        "#A4BEBF",
+        "#E1BD72",
+        "#F9E4C9"
+      ],
+      "reference": {
+        "title": "Claude Monet · Water Lilies (Agapanthus) · Cleveland Museum of Art, 1960.81",
+        "url": "https://www.clevelandart.org/art/1960.81"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A02.webp",
+        "license": "CC0",
+        "source": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg"
+      },
+      "positive": {
+        "zh": "印象派，短促并置的补色笔触，阴影有色温，截取日常一隅，散点分布，逆光穿过树荫，边缘融进空气",
+        "en": "Impressionism, broken complementary dabs across a casually cropped view, colored shadows, backlit edges dissolving in air"
+      },
+      "avoid": {
+        "zh": "勾死轮廓、纯黑阴影",
+        "en": "hard outlines and pure black shadows"
+      },
+      "blend": {
+        "zh": "并置短促补色笔触，阴影有色温，边缘融入空气",
+        "en": "adjacent broken dabs of complementary color, tinted shadows and atmospheric edges"
+      }
+    },
+    {
+      "id": "A03",
+      "category": "A",
+      "name": "水墨山水",
+      "en": "Ink Landscape",
+      "keywords": [
+        "文人画",
+        "水墨",
+        "国画",
+        "留白",
+        "山水画",
+        "Chinese",
+        "shanshui",
+        "倪瓒"
+      ],
+      "mood": "孤寂",
+      "usage": "诗集、茶席背景",
+      "features": "近树浓墨，山石折带皴，远山淡染",
+      "composition": "一河两岸，以空白分隔景深",
+      "light": "雾光漫散，干笔露纸",
+      "palette": [
+        "#222526",
+        "#535750",
+        "#8F9186",
+        "#C7C3B6",
+        "#EEE9DA"
+      ],
+      "reference": {
+        "title": "Qi Zhijia · Landscape after Ni Zan · The Met, 63.24",
+        "url": "https://www.metmuseum.org/art/collection/search/36088"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A03.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/as/original/DP-37443-002.jpg"
+      },
+      "positive": {
+        "zh": "水墨山水，近树浓墨，山石折带皴，远山淡染，一河两岸，以空白分隔景深，雾光漫散，干笔露纸",
+        "en": "Ink Landscape, angular rock strokes, dark near trees and pale distant ridges across an empty river, diffuse mist and dry ink on paper"
+      },
+      "avoid": {
+        "zh": "满铺纹样、高饱和背景",
+        "en": "crowded ornament or saturated backgrounds"
+      },
+      "blend": {
+        "zh": "近实远虚，折带皴与淡墨递进，以留白表达空间",
+        "en": "angular dry strokes dissolving into pale washes, negative space for depth"
+      }
+    },
+    {
+      "id": "A04",
+      "category": "A",
+      "name": "工笔花鸟",
+      "en": "Gongbi",
+      "keywords": [
+        "宋徽宗",
+        "双钩",
+        "重彩",
+        "竹雀图",
+        "国画",
+        "silk",
+        "birds"
+      ],
+      "mood": "静谧",
+      "usage": "花鸟图谱、包装",
+      "features": "细线双钩叶脉，羽毛逐丝分染",
+      "composition": "折枝斜入，主次相顾",
+      "light": "均匀散光，淡彩层叠透绢底",
+      "palette": [
+        "#313D31",
+        "#78805C",
+        "#B4A371",
+        "#D5BD91",
+        "#ECE1BF"
+      ],
+      "reference": {
+        "title": "Emperor Huizong · Finches and bamboo · The Met, 1981.278",
+        "url": "https://www.metmuseum.org/art/collection/search/39936"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A04.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/as/original/DP151504_CRD.jpg"
+      },
+      "positive": {
+        "zh": "工笔花鸟，细线双钩叶脉，羽毛逐丝分染，折枝斜入，主次相顾，均匀散光，淡彩层叠透绢底",
+        "en": "Gongbi, hairline contours, individually washed feathers and veins, an oblique branch, even light through tinted silk"
+      },
+      "avoid": {
+        "zh": "粗笔泼墨、强硬投影",
+        "en": "splashy marks or hard shadows"
+      },
+      "blend": {
+        "zh": "细线双钩轮廓，按结构逐层分染，淡彩透出绢底",
+        "en": "hairline double contours and graduated local tints on translucent silk"
+      }
+    },
+    {
+      "id": "A05",
+      "category": "A",
+      "name": "后印象派",
+      "en": "Post-Impressionism",
+      "keywords": [
+        "梵高",
+        "柏树",
+        "麦田",
+        "厚涂",
+        "表现油画",
+        "Van",
+        "Gogh"
+      ],
+      "mood": "热烈",
+      "usage": "自然风景、音乐封面",
+      "features": "卷曲长笔沿物体生长，蓝黄对照",
+      "composition": "高耸主体切断水平色带",
+      "light": "阳光炽烈，油彩堆出浮脊",
+      "palette": [
+        "#163B45",
+        "#427D86",
+        "#8FB1C7",
+        "#D9AC3F",
+        "#FAE39B"
+      ],
+      "reference": {
+        "title": "Vincent van Gogh · Wheat Field with Cypresses · The Met, 1993.132",
+        "url": "https://www.metmuseum.org/art/collection/search/436535"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A05.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg"
+      },
+      "positive": {
+        "zh": "后印象派，卷曲长笔沿物体生长，蓝黄对照，高耸主体切断水平色带，阳光炽烈，油彩堆出浮脊",
+        "en": "Post-Impressionism, long curling strokes following form, a vertical accent across horizontal bands, radiant blue and gold impasto"
+      },
+      "avoid": {
+        "zh": "光滑渐层、失焦",
+        "en": "airbrushed gradients and defocus"
+      },
+      "blend": {
+        "zh": "长笔随形卷曲，蓝黄互衬，油彩堆出浮脊",
+        "en": "long curling marks follow form, blue against yellow, ridged impasto"
+      }
+    },
+    {
+      "id": "A06",
+      "category": "A",
+      "name": "文艺复兴",
+      "en": "Renaissance",
+      "keywords": [
+        "勃鲁盖尔",
+        "透视",
+        "古典",
+        "油画",
+        "收割者",
+        "Bruegel"
+      ],
+      "mood": "庄重",
+      "usage": "叙事长图、历史场景",
+      "features": "人体比例扎实，远物冷而浅",
+      "composition": "高视点俯瞰，近中远三层串起群像",
+      "light": "侧光塑形，薄油罩染",
+      "palette": [
+        "#443526",
+        "#737442",
+        "#B38C40",
+        "#E4BF65",
+        "#D7D8BD"
+      ],
+      "reference": {
+        "title": "Pieter Bruegel the Elder · The Harvesters · The Met, 19.164",
+        "url": "https://www.metmuseum.org/art/collection/search/435809"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A06.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg"
+      },
+      "positive": {
+        "zh": "文艺复兴，人体比例扎实，远物冷而浅，高视点俯瞰，近中远三层串起群像，侧光塑形，薄油罩染",
+        "en": "Renaissance, grounded figures across three receding planes from a high viewpoint, cool aerial depth and side-lit glazes"
+      },
+      "avoid": {
+        "zh": "广角畸变、散乱消失点",
+        "en": "fisheye distortion or inconsistent vanishing points"
+      },
+      "blend": {
+        "zh": "准确比例与空间透视，远处色冷，薄油罩染",
+        "en": "measured proportions, coherent perspective, cool distance and thin glazes"
+      }
+    },
+    {
+      "id": "A07",
+      "category": "A",
+      "name": "巴洛克",
+      "en": "Baroque",
+      "keywords": [
+        "卡拉瓦乔",
+        "明暗对比",
+        "戏剧",
+        "肖像",
+        "chiaroscuro"
+      ],
+      "mood": "紧张",
+      "usage": "剧场海报、人物肖像",
+      "features": "人物从深暗背景跃出，褶皱富于重量",
+      "composition": "交错手势汇聚主角，近景裁切",
+      "light": "单侧硬光刻出亮面和深影",
+      "palette": [
+        "#201811",
+        "#543324",
+        "#963E2F",
+        "#CC9266",
+        "#EAD8B6"
+      ],
+      "reference": {
+        "title": "Caravaggio (Michelangelo Merisi) · The Musicians · The Met, 52.81",
+        "url": "https://www.metmuseum.org/art/collection/search/435844"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A07.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP-687-001.jpg"
+      },
+      "positive": {
+        "zh": "巴洛克，人物从深暗背景跃出，褶皱富于重量，交错手势汇聚主角，近景裁切，单侧硬光刻出亮面和深影",
+        "en": "Baroque, interlocking gestures cropped close, weighted folds emerging from darkness under a single raking beam"
+      },
+      "avoid": {
+        "zh": "无影棚光、多重主光",
+        "en": "shadowless fill or competing key lights"
+      },
+      "blend": {
+        "zh": "明暗强烈对照，强调体积、动作与重量",
+        "en": "strong chiaroscuro, emphasize volume, gesture and weight"
+      }
+    },
+    {
+      "id": "A08",
+      "category": "A",
+      "name": "立体主义",
+      "en": "Cubism",
+      "keywords": [
+        "毕加索",
+        "布拉克",
+        "几何",
+        "多视角",
+        "Picasso",
+        "Braque"
+      ],
+      "mood": "理性",
+      "usage": "封套、实验静物",
+      "features": "拆解形体，多个视点共享切面",
+      "composition": "折叠前后层次，斜轴穿插",
+      "light": "灰褐色阶，平面交界硬朗",
+      "palette": [
+        "#262923",
+        "#695C46",
+        "#9E845B",
+        "#C9AC77",
+        "#E9DEC0"
+      ],
+      "reference": {
+        "title": "Pablo Picasso · Still Life with a Bottle of Rum · The Met, 1999.363.63",
+        "url": "https://www.metmuseum.org/art/collection/search/490018"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/A08.webp"
+      },
+      "positive": {
+        "zh": "立体主义，拆解形体，多个视点共享切面，折叠前后层次，斜轴穿插，灰褐色阶，平面交界硬朗",
+        "en": "Cubism, fracture forms into interlocking views on oblique axes, flatten depth into crisp ochre and umber facets"
+      },
+      "avoid": {
+        "zh": "单点透视、圆润高光",
+        "en": "single-point realism or glossy curves"
+      },
+      "blend": {
+        "zh": "分解形体，以多视点重叠棱角切面，折叠纵深",
+        "en": "fracture forms into angular facets from simultaneous viewpoints and collapse depth"
+      }
+    },
+    {
+      "id": "A09",
+      "category": "A",
+      "name": "象征主义",
+      "en": "Symbolism",
+      "keywords": [
+        "莫罗",
+        "神话",
+        "梦境",
+        "Moreau"
+      ],
+      "mood": "神秘",
+      "usage": "寓言插画、奇幻设定",
+      "features": "珠宝色细节，物象暗示隐喻",
+      "composition": "相对凝视的双主体框入峭壁",
+      "light": "幽暗环境点出冷光，细密釉感",
+      "palette": [
+        "#202C2E",
+        "#536353",
+        "#956348",
+        "#C5A567",
+        "#E9D5B5"
+      ],
+      "reference": {
+        "title": "Gustave Moreau · Oedipus and the Sphinx · The Met, 21.134.1",
+        "url": "https://www.metmuseum.org/art/collection/search/437153"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A09.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP-14201-023.jpg"
+      },
+      "positive": {
+        "zh": "象征主义，珠宝色细节，物象暗示隐喻，相对凝视的双主体框入峭壁，幽暗环境点出冷光，细密釉感",
+        "en": "Symbolism, opposing profiles between cliffs, allegorical objects picked out in cold glints and jewel glazes"
+      },
+      "avoid": {
+        "zh": "现代标牌、平均照明",
+        "en": "modern signage and even lighting"
+      },
+      "blend": {
+        "zh": "以细密珠宝色与隐喻细节暗示内心",
+        "en": "jewel-like glazes and symbolic detail suggest an inner state"
+      }
+    },
+    {
+      "id": "A10",
+      "category": "A",
+      "name": "新古典主义",
+      "en": "Neoclassicism",
+      "keywords": [
+        "大卫",
+        "苏格拉底",
+        "古希腊",
+        "罗马",
+        "David"
+      ],
+      "mood": "庄重",
+      "usage": "历史叙事、纪念海报",
+      "features": "清晰剪影，姿态雕塑般凝固",
+      "composition": "梁柱分隔群像，横向浮雕排列",
+      "light": "冷侧光掠过石墙和布褶",
+      "palette": [
+        "#302D2D",
+        "#725443",
+        "#99382B",
+        "#A2ABAC",
+        "#E9E3D4"
+      ],
+      "reference": {
+        "title": "Jacques Louis David · The Death of Socrates · The Met, 31.45",
+        "url": "https://www.metmuseum.org/art/collection/search/436105"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A10.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg"
+      },
+      "positive": {
+        "zh": "新古典主义，清晰剪影，姿态雕塑般凝固，梁柱分隔群像，横向浮雕排列，冷侧光掠过石墙和布褶",
+        "en": "Neoclassicism, sculptural poses in a frieze between columns, clear contours in cool light across stone and fabric"
+      },
+      "avoid": {
+        "zh": "随意裁头、散漫笔触",
+        "en": "casual crops and loose marks"
+      },
+      "blend": {
+        "zh": "雕塑般准确的轮廓，体块稳定，秩序清晰",
+        "en": "sculptural contours, stable masses and ordered planes"
+      }
+    },
+    {
+      "id": "A11",
+      "category": "A",
+      "name": "洛可可",
+      "en": "Rococo",
+      "keywords": [
+        "弗拉戈纳尔",
+        "情书",
+        "沙龙",
+        "法式",
+        "rocaille"
+      ],
+      "mood": "轻盈",
+      "usage": "香氛、轻喜剧海报",
+      "features": "轻盈花饰，丝绸与卷曲线条呼应",
+      "composition": "不对称 S 曲线围出私密空间",
+      "light": "奶油色柔光，细碎高光闪动",
+      "palette": [
+        "#674739",
+        "#957755",
+        "#BDAA89",
+        "#E5B6A3",
+        "#FAF0D9"
+      ],
+      "reference": {
+        "title": "Jean Honoré Fragonard · The Love Letter · The Met, 49.7.49",
+        "url": "https://www.metmuseum.org/art/collection/search/436322"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A11.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP-1014-001.jpg"
+      },
+      "positive": {
+        "zh": "洛可可，轻盈花饰，丝绸与卷曲线条呼应，不对称 S 曲线围出私密空间，奶油色柔光，细碎高光闪动",
+        "en": "Rococo, curling ornaments around an intimate asymmetric S curve, fluttering silk under creamy light"
+      },
+      "avoid": {
+        "zh": "沉重黑边、刚硬秩序",
+        "en": "thick black borders or rigid symmetry"
+      },
+      "blend": {
+        "zh": "S 形卷曲细节，丝绸般流动的亮部",
+        "en": "S-shaped flourishes and fluttering silken highlights"
+      }
+    },
+    {
+      "id": "A12",
+      "category": "A",
+      "name": "表现主义",
+      "en": "Expressionism",
+      "keywords": [
+        "席勒",
+        "扭曲",
+        "焦虑",
+        "肖像",
+        "Schiele"
+      ],
+      "mood": "焦虑",
+      "usage": "独立电影、心理叙事",
+      "features": "躯体拉长，轮廓断裂，色彩主观",
+      "composition": "偏心主体，空处形成压迫",
+      "light": "赭红与青灰相撞，纸面干涩",
+      "palette": [
+        "#282D2D",
+        "#754834",
+        "#B5683F",
+        "#B7B693",
+        "#E3D7BA"
+      ],
+      "reference": {
+        "title": "Egon Schiele · Self-Portrait · The Met, 1984.433.298ab",
+        "url": "https://www.metmuseum.org/art/collection/search/483438"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A12.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ma/original/DP279450.jpg"
+      },
+      "positive": {
+        "zh": "表现主义，躯体拉长，轮廓断裂，色彩主观，偏心主体，空处形成压迫，赭红与青灰相撞，纸面干涩",
+        "en": "Expressionism, elongated forms with broken outlines off center, tense empty space, dry ochre against cold gray on paper"
+      },
+      "avoid": {
+        "zh": "美颜磨皮、自然主义光色",
+        "en": "beauty retouching and neutral color"
+      },
+      "blend": {
+        "zh": "拉长局部并断开轮廓，以主观色强化情绪",
+        "en": "elongated details, broken contours and expressive local colors"
+      }
+    },
+    {
+      "id": "A13",
+      "category": "A",
+      "name": "现实主义",
+      "en": "Realism",
+      "keywords": [
+        "库尔贝",
+        "写实",
+        "日常",
+        "Courbet"
+      ],
+      "mood": "沉静",
+      "usage": "乡土风物、劳动者肖像",
+      "features": "保留磨损与重量，描绘平凡生活",
+      "composition": "平视对象，空间比例可信",
+      "light": "自然光下调和土色与冷灰",
+      "palette": [
+        "#332E25",
+        "#695845",
+        "#88876A",
+        "#B3B9B3",
+        "#E8D6A3"
+      ],
+      "reference": {
+        "title": "Gustave Courbet · The Fishing Boat · The Met, 99.11.3",
+        "url": "https://www.metmuseum.org/art/collection/search/436012"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A13.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-031.jpg"
+      },
+      "positive": {
+        "zh": "现实主义，保留磨损与重量，描绘平凡生活，平视对象，空间比例可信，自然光下调和土色与冷灰",
+        "en": "Realism, honest everyday wear and weight at eye level, believable proportions and earthy grays in daylight"
+      },
+      "avoid": {
+        "zh": "美化摆拍",
+        "en": "idealized staging"
+      },
+      "blend": {
+        "zh": "保留实物比例、重量与自然磨损痕迹",
+        "en": "faithful proportions, gravity and ordinary wear"
+      }
+    },
+    {
+      "id": "A14",
+      "category": "A",
+      "name": "浪漫主义",
+      "en": "Romanticism",
+      "keywords": [
+        "透纳",
+        "崇高",
+        "诗意",
+        "Turner"
+      ],
+      "mood": "壮阔",
+      "usage": "远航、史诗概念",
+      "features": "景物融入空气，人的尺度极小",
+      "composition": "开阔天空笼罩水岸",
+      "light": "逆光洇出金色水雾",
+      "palette": [
+        "#433B32",
+        "#907957",
+        "#CBA674",
+        "#ECCF9B",
+        "#F8EED8"
+      ],
+      "reference": {
+        "title": "Joseph Mallord William Turner · Venice, from the Porch of Madonna della Salute · The Met, 99.31",
+        "url": "https://www.metmuseum.org/art/collection/search/437853"
+      },
+      "preview": {
+        "mode": "museum",
+        "src": "assets/A14.webp",
+        "license": "CC0",
+        "source": "https://images.metmuseum.org/CRDImages/ep/original/DP169568.jpg"
+      },
+      "positive": {
+        "zh": "浪漫主义，景物融入空气，人的尺度极小，开阔天空笼罩水岸，逆光洇出金色水雾",
+        "en": "Romanticism, tiny figures beneath vast skies, luminous golden backlight dissolving the shore into vapor"
+      },
+      "avoid": {
+        "zh": "均匀细节",
+        "en": "uniform detail"
+      },
+      "blend": {
+        "zh": "夸大光雾与尺度反差，细节消融在空气中",
+        "en": "exaggerated scale contrast and luminous atmospheric dissolution"
+      }
+    },
+    {
+      "id": "A15",
+      "category": "A",
+      "name": "超现实主义",
+      "en": "Surrealism",
+      "keywords": [
+        "达利",
+        "潜意识",
+        "梦境",
+        "surreal"
+      ],
+      "mood": "梦幻",
+      "usage": "品牌概念、梦境",
+      "features": "熟悉物件以不可能的尺度并置",
+      "composition": "孤立物体悬在低地平线上",
+      "light": "光影写实，空间悖谬",
+      "palette": [
+        "#143249",
+        "#1D7088",
+        "#A4C8DF",
+        "#F1B287",
+        "#F1DEC7"
+      ],
+      "reference": {
+        "title": "Salvador Dalí · The Persistence of Memory",
+        "url": "https://www.moma.org/collection/works/79018"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/A15.webp"
+      },
+      "positive": {
+        "zh": "超现实主义，熟悉物件以不可能的尺度并置，孤立物体悬在低地平线上，光影写实，空间悖谬",
+        "en": "Surrealism, familiar objects at impossible scale suspended over a low horizon, realistic shadows in paradoxical space"
+      },
+      "avoid": {
+        "zh": "杂乱奇观",
+        "en": "visual clutter"
+      },
+      "blend": {
+        "zh": "熟悉物象的尺度错置与空间悖论，局部光影可信",
+        "en": "impossible scale and paradoxical space with believable local shadows"
+      }
+    },
+    {
+      "id": "A16",
+      "category": "A",
+      "name": "波普艺术",
+      "en": "Pop Art",
+      "keywords": [
+        "沃霍尔",
+        "大众文化",
+        "漫画",
+        "halftone"
+      ],
+      "mood": "热烈",
+      "usage": "商品、唱片",
+      "features": "巨幅消费符号，粗黑轮廓和网点",
+      "composition": "近裁至满幅，图形重复",
+      "light": "亮原色平涂，印刷错位",
+      "palette": [
+        "#16161D",
+        "#E62126",
+        "#F4D82A",
+        "#31C8CA",
+        "#FAFAEA"
+      ],
+      "reference": {
+        "title": "Andy Warhol · Campbell’s Soup Cans",
+        "url": "https://www.moma.org/collection/works/79809"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/A16.webp"
+      },
+      "positive": {
+        "zh": "波普艺术，巨幅消费符号，粗黑轮廓和网点，近裁至满幅，图形重复，亮原色平涂，印刷错位",
+        "en": "Pop Art, oversized repeated icons cropped tight, black outlines, halftone dots and off-register flat primaries"
+      },
+      "avoid": {
+        "zh": "体积渲染",
+        "en": "volumetric shading"
+      },
+      "blend": {
+        "zh": "粗黑墨线、重复图形与醒目的印刷网点",
+        "en": "bold black keylines, repeated motifs and graphic halftones"
+      }
+    },
+    {
+      "id": "A17",
+      "category": "A",
+      "name": "抽象艺术",
+      "en": "Abstract Art",
+      "keywords": [
+        "康定斯基",
+        "非具象",
+        "几何",
+        "抽象画",
+        "Kandinsky"
+      ],
+      "mood": "自由",
+      "usage": "装置视觉、爵士乐海报",
+      "features": "点线面通过疏密传递节奏",
+      "composition": "弧线平衡角形与点群",
+      "light": "色层透叠，纸面擦痕",
+      "palette": [
+        "#282323",
+        "#AF391E",
+        "#D69D25",
+        "#294C81",
+        "#EDD7AD"
+      ],
+      "reference": {
+        "title": "Vasily Kandinsky · Composition 8",
+        "url": "https://www.guggenheim.org/artwork/1924"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/A17.webp"
+      },
+      "positive": {
+        "zh": "抽象艺术，点线面通过疏密传递节奏，弧线平衡角形与点群，色层透叠，纸面擦痕",
+        "en": "Abstract Art, nonobjective rhythm of arcs balancing angular planes and clusters of dots, translucent scuffed layers"
+      },
+      "avoid": {
+        "zh": "直白叙事",
+        "en": "literal narrative"
+      },
+      "blend": {
+        "zh": "将主形归纳为点线面，疏密与弧线构成韵律",
+        "en": "reduce forms to planes, dots and balanced arcs with rhythmic density"
+      }
+    },
+    {
+      "id": "I01",
+      "category": "I",
+      "name": "水彩",
+      "en": "Watercolor",
+      "keywords": [
+        "湿画法",
+        "旅行",
+        "手账",
+        "wash"
+      ],
+      "mood": "轻盈",
+      "usage": "城市速写、游记",
+      "features": "水痕结晶，透明色层让纸白发亮",
+      "composition": "先定天际线，边角淡出",
+      "light": "逆光留白，湿边扩散",
+      "palette": [
+        "#135779",
+        "#4EB1BD",
+        "#E8866B",
+        "#E8CC89",
+        "#F7F2DC"
+      ],
+      "reference": {
+        "title": "Winslow Homer · Boys in a Dory",
+        "url": "https://www.metmuseum.org/art/collection/search/17053"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I01.webp"
+      },
+      "positive": {
+        "zh": "水彩，水痕结晶，透明色层让纸白发亮，先定天际线，边角淡出，逆光留白，湿边扩散",
+        "en": "Watercolor, transparent washes around an open skyline, reserved paper highlights and wet blooms fading at the margins"
+      },
+      "avoid": {
+        "zh": "不透明黑底",
+        "en": "opaque black grounds"
+      },
+      "blend": {
+        "zh": "透明色层保留纸白，湿边水痕自然扩散",
+        "en": "transparent washes with reserved paper highlights and wet edge blooms"
+      }
+    },
+    {
+      "id": "I02",
+      "category": "I",
+      "name": "剪纸插画",
+      "en": "Paper Cut",
+      "keywords": [
+        "剪纸",
+        "纸雕",
+        "剪影",
+        "叠纸",
+        "papercut"
+      ],
+      "mood": "静谧",
+      "usage": "节庆贺卡、绘本",
+      "features": "镂空轮廓，五层错叠，切边清楚",
+      "composition": "前景框住主体，分层拉开距离",
+      "light": "左上柔光，纸纤维与窄投影",
+      "palette": [
+        "#112C3B",
+        "#23505C",
+        "#BD3424",
+        "#E4B886",
+        "#F7EADA"
+      ],
+      "reference": {
+        "title": "Henri Matisse · Jazz 剪纸",
+        "url": "https://www.moma.org/collection/works/portfolios/66170"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I02.webp"
+      },
+      "positive": {
+        "zh": "剪纸插画，镂空轮廓，五层错叠，切边清楚，前景框住主体，分层拉开距离，左上柔光，纸纤维与窄投影",
+        "en": "Paper Cut, five overlapping cut-paper silhouettes framing the subject, crisp cut edges, visible fibers and thin shadows from upper left"
+      },
+      "avoid": {
+        "zh": "塑料光泽、糊边",
+        "en": "plastic shine or blurry edges"
+      },
+      "blend": {
+        "zh": "五层和纸错叠，精确镂空切边，纸纤维与窄投影清晰可见",
+        "en": "five layers of cut washi, precise edges, visible fibers and narrow cast shadows"
+      }
+    },
+    {
+      "id": "I03",
+      "category": "I",
+      "name": "时尚摄影",
+      "en": "Editorial Photography",
+      "keywords": [
+        "摄影",
+        "时尚",
+        "人像",
+        "硬光",
+        "写真",
+        "portrait"
+      ],
+      "mood": "锐利",
+      "usage": "品牌画报、造型档案",
+      "features": "85 mm 定焦，保留皮肤细纹",
+      "composition": "侧脸贴近画边，以衣帽造型平衡负形",
+      "light": "硬日光切出几何阴影",
+      "palette": [
+        "#3E201A",
+        "#A74726",
+        "#E6542E",
+        "#DEAA80",
+        "#F6F1E6"
+      ],
+      "reference": {
+        "title": "Irving Penn · 时装摄影",
+        "url": "https://www.metmuseum.org/art/collection/search/714782"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I03.webp"
+      },
+      "positive": {
+        "zh": "时尚摄影，85 mm 定焦，保留皮肤细纹，侧脸贴近画边，以衣帽造型平衡负形，硬日光切出几何阴影",
+        "en": "Editorial Photography, 85 mm profile close-up balanced by sculptural clothing, real skin texture and geometric shadows under hard sun"
+      },
+      "avoid": {
+        "zh": "过度磨皮",
+        "en": "airbrushed skin"
+      },
+      "blend": {
+        "zh": "编辑摄影，镜头透视自然，强调轮廓、负形与真实表面微纹理",
+        "en": "editorial photography with natural lens perspective, sculptural silhouettes, negative space and real surface microtexture"
+      }
+    },
+    {
+      "id": "I04",
+      "category": "I",
+      "name": "水粉",
+      "en": "Gouache",
+      "keywords": [
+        "不透明",
+        "绘画",
+        "色块",
+        "matte"
+      ],
+      "mood": "温暖",
+      "usage": "食谱、风景明信片",
+      "features": "不透明颜料叠压，干后哑光",
+      "composition": "大片色块穿插细碎亮点",
+      "light": "亮面厚涂，粗纸露出鬃刷纹",
+      "palette": [
+        "#173971",
+        "#547C50",
+        "#E2AA1C",
+        "#EFD460",
+        "#F7EED8"
+      ],
+      "reference": {
+        "title": "Henri Matisse · Snow Flowers",
+        "url": "https://www.metmuseum.org/art/collection/search/490000"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I04.webp"
+      },
+      "positive": {
+        "zh": "水粉，不透明颜料叠压，干后哑光，大片色块穿插细碎亮点，亮面厚涂，粗纸露出鬃刷纹",
+        "en": "Gouache, layer opaque matte paint in large masses with tiny opaque highlights, bristle tracks on cold-pressed paper"
+      },
+      "avoid": {
+        "zh": "透明玻璃感",
+        "en": "glassy transparency"
+      },
+      "blend": {
+        "zh": "不透明水粉叠压，粗纸留有鬃刷痕，局部亮色厚涂",
+        "en": "matte opaque gouache in bristle marks on cold-pressed paper, thick highlights"
+      }
+    },
+    {
+      "id": "I05",
+      "category": "I",
+      "name": "丝网印刷",
+      "en": "Screen Print",
+      "keywords": [
+        "丝网",
+        "孔版",
+        "版画",
+        "海报",
+        "silkscreen",
+        "risograph"
+      ],
+      "mood": "热烈",
+      "usage": "运动海报、限色周边",
+      "features": "三色分版，套色轻微偏移",
+      "composition": "斜向动势，主体压过色带",
+      "light": "平光，漏墨颗粒聚在边缘",
+      "palette": [
+        "#201D1C",
+        "#B42A1A",
+        "#EC542A",
+        "#D8B16F",
+        "#F3E3B7"
+      ],
+      "reference": {
+        "title": "Andy Warhol · Marilyn Monroe",
+        "url": "https://www.metmuseum.org/art/collection/search/398910"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I05.webp"
+      },
+      "positive": {
+        "zh": "丝网印刷，三色分版，套色轻微偏移，斜向动势，主体压过色带，平光，漏墨颗粒聚在边缘",
+        "en": "Screen Print, three ink separations, a diagonal figure breaking flat bands, grain pooling along offset edges"
+      },
+      "avoid": {
+        "zh": "连续渐变",
+        "en": "continuous gradients"
+      },
+      "blend": {
+        "zh": "限三色分版，轻微错印与边缘漏墨",
+        "en": "three screen-printed inks, slight misregistration and grain along edges"
+      }
+    },
+    {
+      "id": "I06",
+      "category": "I",
+      "name": "写意晕染",
+      "en": "Ink Wash",
+      "keywords": [
+        "水墨",
+        "写意",
+        "泼墨",
+        "毛笔",
+        "国画",
+        "sumi-e"
+      ],
+      "mood": "孤寂",
+      "usage": "诗意插画、书籍扉页",
+      "features": "浓墨定势，清水引出墨晕与飞白",
+      "composition": "一笔贯穿重心，四周留白",
+      "light": "散光，生宣吸水渗开",
+      "palette": [
+        "#242321",
+        "#545250",
+        "#908A81",
+        "#CCC4B6",
+        "#F3EFE4"
+      ],
+      "reference": {
+        "title": "梁楷 · 泼墨仙人",
+        "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14658?dep=P"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I06.webp"
+      },
+      "positive": {
+        "zh": "写意晕染，浓墨定势，清水引出墨晕与飞白，一笔贯穿重心，四周留白，散光，生宣吸水渗开",
+        "en": "Ink Wash, a single decisive stroke surrounded by space, black ink bleeding into raw xuan paper with dry gaps under diffuse light"
+      },
+      "avoid": {
+        "zh": "细线填满画面",
+        "en": "dense hatching"
+      },
+      "blend": {
+        "zh": "浓墨定势，清水引出墨晕与飞白，生宣吸水渗化",
+        "en": "calligraphic gestures, dry gaps and wet ink blooms in raw xuan paper"
+      }
+    },
+    {
+      "id": "I07",
+      "category": "I",
+      "name": "像素画",
+      "en": "Pixel Art",
+      "keywords": [
+        "像素",
+        "复古电子",
+        "游戏",
+        "16-bit",
+        "sprite"
+      ],
+      "mood": "怀旧",
+      "usage": "游戏场景、成就徽章",
+      "features": "整数网格阶梯边缘，有限色阶",
+      "composition": "前中后景横向分层",
+      "light": "块面光带，棋盘抖色",
+      "palette": [
+        "#262350",
+        "#654184",
+        "#C16799",
+        "#FD906F",
+        "#FFDB92"
+      ],
+      "reference": {
+        "title": "eBoy · 城市像素插画",
+        "url": "https://www.eboy.com/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I07.webp"
+      },
+      "positive": {
+        "zh": "像素画，整数网格阶梯边缘，有限色阶，前中后景横向分层，块面光带，棋盘抖色",
+        "en": "Pixel Art, integer pixel steps and a limited ramp, scrolling depth bands, block highlights with checker dithering"
+      },
+      "avoid": {
+        "zh": "抗锯齿、半像素",
+        "en": "smoothing or fractional pixels"
+      },
+      "blend": {
+        "zh": "整数网格、有限色阶、棋盘抖色与阶梯状轮廓",
+        "en": "integer pixel grid, limited ramps, checker dithering and stepped edges"
+      }
+    },
+    {
+      "id": "I08",
+      "category": "I",
+      "name": "等距插画",
+      "en": "Isometric",
+      "keywords": [
+        "等距",
+        "等轴测",
+        "轴测",
+        "diorama"
+      ],
+      "mood": "趣味",
+      "usage": "流程图、产品解剖",
+      "features": "两侧轴线约 30°，平行线不汇聚",
+      "composition": "架空地台，模块沿轴线拼接",
+      "light": "统一斜投影区分顶面与侧面",
+      "palette": [
+        "#304E38",
+        "#6F943D",
+        "#C67948",
+        "#F5C56D",
+        "#CCEED9"
+      ],
+      "reference": {
+        "title": "Monument Valley · 等距空间",
+        "url": "https://ustwogames.co.uk/our-games/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I08.webp"
+      },
+      "positive": {
+        "zh": "等距插画，两侧轴线约 30°，平行线不汇聚，架空地台，模块沿轴线拼接，统一斜投影区分顶面与侧面",
+        "en": "Isometric, 30-degree parallel axes on a floating modular base, distinct top and side values, consistent cast shadows"
+      },
+      "avoid": {
+        "zh": "透视缩短",
+        "en": "converging lines"
+      },
+      "blend": {
+        "zh": "等轴测，双轴约 30°，以明度差界定各个平面",
+        "en": "isometric parallel axes at 30 degrees, separate facets by value"
+      }
+    },
+    {
+      "id": "I09",
+      "category": "I",
+      "name": "铅笔素描",
+      "en": "Graphite Drawing",
+      "keywords": [
+        "炭笔",
+        "线描",
+        "肖像",
+        "pencil",
+        "sketch"
+      ],
+      "mood": "沉静",
+      "usage": "角色研究、手稿",
+      "features": "沿结构排线，轮廓断续",
+      "composition": "纸边放空，焦点局部刻画",
+      "light": "侧光，石墨颗粒与擦痕",
+      "palette": [
+        "#292727",
+        "#605B54",
+        "#968C7B",
+        "#CFC0A5",
+        "#F3E7CD"
+      ],
+      "reference": {
+        "title": "Jean-Auguste-Dominique Ingres · 肖像素描",
+        "url": "https://www.metmuseum.org/art/collection/search/408997"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I09.webp"
+      },
+      "positive": {
+        "zh": "铅笔素描，沿结构排线，轮廓断续，纸边放空，焦点局部刻画，侧光，石墨颗粒与擦痕",
+        "en": "Graphite Drawing, broken contours and structural hatching concentrated near a focal point, side-lit graphite dust and erasures"
+      },
+      "avoid": {
+        "zh": "均匀描粗",
+        "en": "uniform heavy outlines"
+      },
+      "blend": {
+        "zh": "沿结构排线，轮廓断续，局部留有石墨擦痕",
+        "en": "structural hatching, broken graphite contours and rubbed highlights"
+      }
+    },
+    {
+      "id": "I10",
+      "category": "I",
+      "name": "拼贴",
+      "en": "Collage",
+      "keywords": [
+        "拼贴画",
+        "拼贴插画",
+        "超现实",
+        "剪报",
+        "photomontage"
+      ],
+      "mood": "奇想",
+      "usage": "文化评论、科普插图",
+      "features": "异质照片与撕纸并置，比例跃迁",
+      "composition": "斜向撕口跨越几何形",
+      "light": "哑光纸与旧照片反差",
+      "palette": [
+        "#212629",
+        "#42898A",
+        "#E0793D",
+        "#BDA58C",
+        "#EDE5CA"
+      ],
+      "reference": {
+        "title": "Hannah Höch · 达达拼贴",
+        "url": "https://www.moma.org/collection/artists/2675"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I10.webp"
+      },
+      "positive": {
+        "zh": "拼贴，异质照片与撕纸并置，比例跃迁，斜向撕口跨越几何形，哑光纸与旧照片反差",
+        "en": "Collage, mismatched photo scales over geometric scraps, diagonal torn seams and matte newsprint contrast"
+      },
+      "avoid": {
+        "zh": "无缝融合",
+        "en": "seamless blending"
+      },
+      "blend": {
+        "zh": "异质照片与撕纸拼装，几何色面衬托纸边纤维",
+        "en": "photomontage over geometric scraps, visible torn paper fibers"
+      }
+    },
+    {
+      "id": "I11",
+      "category": "I",
+      "name": "黏土模型",
+      "en": "Clay",
+      "keywords": [
+        "粘土",
+        "黏土",
+        "软陶",
+        "定格",
+        "claymation"
+      ],
+      "mood": "温暖",
+      "usage": "儿童绘本、吉祥物",
+      "features": "手捏圆角，接缝与指纹可见",
+      "composition": "小型布景包围主角",
+      "light": "柔箱侧光，接触阴影短厚",
+      "palette": [
+        "#483225",
+        "#706936",
+        "#BA5422",
+        "#E9A858",
+        "#F4E0BA"
+      ],
+      "reference": {
+        "title": "Aardman · Wallace & Gromit",
+        "url": "https://www.wallaceandgromit.com/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I11.webp"
+      },
+      "positive": {
+        "zh": "黏土模型，手捏圆角，接缝与指纹可见，小型布景包围主角，柔箱侧光，接触阴影短厚",
+        "en": "Clay, hand-pressed round shapes in a miniature set, fingerprints and seams under softbox light with compact shadows"
+      },
+      "avoid": {
+        "zh": "镜面塑料",
+        "en": "mirror plastic"
+      },
+      "blend": {
+        "zh": "手捏模型，保留指纹、接缝和柔和接触阴影",
+        "en": "hand-pressed clay with fingerprints, seams and compact soft shadows"
+      }
+    },
+    {
+      "id": "I12",
+      "category": "I",
+      "name": "凸版版画",
+      "en": "Printmaking",
+      "keywords": [
+        "版画",
+        "木刻",
+        "油毡",
+        "linocut",
+        "engraving"
+      ],
+      "mood": "戏剧",
+      "usage": "文学插画、藏书票",
+      "features": "以阴刻白线划出明度",
+      "composition": "黑白两面大幅咬合",
+      "light": "逆光，刀痕随形转折",
+      "palette": [
+        "#101211",
+        "#343635",
+        "#74716A",
+        "#BDBAAE",
+        "#F3F1E6"
+      ],
+      "reference": {
+        "title": "Albrecht Dürer · The Four Horsemen",
+        "url": "https://www.metmuseum.org/art/collection/search/336215"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I12.webp"
+      },
+      "positive": {
+        "zh": "凸版版画，以阴刻白线划出明度，黑白两面大幅咬合，逆光，刀痕随形转折",
+        "en": "Printmaking, carved white marks following the form, interlocked black masses and backlit gouged edges"
+      },
+      "avoid": {
+        "zh": "中灰喷涂",
+        "en": "airbrushed gray"
+      },
+      "blend": {
+        "zh": "阴刻白线转折随形，黑白面咬合",
+        "en": "white gouged cuts following form, interlocking black masses"
+      }
+    },
+    {
+      "id": "I13",
+      "category": "I",
+      "name": "扁平插画",
+      "en": "Flat Illustration",
+      "keywords": [
+        "矢量",
+        "矢量插画",
+        "flat",
+        "vector"
+      ],
+      "mood": "轻盈",
+      "usage": "引导页、内容配图",
+      "features": "夸张比例，轮廓简练，色面直接相接",
+      "composition": "曲线负形围出主体",
+      "light": "无方向平光，纯色无噪点",
+      "palette": [
+        "#17306C",
+        "#0B6A4D",
+        "#F56B26",
+        "#FA96A6",
+        "#F8EBD1"
+      ],
+      "reference": {
+        "title": "Fernand Léger · 几何造型研究",
+        "url": "https://www.metmuseum.org/es/essays/fernand-leger-1881-1955"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I13.webp"
+      },
+      "positive": {
+        "zh": "扁平插画，夸张比例，轮廓简练，色面直接相接，曲线负形围出主体，无方向平光，纯色无噪点",
+        "en": "Flat Illustration, exaggerated proportions framed in curved negative space, clean adjacent vectors in flat even light"
+      },
+      "avoid": {
+        "zh": "写实阴影",
+        "en": "realistic shading"
+      },
+      "blend": {
+        "zh": "相邻纯色矢量块，简洁剪影与曲线负形",
+        "en": "adjacent solid vectors, clean silhouettes and curved negative space"
+      }
+    },
+    {
+      "id": "I14",
+      "category": "I",
+      "name": "油画",
+      "en": "Oil Painting",
+      "keywords": [
+        "油彩",
+        "厚涂",
+        "刮刀",
+        "impasto"
+      ],
+      "mood": "浓郁",
+      "usage": "静物、收藏级肖像",
+      "features": "先薄后厚，暗部罩染亮部堆叠",
+      "composition": "三角形体块建立重心",
+      "light": "斜光擦过厚重刀痕",
+      "palette": [
+        "#182A32",
+        "#325937",
+        "#AE411E",
+        "#EF8529",
+        "#F4D99A"
+      ],
+      "reference": {
+        "title": "Paul Cézanne · Still Life with Apples and a Pot of Primroses",
+        "url": "https://www.metmuseum.org/art/collection/search/435882"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/I14.webp"
+      },
+      "positive": {
+        "zh": "油画，先薄后厚，暗部罩染亮部堆叠，三角形体块建立重心，斜光擦过厚重刀痕",
+        "en": "Oil Painting, thin dark glazes under heavy palette knife highlights, triangular masses and raking light across impasto"
+      },
+      "avoid": {
+        "zh": "平滑数码抛光",
+        "en": "digital smoothing"
+      },
+      "blend": {
+        "zh": "暗部薄罩染，厚重亮部保留刮刀脊线",
+        "en": "thin dark glazes with raised palette-knife highlights"
+      }
+    },
+    {
+      "id": "V01",
+      "category": "V",
+      "name": "黑色电影",
+      "en": "Film Noir",
+      "keywords": [
+        "悬疑",
+        "黑白",
+        "犯罪",
+        "noir"
+      ],
+      "mood": "紧张",
+      "usage": "侦探短片",
+      "features": "百叶窗条影切开剪影",
+      "composition": "中景 50mm 斜线",
+      "light": "路灯渐暗，湿地高反差",
+      "palette": [
+        "#111111",
+        "#383535",
+        "#706F70",
+        "#AFAEAA",
+        "#EEEAE5"
+      ],
+      "reference": {
+        "title": "Billy Wilder · Double Indemnity",
+        "url": "https://www.bfi.org.uk/film/fbc40f9d-5a17-565a-a2bd-b809efb588fb/double-indemnity"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V01.webp"
+      },
+      "positive": {
+        "zh": "黑色电影，百叶窗条影切开剪影，中景 50mm 斜线，路灯渐暗，湿地高反差",
+        "en": "Film Noir, medium diagonal silhouettes behind blind shadows on wet pavement, streetlight dims from alley entrance to dark hat brim, sparse rain, 50mm"
+      },
+      "avoid": {
+        "zh": "漫射平光",
+        "en": "flat fill"
+      },
+      "shot": {
+        "motion": "push",
+        "seconds": 6,
+        "framing": "中景 50mm 斜线",
+        "change": "巷口显影到帽檐入暗，稀疏雨声",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "street lamp dims, wet contrast",
+        "treatment": "50mm medium diagonal, street lamp dims, wet contrast, reveal from the setting to the focal detail, sparse rain"
+      },
+      "blend": {
+        "zh": "百叶状条影扫过主形",
+        "en": "stripes of shadow move across the main form"
+      }
+    },
+    {
+      "id": "V02",
+      "category": "V",
+      "name": "霓虹夜色",
+      "en": "Neon Nights",
+      "keywords": [
+        "港风",
+        "王家卫",
+        "都市",
+        "夜景",
+        "neon"
+      ],
+      "mood": "迷离",
+      "usage": "情绪短片",
+      "features": "隔窗拍摄，倒影与人脸重合",
+      "composition": "近景 75mm 偏右",
+      "light": "青红灯管交替漫亮",
+      "palette": [
+        "#12222B",
+        "#167572",
+        "#D63841",
+        "#BB6D50",
+        "#F6B577"
+      ],
+      "reference": {
+        "title": "王家卫 · 重庆森林",
+        "url": "https://player.bfi.org.uk/rentals/film/watch-chungking-express-1994-online"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V02.webp"
+      },
+      "positive": {
+        "zh": "霓虹夜色，隔窗拍摄，倒影与人脸重合，近景 75mm 偏右，青红灯管交替漫亮",
+        "en": "Neon Nights, close off-center face revealed through passing headlights, cyan and red reflections bloom on glass, muffled traffic, 75mm"
+      },
+      "avoid": {
+        "zh": "肤色全红",
+        "en": "red-clipped skin"
+      },
+      "shot": {
+        "motion": "right",
+        "seconds": 7,
+        "framing": "近景 75mm 偏右",
+        "change": "窗边掠过车灯至面孔显现，低频街声",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "red and cyan reflections alternate",
+        "treatment": "75mm close, red and cyan reflections alternate, reveal from the setting to the focal detail, muffled traffic"
+      },
+      "blend": {
+        "zh": "青红反光在湿润表面叠印",
+        "en": "cyan and crimson reflections layer on damp surfaces"
+      }
+    },
+    {
+      "id": "V03",
+      "category": "V",
+      "name": "手持纪实",
+      "en": "Documentary",
+      "keywords": [
+        "纪录片",
+        "新闻",
+        "手持",
+        "vérité",
+        "handheld"
+      ],
+      "mood": "质朴",
+      "usage": "劳动者纪录",
+      "features": "保留呼吸起伏与遮挡",
+      "composition": "中景 35mm 过肩",
+      "light": "阴天逐渐放晴，肤色自然",
+      "palette": [
+        "#273236",
+        "#486572",
+        "#968577",
+        "#B8C2BC",
+        "#EDE1D4"
+      ],
+      "reference": {
+        "title": "D. A. Pennebaker · Dont Look Back",
+        "url": "https://www.bfi.org.uk/film/5b037df2-d71c-5642-b293-9a76488c1d51/dont-look-back"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V03.webp"
+      },
+      "positive": {
+        "zh": "手持纪实，保留呼吸起伏与遮挡，中景 35mm 过肩，阴天逐渐放晴，肤色自然",
+        "en": "Documentary, over-shoulder medium framing with breathing room, clouds clear over working hands, natural voices and friction, 35mm"
+      },
+      "avoid": {
+        "zh": "摆拍、剧烈震动",
+        "en": "posed gestures or violent shake"
+      },
+      "shot": {
+        "motion": "hand",
+        "seconds": 8,
+        "framing": "中景 35mm 过肩",
+        "change": "从肩后靠近双手，现场人声与摩擦声",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "clouds break over natural colors",
+        "treatment": "35mm medium shoulder height, clouds break over natural colors, reveal from the setting to the focal detail, voices and friction"
+      },
+      "blend": {
+        "zh": "保留轻微呼吸起伏与自然遮挡",
+        "en": "natural occlusion and slight breathing motion"
+      }
+    },
+    {
+      "id": "V04",
+      "category": "V",
+      "name": "慢电影",
+      "en": "Slow Cinema",
+      "keywords": [
+        "长镜头",
+        "慢镜头",
+        "留白",
+        "slow",
+        "motion"
+      ],
+      "mood": "静谧",
+      "usage": "旅行散文",
+      "features": "微小动作以半速展开",
+      "composition": "远景 50mm 地平线下置",
+      "light": "雾缓慢散开，阴影柔和",
+      "palette": [
+        "#3C453D",
+        "#75816A",
+        "#AAB0A2",
+        "#C4C6BC",
+        "#E4E5DD"
+      ],
+      "reference": {
+        "title": "Béla Tarr · The Turin Horse",
+        "url": "https://www.bfi.org.uk/lists/10-great-hungarian-films"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V04.webp"
+      },
+      "positive": {
+        "zh": "慢电影，微小动作以半速展开，远景 50mm 地平线下置，雾缓慢散开，阴影柔和",
+        "en": "Slow Cinema, distant low horizon, half-speed movement emerging as soft mist lifts, rising distant wind, 50mm"
+      },
+      "avoid": {
+        "zh": "快切、突变",
+        "en": "rapid edits or abrupt changes"
+      },
+      "shot": {
+        "motion": "lock",
+        "seconds": 12,
+        "framing": "远景 50mm 地平线下置",
+        "change": "静止景物到风起，远处风声渐强",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "mist clears into soft light",
+        "treatment": "50mm wide, half-speed action, mist clears into soft light, reveal from the setting to the focal detail, wind slowly rises"
+      },
+      "blend": {
+        "zh": "微小动作半速展开",
+        "en": "subtle action at half speed"
+      }
+    },
+    {
+      "id": "V05",
+      "category": "V",
+      "name": "怀旧胶片",
+      "en": "16mm Film",
+      "keywords": [
+        "复古",
+        "青春",
+        "胶片",
+        "analogue",
+        "grain"
+      ],
+      "mood": "怀旧",
+      "usage": "夏日回忆",
+      "features": "褪色颗粒，亮边轻微晕红",
+      "composition": "近景 50mm 侧逆光",
+      "light": "落日耀斑从强到弱",
+      "palette": [
+        "#684A40",
+        "#B27D5D",
+        "#E6B487",
+        "#EFCFAD",
+        "#DCE4D8"
+      ],
+      "reference": {
+        "title": "Charlotte Wells · Aftersun",
+        "url": "https://www.bfi.org.uk/bfi-funded-productions/aftersun"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V05.webp"
+      },
+      "positive": {
+        "zh": "怀旧胶片，褪色颗粒，亮边轻微晕红，近景 50mm 侧逆光，落日耀斑从强到弱",
+        "en": "16mm Film, backlit close detail with faded grain and red halation, flare fades revealing the coast, soft surf, 50mm"
+      },
+      "avoid": {
+        "zh": "锐化轮廓",
+        "en": "oversharpening"
+      },
+      "shot": {
+        "motion": "pull",
+        "seconds": 6,
+        "framing": "近景 50mm 侧逆光",
+        "change": "发丝高光退至环境全貌，海浪轻响",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "sun flare fades, grain remains",
+        "treatment": "50mm close, sun flare fades, grain remains, reveal from the setting to the focal detail, soft surf"
+      },
+      "blend": {
+        "zh": "褪色颗粒与轻微红晕",
+        "en": "faded grain with red halation"
+      }
+    },
+    {
+      "id": "V06",
+      "category": "V",
+      "name": "对称童话",
+      "en": "Symmetric Cinema",
+      "keywords": [
+        "韦斯",
+        "安德森",
+        "粉彩",
+        "symmetry"
+      ],
+      "mood": "俏皮",
+      "usage": "品牌喜剧",
+      "features": "正面布景，动作如舞台",
+      "composition": "全景 32mm 中轴",
+      "light": "高调粉彩，门厅灯依次点亮",
+      "palette": [
+        "#653D36",
+        "#C17C80",
+        "#A9CABA",
+        "#F7D7CB",
+        "#F8ECDC"
+      ],
+      "reference": {
+        "title": "Wes Anderson · The Grand Budapest Hotel",
+        "url": "https://www.bfi.org.uk/sight-and-sound/reviews/film-week-grand-budapest-hotel"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V06.webp"
+      },
+      "positive": {
+        "zh": "对称童话，正面布景，动作如舞台，全景 32mm 中轴，高调粉彩，门厅灯依次点亮",
+        "en": "Symmetric Cinema, frontal full view in pastel symmetry, foyer lights come on across the facade, finish on the door with a chime, 32mm"
+      },
+      "avoid": {
+        "zh": "倾斜构图",
+        "en": "tilted framing"
+      },
+      "shot": {
+        "motion": "push",
+        "seconds": 5,
+        "framing": "全景 32mm 中轴",
+        "change": "立面转向门厅，铃声收尾",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "pastel lights turn on in sequence",
+        "treatment": "32mm full frontal, pastel lights turn on in sequence, reveal from the setting to the focal detail, bell chime"
+      },
+      "blend": {
+        "zh": "正面舞台式调度",
+        "en": "frontal stage-like blocking"
+      }
+    },
+    {
+      "id": "V07",
+      "category": "V",
+      "name": "航拍地貌",
+      "en": "Aerial",
+      "keywords": [
+        "无人机",
+        "鸟瞰",
+        "俯拍",
+        "drone"
+      ],
+      "mood": "壮阔",
+      "usage": "自然开场",
+      "features": "地貌压缩成脉络图",
+      "composition": "大远景 24mm 垂直俯视",
+      "light": "云影扫过，金色反光",
+      "palette": [
+        "#22262A",
+        "#38696E",
+        "#70A39F",
+        "#CE9E4B",
+        "#E7DBBA"
+      ],
+      "reference": {
+        "title": "Yann Arthus-Bertrand · Home",
+        "url": "https://www.goodplanet.org/fr/le-film-home-fete-ses-15-ans/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V07.webp"
+      },
+      "positive": {
+        "zh": "航拍地貌，地貌压缩成脉络图，大远景 24mm 垂直俯视，云影扫过，金色反光",
+        "en": "Aerial, extreme wide nadir view, moving cloud shadows and golden glints reveal a braided river network from one branch, low wind, 24mm"
+      },
+      "avoid": {
+        "zh": "地平线抖动",
+        "en": "horizon jitter"
+      },
+      "shot": {
+        "motion": "rise",
+        "seconds": 9,
+        "framing": "大远景 24mm 垂直俯视",
+        "change": "从支流看到河网全貌，低沉风噪",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "cloud shadows cross warm glints",
+        "treatment": "24mm extreme wide overhead, cloud shadows cross warm glints, reveal from the setting to the focal detail, low wind"
+      },
+      "blend": {
+        "zh": "俯视平面纹理随高度展开",
+        "en": "overhead patterns open up with height"
+      }
+    },
+    {
+      "id": "V08",
+      "category": "V",
+      "name": "微距自然",
+      "en": "Macro",
+      "keywords": [
+        "昆虫",
+        "露珠",
+        "微观",
+        "macro"
+      ],
+      "mood": "清新",
+      "usage": "自然科普",
+      "features": "薄焦平面隔离轮廓",
+      "composition": "特写 100mm 低角度",
+      "light": "水滴高光由弱转强",
+      "palette": [
+        "#1C3110",
+        "#48701C",
+        "#88AD27",
+        "#CDDD58",
+        "#F9FCE1"
+      ],
+      "reference": {
+        "title": "Claude Nuridsany 与 Marie Pérennou · Microcosmos",
+        "url": "https://www.festival-cannes.com/f/microcosmos-le-peuple-de-l-herbe/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V08.webp"
+      },
+      "positive": {
+        "zh": "微距自然，薄焦平面隔离轮廓，特写 100mm 低角度，水滴高光由弱转强",
+        "en": "Macro, low extreme close-up with shallow focus, vein to dew as specular light grows, faint insects, 100mm"
+      },
+      "avoid": {
+        "zh": "全景深",
+        "en": "deep focus"
+      },
+      "shot": {
+        "motion": "left",
+        "seconds": 5,
+        "framing": "特写 100mm 低角度",
+        "change": "由叶脉至露滴，虫鸣隐现",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "dewdrop highlights grow",
+        "treatment": "100mm macro low angle, dewdrop highlights grow, reveal from the setting to the focal detail, insects"
+      },
+      "blend": {
+        "zh": "薄焦平面隔离轮廓",
+        "en": "shallow focus isolates contours"
+      }
+    },
+    {
+      "id": "V09",
+      "category": "V",
+      "name": "城市延时",
+      "en": "Time Lapse",
+      "keywords": [
+        "时光",
+        "车流",
+        "光轨",
+        "timelapse"
+      ],
+      "mood": "活力",
+      "usage": "城市片头",
+      "features": "长曝光轨迹拉长",
+      "composition": "远景 28mm 高位",
+      "light": "蓝调入夜，灯带渐密",
+      "palette": [
+        "#091634",
+        "#21407F",
+        "#CD4B33",
+        "#FBAE59",
+        "#F8EED1"
+      ],
+      "reference": {
+        "title": "Godfrey Reggio · Koyaanisqatsi",
+        "url": "https://www.criterion.com/films/28034-koyaanisqatsi"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V09.webp"
+      },
+      "positive": {
+        "zh": "城市延时，长曝光轨迹拉长，远景 28mm 高位，蓝调入夜，灯带渐密",
+        "en": "Time Lapse, wide elevated dusk turning to night, accumulating long exposure trails, traffic resolves into rhythm, 28mm"
+      },
+      "avoid": {
+        "zh": "跳闪曝光",
+        "en": "exposure flicker"
+      },
+      "shot": {
+        "motion": "lock",
+        "seconds": 6,
+        "framing": "远景 28mm 高位",
+        "change": "暮色到深夜，车声汇入节拍",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "dusk becomes night with long light trails",
+        "treatment": "28mm wide overhead, dusk becomes night with long light trails, reveal from the setting to the focal detail, rhythmic traffic"
+      },
+      "blend": {
+        "zh": "压缩时间，拉出长曝光轨迹",
+        "en": "compressed time with long exposure trails"
+      }
+    },
+    {
+      "id": "V10",
+      "category": "V",
+      "name": "速度追踪",
+      "en": "Action Tracking",
+      "keywords": [
+        "动作",
+        "赛车",
+        "动态",
+        "模糊",
+        "speed"
+      ],
+      "mood": "紧张",
+      "usage": "体育广告",
+      "features": "主体清晰，背景横向拖影",
+      "composition": "中景 40mm 低机位",
+      "light": "尘雾遮住直射光",
+      "palette": [
+        "#4A3829",
+        "#9A633D",
+        "#CE7528",
+        "#E9B780",
+        "#F5DFC1"
+      ],
+      "reference": {
+        "title": "George Miller · Mad Max: Fury Road",
+        "url": "https://www.bfi.org.uk/film/7f89e1b7-5098-53a9-9813-b49d4ef48962/mad-max-fury-road"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V10.webp"
+      },
+      "positive": {
+        "zh": "速度追踪，主体清晰，背景横向拖影，中景 40mm 低机位，尘雾遮住直射光",
+        "en": "Action Tracking, low medium tracking frame, subject sharp against lateral blur, dust veils sun from arrival to overtake, rising engine pitch, 40mm"
+      },
+      "avoid": {
+        "zh": "主体糊成一团",
+        "en": "smeared subject"
+      },
+      "shot": {
+        "motion": "race",
+        "seconds": 4,
+        "framing": "中景 40mm 低机位",
+        "change": "由冲入到超车，发动机声抬高",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "dust veils the sun, lateral blur",
+        "treatment": "40mm low medium, dust veils the sun, lateral blur, reveal from the setting to the focal detail, rising engine pitch"
+      },
+      "blend": {
+        "zh": "主形保持清晰，背景定向拖影",
+        "en": "sharp focus against directional motion blur"
+      }
+    },
+    {
+      "id": "V11",
+      "category": "V",
+      "name": "表现主义默片",
+      "en": "Expressionist Film",
+      "keywords": [
+        "德式",
+        "默片",
+        "倾斜",
+        "silent"
+      ],
+      "mood": "不安",
+      "usage": "心理惊悚",
+      "features": "扭斜门窗吞没人物",
+      "composition": "全景 28mm 荷兰角",
+      "light": "硬影拉长，黑白布景",
+      "palette": [
+        "#121212",
+        "#282727",
+        "#62615F",
+        "#ABABA9",
+        "#F4F1EB"
+      ],
+      "reference": {
+        "title": "Robert Wiene · The Cabinet of Dr. Caligari",
+        "url": "https://www.bfi.org.uk/film/b249ad93-f1e7-5cff-bb6c-c77695f6ab3c/das-cabinet-des-dr-caligari"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V11.webp"
+      },
+      "positive": {
+        "zh": "表现主义默片，扭斜门窗吞没人物，全景 28mm 荷兰角，硬影拉长，黑白布景",
+        "en": "Expressionist Film, wide Dutch angle in twisted scenery, monochrome hard shadow grows over the figure, staccato piano bass, 28mm"
+      },
+      "avoid": {
+        "zh": "圆润柔光",
+        "en": "soft beauty light"
+      },
+      "shot": {
+        "motion": "push",
+        "seconds": 7,
+        "framing": "全景 28mm 荷兰角",
+        "change": "人影由小变大，钢琴低音断奏",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "monochrome shadows stretch",
+        "treatment": "28mm wide Dutch angle, monochrome shadows stretch, reveal from the setting to the focal detail, staccato bass"
+      },
+      "blend": {
+        "zh": "倾斜透视与硬影变形",
+        "en": "distorted perspective and angular shadows"
+      }
+    },
+    {
+      "id": "V12",
+      "category": "V",
+      "name": "西部史诗",
+      "en": "Western",
+      "keywords": [
+        "荒漠",
+        "牛仔",
+        "日落",
+        "western"
+      ],
+      "mood": "壮阔",
+      "usage": "公路故事",
+      "features": "微小剪影衬托旷野",
+      "composition": "大远景 35mm 低平线",
+      "light": "太阳西沉，橙色尘光转暗",
+      "palette": [
+        "#2F1616",
+        "#76331D",
+        "#C0521C",
+        "#F69B34",
+        "#FFE4A1"
+      ],
+      "reference": {
+        "title": "John Ford · The Searchers",
+        "url": "https://www.festival-cannes.com/en/f/the-searchers/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V12.webp"
+      },
+      "positive": {
+        "zh": "西部史诗，微小剪影衬托旷野，大远景 35mm 低平线，太阳西沉，橙色尘光转暗",
+        "en": "Western, extreme wide low skyline, rider dwarfed by terrain as orange dust dims at sunset, receding hoofbeats, 35mm"
+      },
+      "avoid": {
+        "zh": "城市霓虹",
+        "en": "city neon"
+      },
+      "shot": {
+        "motion": "pull",
+        "seconds": 10,
+        "framing": "大远景 35mm 低平线",
+        "change": "骑者隐入地貌，蹄声渐远",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "orange sun fades into dust",
+        "treatment": "35mm extreme wide, orange sun fades into dust, reveal from the setting to the focal detail, receding hooves"
+      },
+      "blend": {
+        "zh": "广阔空间衬托主形剪影",
+        "en": "a silhouette against wide open space"
+      }
+    },
+    {
+      "id": "V13",
+      "category": "V",
+      "name": "电影写实",
+      "en": "Cinematic",
+      "keywords": [
+        "电影感",
+        "叙事",
+        "实景",
+        "naturalistic"
+      ],
+      "mood": "沉浸",
+      "usage": "冒险片",
+      "features": "自然景深，前景遮幅",
+      "composition": "中远景 40mm 背视",
+      "light": "林间光束逐渐变亮",
+      "palette": [
+        "#202722",
+        "#444633",
+        "#8B875F",
+        "#C6B582",
+        "#FAEACB"
+      ],
+      "reference": {
+        "title": "Francis Ford Coppola · Apocalypse Now",
+        "url": "https://www.bfi.org.uk/film/732cc9f4-21a6-5356-bb18-9130f750f332/apocalypse-now"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V13.webp"
+      },
+      "positive": {
+        "zh": "电影写实，自然景深，前景遮幅，中远景 40mm 背视，林间光束逐渐变亮",
+        "en": "Cinematic, medium wide rear view through foliage into open water, natural depth and growing sun shafts, oars and birds, 40mm"
+      },
+      "avoid": {
+        "zh": "虚假眩光",
+        "en": "fake flare"
+      },
+      "shot": {
+        "motion": "push",
+        "seconds": 8,
+        "framing": "中远景 40mm 背视",
+        "change": "从暗处到开阔水面，桨声与鸟鸣",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "natural shafts of light brighten",
+        "treatment": "40mm medium wide rear view, natural shafts of light brighten, reveal from the setting to the focal detail, water and birds"
+      },
+      "blend": {
+        "zh": "自然景深，前景局部遮幅",
+        "en": "natural depth through partial foreground occlusion"
+      }
+    },
+    {
+      "id": "V14",
+      "category": "V",
+      "name": "赛博朋克",
+      "en": "Cyberpunk",
+      "keywords": [
+        "电子",
+        "科幻",
+        "未来",
+        "雨夜",
+        "sci-fi"
+      ],
+      "mood": "电气",
+      "usage": "电子音乐",
+      "features": "巨构压顶，反光衣料轮廓",
+      "composition": "近景 24mm 仰角",
+      "light": "紫色边光随电子脉冲转青",
+      "palette": [
+        "#090B1B",
+        "#392964",
+        "#882FBE",
+        "#E265EB",
+        "#63F5F9"
+      ],
+      "reference": {
+        "title": "Ridley Scott · Blade Runner",
+        "url": "https://www.bfi.org.uk/film/ec064a2a-f7a8-536a-afa2-ed076aad151f/blade-runner"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V14.webp"
+      },
+      "positive": {
+        "zh": "赛博朋克，巨构压顶，反光衣料轮廓，近景 24mm 仰角，紫色边光随电子脉冲转青",
+        "en": "Cyberpunk, low close view from reflective street to megastructure lights, violet to cyan electronic rim pulses and synth bass, 24mm"
+      },
+      "avoid": {
+        "zh": "全屏高亮",
+        "en": "clipped neon"
+      },
+      "shot": {
+        "motion": "rise",
+        "seconds": 6,
+        "framing": "近景 24mm 仰角",
+        "change": "由街面到高架灯带，合成器低鸣",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "violet rim pulses to cyan",
+        "treatment": "24mm low close, violet rim pulses to cyan, reveal from the setting to the focal detail, synth bass"
+      },
+      "blend": {
+        "zh": "体积光与潮湿的反射层次",
+        "en": "volumetric neon and layered wet reflections"
+      }
+    },
+    {
+      "id": "V15",
+      "category": "V",
+      "name": "蒸汽朋克",
+      "en": "Steampunk",
+      "keywords": [
+        "工业",
+        "黄铜",
+        "齿轮",
+        "蒸汽"
+      ],
+      "mood": "神秘",
+      "usage": "架空世界",
+      "features": "机械骨架穿插烟道",
+      "composition": "远景 35mm 平视",
+      "light": "蒸汽散去，黄铜高光闪现",
+      "palette": [
+        "#271E18",
+        "#755030",
+        "#B78149",
+        "#D6B892",
+        "#E9D6BC"
+      ],
+      "reference": {
+        "title": "宫崎骏 · 天空之城",
+        "url": "https://www.ghibli.jp/works/laputa/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V15.webp"
+      },
+      "positive": {
+        "zh": "蒸汽朋克，机械骨架穿插烟道，远景 35mm 平视，蒸汽散去，黄铜高光闪现",
+        "en": "Steampunk, wide eye-level layers of pipes, gear to airship silhouette, steam clears to brass glints, piston rhythm, 35mm"
+      },
+      "avoid": {
+        "zh": "塑料机壳",
+        "en": "plastic housings"
+      },
+      "shot": {
+        "motion": "left",
+        "seconds": 8,
+        "framing": "远景 35mm 平视",
+        "change": "由齿轮揭开飞艇剪影，活塞节拍",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "steam clears to brass glints",
+        "treatment": "35mm wide, steam clears to brass glints, reveal from the setting to the focal detail, piston rhythm"
+      },
+      "blend": {
+        "zh": "铜色肌理与薄雾交错",
+        "en": "brass tones through vapor"
+      }
+    },
+    {
+      "id": "V16",
+      "category": "V",
+      "name": "复古未来",
+      "en": "Retro Futurism",
+      "keywords": [
+        "太空时代",
+        "复古科幻",
+        "space",
+        "age"
+      ],
+      "mood": "乐观",
+      "usage": "未来产品",
+      "features": "流线舱体与大曲面",
+      "composition": "全景 28mm 低角度",
+      "light": "橘日反射滑过白瓷",
+      "palette": [
+        "#205466",
+        "#6FA7AF",
+        "#E17D48",
+        "#E5BA97",
+        "#F5F1E1"
+      ],
+      "reference": {
+        "title": "Stanley Kubrick · 2001: A Space Odyssey",
+        "url": "https://www.criterion.com/films/35286-2001-a-space-odyssey"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V16.webp"
+      },
+      "positive": {
+        "zh": "复古未来，流线舱体与大曲面，全景 28mm 低角度，橘日反射滑过白瓷",
+        "en": "Retro Futurism, low wide streamlined cockpit to curved towers, orange sun sliding across white ceramic, gliding electronic tone, 28mm"
+      },
+      "avoid": {
+        "zh": "脏污废墟",
+        "en": "grimy ruins"
+      },
+      "shot": {
+        "motion": "right",
+        "seconds": 7,
+        "framing": "全景 28mm 低角度",
+        "change": "座舱掠向高塔，电子滑音",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "orange reflections slide across white",
+        "treatment": "28mm full low angle, orange reflections slide across white, reveal from the setting to the focal detail, gliding synth"
+      },
+      "blend": {
+        "zh": "圆弧轮廓与流线高光",
+        "en": "curving silhouettes with streamlined highlights"
+      }
+    },
+    {
+      "id": "V17",
+      "category": "V",
+      "name": "录像带",
+      "en": "VHS",
+      "keywords": [
+        "VHS",
+        "录像带",
+        "家庭录像",
+        "模拟",
+        "信号",
+        "camcorder"
+      ],
+      "mood": "怀旧",
+      "usage": "私人记忆",
+      "features": "扫描线，边缘色散",
+      "composition": "全景 32mm 平视",
+      "light": "暮色褪成偏粉的暗部",
+      "palette": [
+        "#251D41",
+        "#535583",
+        "#6593AA",
+        "#D4799B",
+        "#F5B896"
+      ],
+      "reference": {
+        "title": "Magnet · V/H/S: Viral",
+        "url": "https://www.magnetreleasing.com/vhsviral/home/"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V17.webp"
+      },
+      "positive": {
+        "zh": "录像带，扫描线，边缘色散，全景 32mm 平视，暮色褪成偏粉的暗部",
+        "en": "VHS, wide eye-level yard with scanlines and chromatic drift, dusk fades pink into porch lights, tape hiss, 32mm"
+      },
+      "avoid": {
+        "zh": "数字锐化",
+        "en": "digital sharpening"
+      },
+      "shot": {
+        "motion": "hand",
+        "seconds": 7,
+        "framing": "全景 32mm 平视",
+        "change": "空院到晚灯，磁带底噪",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "dusk fades pink",
+        "treatment": "32mm wide, scanlines, dusk fades pink, reveal from the setting to the focal detail, tape hiss"
+      },
+      "blend": {
+        "zh": "扫描线、边缘色散与轻微信号漂移",
+        "en": "scanlines, chromatic drift and tracking noise"
+      }
+    },
+    {
+      "id": "V18",
+      "category": "V",
+      "name": "定格动画",
+      "en": "Stop Motion",
+      "keywords": [
+        "模型",
+        "毛毡",
+        "逐帧",
+        "stop-motion"
+      ],
+      "mood": "温暖",
+      "usage": "童话短片",
+      "features": "每秒十二个姿势，手作接缝",
+      "composition": "近景 55mm 桌面高度",
+      "light": "钨灯随翻页略暗",
+      "palette": [
+        "#46261C",
+        "#81502E",
+        "#C8833B",
+        "#C09C75",
+        "#F9E4B1"
+      ],
+      "reference": {
+        "title": "Henry Selick · Coraline",
+        "url": "https://www.focusfeatures.com/article/coraline_2017_eighth-anniversary"
+      },
+      "preview": {
+        "mode": "ai",
+        "src": "assets/V18.webp"
+      },
+      "positive": {
+        "zh": "定格动画，每秒十二个姿势，手作接缝，近景 55mm 桌面高度，钨灯随翻页略暗",
+        "en": "Stop Motion, tabletop close view of handmade seams at twelve poses per second, lamplight dims from page turn to glance up, paper rustle, 55mm"
+      },
+      "avoid": {
+        "zh": "平滑插帧",
+        "en": "interpolation"
+      },
+      "shot": {
+        "motion": "lock",
+        "seconds": 5,
+        "framing": "近景 55mm 桌面高度",
+        "change": "翻开书至读者抬头，纸声轻响",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "tungsten light dims",
+        "treatment": "55mm close, 12 poses per second, tungsten light dims, reveal from the setting to the focal detail, paper rustle"
+      },
+      "blend": {
+        "zh": "每秒十二个姿势，手作接缝清晰可见",
+        "en": "twelve poses per second, tactile hand-made seams"
+      }
+    },
+    {
+      "id": "V19",
+      "category": "V",
+      "name": "动态图形",
+      "en": "Motion Graphics",
+      "keywords": [
+        "MG",
+        "动效",
+        "排版",
+        "动画",
+        "kinetic"
+      ],
+      "mood": "活力",
+      "usage": "知识片头",
+      "features": "矢量轨迹分拍展开，末端缓停",
+      "composition": "全景 正交俯视",
+      "light": "亮色面依次揭开深底",
+      "palette": [
+        "#151929",
+        "#284CCC",
+        "#FF6437",
+        "#F2BD27",
+        "#F9E9CD"
+      ],
+      "reference": {
+        "title": "Saul Bass · Anatomy of a Murder",
+        "url": "https://www.artofthetitle.com/title/anatomy-of-a-murder/"
+      },
+      "preview": {
+        "mode": "motion"
+      },
+      "positive": {
+        "zh": "动态图形，矢量轨迹分拍展开，末端缓停，全景 正交俯视，亮色面依次揭开深底",
+        "en": "Motion Graphics, orthographic full view, colored shapes reveal a dark ground as a point expands into orbital paths, eased stops on syncopated clicks, orthographic"
+      },
+      "avoid": {
+        "zh": "写实景深",
+        "en": "photographic focus blur"
+      },
+      "shot": {
+        "motion": "lock",
+        "seconds": 6,
+        "framing": "全景 正交俯视",
+        "change": "中心点扩展为轨道，切分音点击",
+        "cut": "单一连续镜头，末尾短停",
+        "lighting": "saturated shapes reveal dark ground in stages",
+        "treatment": "orthographic full view, saturated shapes reveal dark ground in stages, reveal from the setting to the focal detail, syncopated clicks"
+      },
+      "blend": {
+        "zh": "矢量轨迹分拍展开，末端缓停",
+        "en": "graphic paths unfold on the beat and ease to rest"
+      }
+    },
+    {
+      "id": "U01",
+      "category": "U",
+      "name": "瑞士网格",
+      "en": "Swiss Style",
+      "keywords": [
+        "瑞士风格",
+        "国际主义",
+        "瑞士排版",
+        "grid"
+      ],
+      "mood": "理性",
+      "usage": "minisite、作品索引",
+      "features": "粗黑标题与小号编号形成强差",
+      "composition": "非对称十二栏，沿左侧基线对齐",
+      "light": "哑白纸面配单点朱红",
+      "palette": [
+        "#181818",
+        "#BB2C18",
+        "#F14327",
+        "#E8E6E0",
+        "#FAFAF6"
+      ],
+      "reference": {
+        "title": "Josef Müller-Brockmann · 国际主义版式",
+        "url": "https://www.moma.org/artists/4154-josef-muller-brockmann"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "瑞士网格，粗黑标题与小号编号形成强差，非对称十二栏，沿左侧基线对齐，哑白纸面配单点朱红",
+        "en": "Swiss Style, left-aligned asymmetric grid, bold grotesk type, small indices and a vermilion accent on matte paper"
+      },
+      "avoid": {
+        "zh": "随意居中",
+        "en": "arbitrary centering"
+      },
+      "tokens": {
+        "font": "Helvetica Neue,Arial,sans-serif",
+        "h1": 64,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 24,
+        "space": 8,
+        "radius": 0,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#181818",
+        "accent": "#BB2C18",
+        "paper": "#FAFAF6"
+      },
+      "components": {
+        "web": "编号目录",
+        "app": "章节索引",
+        "interaction": "链接悬停加下划线",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "numbered directory",
+        "appEn": "chapter index",
+        "task": "展览索引",
+        "taskEn": "exhibition index"
+      },
+      "blend": {
+        "zh": "网格左对齐，粗黑标题与编号形成反差",
+        "en": "left-aligned grid, bold grotesk heading and small indices"
+      }
+    },
+    {
+      "id": "U02",
+      "category": "U",
+      "name": "极简主义",
+      "en": "Minimalism",
+      "keywords": [
+        "极简",
+        "留白",
+        "极简排版",
+        "minimal"
+      ],
+      "mood": "静谧",
+      "usage": "画廊、专注阅读",
+      "features": "只留一级主操作与克制细线",
+      "composition": "单焦点，宽阔边距",
+      "light": "中性背景，图片无阴影",
+      "palette": [
+        "#1C1E1E",
+        "#474D47",
+        "#919D93",
+        "#D3D5CC",
+        "#FAFAF7"
+      ],
+      "reference": {
+        "title": "Dieter Rams · 设计原则",
+        "url": "https://www.vitsoe.com/us/about/good-design"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "极简主义，只留一级主操作与克制细线，单焦点，宽阔边距，中性背景，图片无阴影",
+        "en": "Minimalism, one primary action, wide margins, hairline divisions and neutral shadowless images"
+      },
+      "avoid": {
+        "zh": "装饰边框",
+        "en": "ornament"
+      },
+      "tokens": {
+        "font": "system-ui,sans-serif",
+        "h1": 48,
+        "h2": 22,
+        "body": 17,
+        "lineHeight": 1.6,
+        "columns": 8,
+        "gap": 24,
+        "space": 8,
+        "radius": 4,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#1C1E1E",
+        "accent": "#474D47",
+        "paper": "#FAFAF7"
+      },
+      "components": {
+        "web": "单幅画廊",
+        "app": "全屏阅读器",
+        "interaction": "切换时保留阅读位置",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "single-image gallery",
+        "appEn": "fullscreen reader",
+        "task": "阅读画廊",
+        "taskEn": "reading gallery"
+      },
+      "blend": {
+        "zh": "仅保留必要字样，大幅留白",
+        "en": "essential lettering only, generous whitespace"
+      }
+    },
+    {
+      "id": "U03",
+      "category": "U",
+      "name": "新粗野主义",
+      "en": "Neo-Brutalism",
+      "keywords": [
+        "新粗野",
+        "新野兽",
+        "大胆",
+        "brutal"
+      ],
+      "mood": "活力",
+      "usage": "活动票务、潮牌",
+      "features": "粗线硬阴影，按键像印章",
+      "composition": "大字跨栏，模块错位",
+      "light": "柠檬黄衬纯黑",
+      "palette": [
+        "#161512",
+        "#373124",
+        "#DAAFFF",
+        "#FDDA30",
+        "#FFFDEF"
+      ],
+      "reference": {
+        "title": "Gumroad · 销售页",
+        "url": "https://gumroad.com/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "新粗野主义，粗线硬阴影，按键像印章，大字跨栏，模块错位，柠檬黄衬纯黑",
+        "en": "Neo-Brutalism, oversized spanning type, heavy keylines, hard offset shadows and stamp buttons in lemon and black"
+      },
+      "avoid": {
+        "zh": "模糊投影",
+        "en": "blurred shadows"
+      },
+      "tokens": {
+        "font": "Arial Black,system-ui,sans-serif",
+        "h1": 60,
+        "h2": 28,
+        "body": 18,
+        "lineHeight": 1.6,
+        "columns": 8,
+        "gap": 24,
+        "space": 8,
+        "radius": 0,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#161512",
+        "accent": "#373124",
+        "paper": "#FFFDEF"
+      },
+      "components": {
+        "web": "票券横幅",
+        "app": "抢票按钮",
+        "interaction": "按下右移两像素并加勾",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "ticket banner",
+        "appEn": "ticket button",
+        "task": "活动票务",
+        "taskEn": "ticketing"
+      },
+      "blend": {
+        "zh": "粗字配硬边错位阴影",
+        "en": "heavy text with offset shadows"
+      }
+    },
+    {
+      "id": "U04",
+      "category": "U",
+      "name": "玻璃拟态",
+      "en": "Glassmorphism",
+      "keywords": [
+        "玻璃",
+        "毛玻璃",
+        "acrylic",
+        "blur"
+      ],
+      "mood": "通透",
+      "usage": "音乐、天气",
+      "features": "半透明面板以细描边划界",
+      "composition": "浮层框住单个信息组",
+      "light": "彩色背景透过磨砂，文字区叠暗衬",
+      "palette": [
+        "#F6FAFF",
+        "#C4E7FF",
+        "#8BB1DA",
+        "#3E5486",
+        "#192139"
+      ],
+      "reference": {
+        "title": "Microsoft Fluent · Acrylic",
+        "url": "https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "玻璃拟态，半透明面板以细描边划界，浮层框住单个信息组，彩色背景透过磨砂，文字区叠暗衬",
+        "en": "Glassmorphism, one translucent panel with thin rims, blurred color behind an opaque dark text backing"
+      },
+      "avoid": {
+        "zh": "低反差叠字",
+        "en": "low contrast text"
+      },
+      "tokens": {
+        "font": "system-ui,sans-serif",
+        "h1": 44,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 24,
+        "space": 8,
+        "radius": 22,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#F6FAFF",
+        "accent": "#C4E7FF",
+        "paper": "#192139"
+      },
+      "components": {
+        "web": "浮层面板",
+        "app": "播放控制栏",
+        "interaction": "减少透明度时切实底",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "frosted panel",
+        "appEn": "playback bar",
+        "task": "氛围播放器",
+        "taskEn": "ambient player"
+      },
+      "blend": {
+        "zh": "文字下保留深色衬底",
+        "en": "dark backing behind type"
+      }
+    },
+    {
+      "id": "U05",
+      "category": "U",
+      "name": "拟物化",
+      "en": "Skeuomorphism",
+      "keywords": [
+        "拟物",
+        "皮革",
+        "收音机",
+        "texture"
+      ],
+      "mood": "怀旧",
+      "usage": "音频设备、仪表",
+      "features": "模拟实体旋钮刻度",
+      "composition": "读数在上，控制在下",
+      "light": "拉丝面与内嵌暗槽",
+      "palette": [
+        "#F6EDD8",
+        "#F2C47D",
+        "#A8783D",
+        "#584234",
+        "#30241D"
+      ],
+      "reference": {
+        "title": "Apple · iOS 6",
+        "url": "https://www.apple.com/in/newsroom/2012/06/11Apple-Previews-iOS-6-With-All-New-Maps-Siri-Features-Facebook-Integration-Shared-Photo-Streams-New-Passbook-App/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "拟物化，模拟实体旋钮刻度，读数在上，控制在下，拉丝面与内嵌暗槽",
+        "en": "Skeuomorphism, physical knobs under readouts, brushed surfaces and recessed grooves"
+      },
+      "avoid": {
+        "zh": "装饰遮住刻度",
+        "en": "hidden scale marks"
+      },
+      "tokens": {
+        "font": "Georgia,serif",
+        "h1": 40,
+        "h2": 22,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 8,
+        "gap": 12,
+        "space": 4,
+        "radius": 10,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#F6EDD8",
+        "accent": "#F2C47D",
+        "paper": "#30241D"
+      },
+      "components": {
+        "web": "调音台",
+        "app": "音量旋钮",
+        "interaction": "旋钮同步显示数值并支持步进",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "mixing board",
+        "appEn": "volume dial",
+        "task": "音频控制台",
+        "taskEn": "audio console"
+      },
+      "blend": {
+        "zh": "刻度式小字与读数分离",
+        "en": "scale labels isolated from readouts"
+      }
+    },
+    {
+      "id": "U06",
+      "category": "U",
+      "name": "便当网格",
+      "en": "Bento Grid",
+      "keywords": [
+        "Bento",
+        "网格",
+        "Bento",
+        "卡片",
+        "便当盒"
+      ],
+      "mood": "亲切",
+      "usage": "功能概览、主页",
+      "features": "卡片跨格，圆角统一",
+      "composition": "一大两小，共用横纵间隙",
+      "light": "柔光浅灰，重点卡跳色",
+      "palette": [
+        "#191C21",
+        "#333B9B",
+        "#9EA6FB",
+        "#DDF3A6",
+        "#F1F2F6"
+      ],
+      "reference": {
+        "title": "Apple · Mac 产品功能分区",
+        "url": "https://www.apple.com/mac/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "便当网格，卡片跨格，圆角统一，一大两小，共用横纵间隙，柔光浅灰，重点卡跳色",
+        "en": "Bento Grid, one large tile with two small aligned modules, even gutters, soft gray and a bold feature tile"
+      },
+      "avoid": {
+        "zh": "均分所有卡",
+        "en": "equal tile weights"
+      },
+      "tokens": {
+        "font": "system-ui,sans-serif",
+        "h1": 52,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 24,
+        "space": 8,
+        "radius": 20,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#191C21",
+        "accent": "#333B9B",
+        "paper": "#F1F2F6"
+      },
+      "components": {
+        "web": "跨栏功能卡",
+        "app": "双列快捷入口",
+        "interaction": "整卡可点并显示边框焦点",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "spanning feature cards",
+        "appEn": "two-column shortcuts",
+        "task": "创作空间",
+        "taskEn": "creative workspace"
+      },
+      "blend": {
+        "zh": "分区标题沿网格对齐",
+        "en": "tile headings aligned to the grid"
+      }
+    },
+    {
+      "id": "U07",
+      "category": "U",
+      "name": "材料设计",
+      "en": "Material Design",
+      "keywords": [
+        "Material",
+        "谷歌",
+        "M3",
+        "material"
+      ],
+      "mood": "明快",
+      "usage": "效率工具、设置",
+      "features": "色调表面区分层级",
+      "composition": "导航轨配内容面板",
+      "light": "浮起按钮和轻投影",
+      "palette": [
+        "#1D1B20",
+        "#675083",
+        "#BFA6E3",
+        "#EADDFF",
+        "#FFF7FF"
+      ],
+      "reference": {
+        "title": "Google · Material Design 3",
+        "url": "https://m3.material.io/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "材料设计，色调表面区分层级，导航轨配内容面板，浮起按钮和轻投影",
+        "en": "Material Design, tonal surfaces, navigation rail beside content, elevated action with light shadow"
+      },
+      "avoid": {
+        "zh": "随意叠影",
+        "en": "random elevation"
+      },
+      "tokens": {
+        "font": "Roboto,system-ui,sans-serif",
+        "h1": 45,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 12,
+        "space": 4,
+        "radius": 24,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#1D1B20",
+        "accent": "#675083",
+        "paper": "#FFF7FF"
+      },
+      "components": {
+        "web": "侧导航轨",
+        "app": "悬浮主按钮",
+        "interaction": "触碰显色并提供撤销",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "navigation rail",
+        "appEn": "floating action",
+        "task": "任务清单",
+        "taskEn": "task list"
+      },
+      "blend": {
+        "zh": "圆润标题与色调分区",
+        "en": "rounded headings and tonal sections"
+      }
+    },
+    {
+      "id": "U08",
+      "category": "U",
+      "name": "杂志风",
+      "en": "Editorial",
+      "keywords": [
+        "杂志风格",
+        "报刊",
+        "排版",
+        "出版",
+        "editorial"
+      ],
+      "mood": "沉静",
+      "usage": "长文、专题",
+      "features": "衬线大标题，页眉刊期与图注",
+      "composition": "跨栏头图，正文窄行",
+      "light": "纸白底，发丝线",
+      "palette": [
+        "#231F1B",
+        "#8F3020",
+        "#AA8068",
+        "#DBD6C9",
+        "#FAFAF2"
+      ],
+      "reference": {
+        "title": "纽约时报 · 数字版",
+        "url": "https://www.nytimes.com/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "杂志风，衬线大标题，页眉刊期与图注，跨栏头图，正文窄行，纸白底，发丝线",
+        "en": "Editorial, serif masthead, captions and issue date, spanning image over narrow text columns on paper white"
+      },
+      "avoid": {
+        "zh": "过长行宽",
+        "en": "overlong lines"
+      },
+      "tokens": {
+        "font": "Songti SC,Georgia,serif",
+        "h1": 58,
+        "h2": 26,
+        "body": 18,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 18,
+        "space": 6,
+        "radius": 0,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#231F1B",
+        "accent": "#8F3020",
+        "paper": "#FAFAF2"
+      },
+      "components": {
+        "web": "专题头图",
+        "app": "字号切换",
+        "interaction": "标明已读位置",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "feature spread",
+        "appEn": "font-size controls",
+        "task": "阅读专题",
+        "taskEn": "feature story"
+      },
+      "blend": {
+        "zh": "衬线刊名与小号图注沿栏线对齐",
+        "en": "serif masthead and compact captions aligned to columns"
+      }
+    },
+    {
+      "id": "U09",
+      "category": "U",
+      "name": "数据工具",
+      "en": "Data Dense",
+      "keywords": [
+        "表格",
+        "数据",
+        "carbon",
+        "dashboard"
+      ],
+      "mood": "理性",
+      "usage": "管理台、观测工具",
+      "features": "数字等宽，标签短促",
+      "composition": "紧凑行与冻结首列",
+      "light": "中性灰阶，选行冷蓝",
+      "palette": [
+        "#161616",
+        "#0043CE",
+        "#4589FF",
+        "#D0E2FF",
+        "#F4F4F4"
+      ],
+      "reference": {
+        "title": "IBM · Carbon Design System",
+        "url": "https://carbondesignsystem.com/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "数据工具，数字等宽，标签短促，紧凑行与冻结首列，中性灰阶，选行冷蓝",
+        "en": "Data Dense, tabular figures in tight rows with pinned labels and blue selection on neutral gray"
+      },
+      "avoid": {
+        "zh": "花哨动效",
+        "en": "decorative motion"
+      },
+      "tokens": {
+        "font": "Menlo,monospace",
+        "h1": 36,
+        "h2": 20,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 16,
+        "gap": 12,
+        "space": 4,
+        "radius": 0,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#161616",
+        "accent": "#0043CE",
+        "paper": "#F4F4F4"
+      },
+      "components": {
+        "web": "筛选表格",
+        "app": "指标清单",
+        "interaction": "排序图标同步朗读",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "filter table",
+        "appEn": "metric list",
+        "task": "数据概览",
+        "taskEn": "data overview"
+      },
+      "blend": {
+        "zh": "数字等宽，小标签对齐",
+        "en": "tabular figures, aligned labels"
+      }
+    },
+    {
+      "id": "U10",
+      "category": "U",
+      "name": "暗色界面",
+      "en": "Dark Interface",
+      "keywords": [
+        "深色界面",
+        "暗色",
+        "音乐",
+        "科技",
+        "dark"
+      ],
+      "mood": "电气",
+      "usage": "音乐软件、代码工具",
+      "features": "暗面分级，高亮只指示状态",
+      "composition": "焦点区居中，控制栏贴底",
+      "light": "近黑背景，冷色细线发光",
+      "palette": [
+        "#F3F6FA",
+        "#72E9FF",
+        "#DE5FB4",
+        "#252A3C",
+        "#0E1017"
+      ],
+      "reference": {
+        "title": "Vercel · Geist",
+        "url": "https://vercel.com/geist/introduction"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "暗色界面，暗面分级，高亮只指示状态，焦点区居中，控制栏贴底，近黑背景，冷色细线发光",
+        "en": "Dark Interface, central focus and bottom controls, tiered near-black surfaces with fine luminous cool accents"
+      },
+      "avoid": {
+        "zh": "整屏霓虹",
+        "en": "all-over glow"
+      },
+      "tokens": {
+        "font": "system-ui,sans-serif",
+        "h1": 48,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 24,
+        "space": 8,
+        "radius": 12,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#F3F6FA",
+        "accent": "#72E9FF",
+        "paper": "#0E1017"
+      },
+      "components": {
+        "web": "波形控制栏",
+        "app": "媒体播放器",
+        "interaction": "播放暂停切换文字与图标",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "waveform controls",
+        "appEn": "media player",
+        "task": "音乐播放器",
+        "taskEn": "music player"
+      },
+      "blend": {
+        "zh": "暗底细字，仅重点发光",
+        "en": "fine type on dark, restrained glow"
+      }
+    },
+    {
+      "id": "U11",
+      "category": "U",
+      "name": "复古游戏",
+      "en": "Arcade",
+      "keywords": [
+        "游戏化",
+        "UI",
+        "像素",
+        "复古电子",
+        "8-bit"
+      ],
+      "mood": "俏皮",
+      "usage": "习惯打卡、积分",
+      "features": "点阵徽章与分段进度",
+      "composition": "状态栏与任务区分离",
+      "light": "靛蓝底，荧光实色边",
+      "palette": [
+        "#FAF5FE",
+        "#C9F868",
+        "#F476A7",
+        "#4849A2",
+        "#202359"
+      ],
+      "reference": {
+        "title": "Nintendo · Game Boy",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy/Game-Boy-627031.html"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "复古游戏，点阵徽章与分段进度，状态栏与任务区分离，靛蓝底，荧光实色边",
+        "en": "Arcade, chunky badges and segmented progress below a status bar, crisp lime edges on indigo"
+      },
+      "avoid": {
+        "zh": "闪烁文字",
+        "en": "flashing text"
+      },
+      "tokens": {
+        "font": "Menlo,monospace",
+        "h1": 44,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 8,
+        "gap": 12,
+        "space": 4,
+        "radius": 0,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#FAF5FE",
+        "accent": "#C9F868",
+        "paper": "#202359"
+      },
+      "components": {
+        "web": "成就墙",
+        "app": "打卡进度条",
+        "interaction": "完成后数字与勾号同时更新",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "achievement grid",
+        "appEn": "check-in progress",
+        "task": "习惯打卡",
+        "taskEn": "habit tracker"
+      },
+      "blend": {
+        "zh": "点阵字形，整数像素对齐",
+        "en": "pixel type, integer alignment"
+      }
+    },
+    {
+      "id": "U12",
+      "category": "U",
+      "name": "扁平化",
+      "en": "Flat Design",
+      "keywords": [
+        "扁平",
+        "无投影",
+        "flat"
+      ],
+      "mood": "清爽",
+      "usage": "团队协作、导航",
+      "features": "实色图标，动作层级分明",
+      "composition": "横向工具栏配列表",
+      "light": "纯色平涂，无深度暗示",
+      "palette": [
+        "#172B4D",
+        "#0052CC",
+        "#36B37E",
+        "#FFD451",
+        "#F5F8FD"
+      ],
+      "reference": {
+        "title": "Nielsen Norman Group · Flat Design",
+        "url": "https://www.nngroup.com/articles/flat-design/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "扁平化，实色图标，动作层级分明，横向工具栏配列表，纯色平涂，无深度暗示",
+        "en": "Flat Design, solid icons and clear actions above a list, flat fills without simulated depth"
+      },
+      "avoid": {
+        "zh": "靠阴影区分按钮",
+        "en": "shadow-only affordances"
+      },
+      "tokens": {
+        "font": "system-ui,sans-serif",
+        "h1": 40,
+        "h2": 22,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 12,
+        "gap": 24,
+        "space": 8,
+        "radius": 6,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#172B4D",
+        "accent": "#0052CC",
+        "paper": "#F5F8FD"
+      },
+      "components": {
+        "web": "团队列表",
+        "app": "底部选项卡",
+        "interaction": "选中项附图标与文字",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "team list",
+        "appEn": "bottom tabs",
+        "task": "团队进展",
+        "taskEn": "team progress"
+      },
+      "blend": {
+        "zh": "实色短标签",
+        "en": "solid short labels"
+      }
+    },
+    {
+      "id": "U13",
+      "category": "U",
+      "name": "包豪斯",
+      "en": "Bauhaus",
+      "keywords": [
+        "几何",
+        "原色",
+        "Bauhaus"
+      ],
+      "mood": "活力",
+      "usage": "展览、设计学院",
+      "features": "圆方三角参与导航",
+      "composition": "不对称重心，几何模块拼合",
+      "light": "原色平面与黑线",
+      "palette": [
+        "#181918",
+        "#183E91",
+        "#E94A29",
+        "#F6C633",
+        "#F7F0DE"
+      ],
+      "reference": {
+        "title": "Walter Gropius · Bauhaus Dessau",
+        "url": "https://bauhaus-dessau.de/orte/bauhausgebaeude/"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "包豪斯，圆方三角参与导航，不对称重心，几何模块拼合，原色平面与黑线",
+        "en": "Bauhaus, primary circles and wedges balance asymmetric modular type and black rules"
+      },
+      "avoid": {
+        "zh": "繁复花纹",
+        "en": "floral decoration"
+      },
+      "tokens": {
+        "font": "Futura,system-ui,sans-serif",
+        "h1": 60,
+        "h2": 24,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 6,
+        "gap": 24,
+        "space": 8,
+        "radius": 0,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#181918",
+        "accent": "#183E91",
+        "paper": "#F7F0DE"
+      },
+      "components": {
+        "web": "几何展签",
+        "app": "日程方块",
+        "interaction": "形状变化同时显示标签",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "exhibit label",
+        "appEn": "schedule tiles",
+        "task": "展览日程",
+        "taskEn": "show schedule"
+      },
+      "blend": {
+        "zh": "原色几何与无衬线标题",
+        "en": "primary geometric sans headings"
+      }
+    },
+    {
+      "id": "U14",
+      "category": "U",
+      "name": "新拟态",
+      "en": "Neumorphism",
+      "keywords": [
+        "柔拟物",
+        "软浮雕",
+        "neumorphic"
+      ],
+      "mood": "柔和",
+      "usage": "智能家居、计时器",
+      "features": "控件与背景同色，凸起与凹陷成对",
+      "composition": "宽间隔的控制组",
+      "light": "左上白光，右下柔影",
+      "palette": [
+        "#1A3345",
+        "#155E70",
+        "#78AAB7",
+        "#C2CFDB",
+        "#E3EAF0"
+      ],
+      "reference": {
+        "title": "Adam Giebl · Neumorphism.io",
+        "url": "https://github.com/adamgiebl/neumorphism"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "新拟态，控件与背景同色，凸起与凹陷成对，宽间隔的控制组，左上白光，右下柔影",
+        "en": "Neumorphism, spacious tone-on-tone controls, paired upper-left light and lower-right shadows, outlined pressed state"
+      },
+      "avoid": {
+        "zh": "仅用阴影指示状态",
+        "en": "shadow-only states"
+      },
+      "tokens": {
+        "font": "system-ui,sans-serif",
+        "h1": 40,
+        "h2": 22,
+        "body": 16,
+        "lineHeight": 1.6,
+        "columns": 8,
+        "gap": 24,
+        "space": 8,
+        "radius": 20,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#1A3345",
+        "accent": "#155E70",
+        "paper": "#E3EAF0"
+      },
+      "components": {
+        "web": "设备开关",
+        "app": "计时控制",
+        "interaction": "按下添加高对比描边与文字",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "device switches",
+        "appEn": "timer controls",
+        "task": "专注计时器",
+        "taskEn": "focus timer"
+      },
+      "blend": {
+        "zh": "高反差字形配柔影",
+        "en": "high contrast type and soft shadows"
+      }
+    },
+    {
+      "id": "U15",
+      "category": "U",
+      "name": "装饰艺术",
+      "en": "Art Deco",
+      "keywords": [
+        "爵士",
+        "金色",
+        "对称",
+        "deco"
+      ],
+      "mood": "奢华",
+      "usage": "酒店、典藏品",
+      "features": "扇形纹样和几何金线",
+      "composition": "中轴对称，细框套叠",
+      "light": "墨绿与香槟金的缎面质感",
+      "palette": [
+        "#F9EAC4",
+        "#E6C788",
+        "#B48A46",
+        "#26443E",
+        "#112E2A"
+      ],
+      "reference": {
+        "title": "Émile-Jacques Ruhlmann · The Met",
+        "url": "https://www.metmuseum.org/exhibitions/listings/2004/ruhlmann"
+      },
+      "preview": {
+        "mode": "ui"
+      },
+      "positive": {
+        "zh": "装饰艺术，扇形纹样和几何金线，中轴对称，细框套叠，墨绿与香槟金的缎面质感",
+        "en": "Art Deco, axial symmetry, stepped hairline frames and gilded fans on deep green satin"
+      },
+      "avoid": {
+        "zh": "廉价发光",
+        "en": "heavy bloom"
+      },
+      "tokens": {
+        "font": "Georgia,Songti SC,serif",
+        "h1": 50,
+        "h2": 24,
+        "body": 17,
+        "lineHeight": 1.6,
+        "columns": 8,
+        "gap": 24,
+        "space": 8,
+        "radius": 2,
+        "breakpoint": 720,
+        "mobileColumns": 4,
+        "touch": 44,
+        "contrast": 4.5,
+        "ink": "#F9EAC4",
+        "accent": "#E6C788",
+        "paper": "#112E2A"
+      },
+      "components": {
+        "web": "预约展板",
+        "app": "会员礼卡",
+        "interaction": "焦点框加粗且留出轮廓间距",
+        "responsive": "小于 720px 采用四栏单列流，标题缩至 32px，保留 16px 页边距，触控区至少 44px",
+        "webEn": "reservation panel",
+        "appEn": "member pass",
+        "task": "酒店预约",
+        "taskEn": "hotel reservations"
+      },
+      "blend": {
+        "zh": "细金线与中轴字距",
+        "en": "gilded rules and spaced axial type"
+      }
+    }
+  ]
+}
