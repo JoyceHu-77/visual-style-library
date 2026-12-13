@@ -1,0 +1,854 @@
+{
+  "version": 1,
+  "source": "观象 · 人物与 IP。原创角色，AI 预生成参考图，样张细节会随画法变化。",
+  "guide": {
+    "zh": "按 role、style 连接样张。固定 identity 和 lock，只换造型、动作、场景与镜头。自定义时完整替换身份及原角色动作、体态约束。支持参考图时上传同一角色单图，说明保留身份还是只取画风，逐次核对结果。",
+    "en": "Join samples by role and style. Preserve identity and lock while varying design, action, scene and camera. Replace the whole identity, action and anatomy for a custom subject. If supported, attach a single matching reference, specify its scope and review each result."
+  },
+  "roles": [
+    {
+      "id": "lin",
+      "name": "林夏",
+      "en": "Lin",
+      "kind": "人物",
+      "keywords": [
+        "女性",
+        "woman",
+        "human",
+        "短发",
+        "眼镜"
+      ],
+      "identity": {
+        "zh": "林夏，成年东亚女性，身形修长，齐刘海黑色短波波头，圆形琥珀色镜框。姜黄色翻领外套内搭浅色上衣，深青色阔腿长裤，白色低帮鞋",
+        "en": "Lin, an adult East Asian woman with a slender build, a short black bob with straight bangs and round amber glasses. Mustard collared jacket over a light top, dark teal wide-leg trousers and low white shoes"
+      },
+      "lock": {
+        "zh": "保留成年面貌、齐刘海与镜框的相对位置、外套和长裤的配色",
+        "en": "Keep her adult features, bangs aligned over the round frames and the same jacket and trouser colors"
+      },
+      "pose": {
+        "zh": "自然站立，双肩放松，脸微偏向一侧，嘴角带着浅笑",
+        "en": "Relaxed standing pose, shoulders at ease, face angled slightly to one side with a soft smile"
+      },
+      "action": {
+        "zh": "视线先移向侧面，微微转头，嘴角扬起",
+        "en": "Glance to one side, turn the head slightly and form a small smile"
+      },
+      "anatomy": {
+        "zh": "双肩放松，转动由颈部带动，发梢稍迟落定，镜框贴合鼻梁",
+        "en": "Relax the shoulders, lead with the neck and let the hair tips settle a beat later. Glasses stay seated on the nose"
+      },
+      "sheet": {
+        "style": "C02",
+        "src": "assets/characters/C02-lin-sheet.png"
+      }
+    },
+    {
+      "id": "yuzu",
+      "name": "柚子",
+      "en": "Yuzu",
+      "kind": "四足猫",
+      "keywords": [
+        "橘猫",
+        "猫咪",
+        "宠物",
+        "小猫",
+        "cat",
+        "kitten",
+        "橘白"
+      ],
+      "identity": {
+        "zh": "柚子，四足橘色虎斑猫，三角耳，白口鼻、白胸和白袜爪。颈系青绿色三角巾，一条带深浅环纹的蓬松长尾",
+        "en": "Yuzu, a quadruped orange tabby cat with triangular ears, a white muzzle, white chest and white sock paws. A teal triangular bandana around the neck and one fluffy ringed tail"
+      },
+      "lock": {
+        "zh": "保持猫科四足骨架、白斑边界、尾环次序和三角巾颜色",
+        "en": "Keep feline quadruped anatomy, white patch boundaries, the order of tail rings and the bandana color"
+      },
+      "pose": {
+        "zh": "安静坐着，耳尖偏向一侧，下巴微抬，尾尖轻弯",
+        "en": "Seated quietly, ears angled to one side, chin slightly raised and tail tip gently curved"
+      },
+      "action": {
+        "zh": "安静坐着，耳尖转向一侧，微抬下巴，尾尖轻扫一次",
+        "en": "Sit quietly, angle the ears to one side, lift the chin slightly and sweep the tail tip once"
+      },
+      "anatomy": {
+        "zh": "脊柱自然弯曲，重心落在支撑爪或后臀，落地的爪不滑动。保持猫的步态和关节方向，不直立、不做手势",
+        "en": "Curve the spine naturally and carry weight through supporting paws or haunches. Planted paws stay still. Preserve feline gait and joint direction, with no upright stance or hand gestures"
+      },
+      "sheet": {
+        "style": "C03",
+        "src": "assets/characters/C03-yuzu-sheet.png"
+      }
+    },
+    {
+      "id": "momo",
+      "name": "麦麦",
+      "en": "Momo",
+      "kind": "拟人狗",
+      "keywords": [
+        "小狗",
+        "犬",
+        "比格",
+        "dog",
+        "beagle",
+        "puppy",
+        "背带裤"
+      ],
+      "identity": {
+        "zh": "麦麦，双足直立的拟人小猎犬，圆鼻，棕色长垂耳，白色额纹连着白口鼻。米色短袖上衣，蓝色卷边背带裤，胸前方口袋，白色爪尖",
+        "en": "Momo, an upright bipedal beagle with a round nose, long brown floppy ears and a white blaze meeting a white muzzle. Cream short-sleeve tee, blue cuffed overalls with a square bib pocket and white paw tips"
+      },
+      "lock": {
+        "zh": "固定直立双足体态、口鼻与耳形、额纹和背带裤结构",
+        "en": "Preserve the upright biped stance, muzzle and ear shapes, blaze and construction of the overalls"
+      },
+      "pose": {
+        "zh": "双足直立，两只前爪自然垂在身侧，头微仰，张嘴微笑",
+        "en": "Standing upright on two feet, both forepaws hanging naturally at the sides, head slightly raised in an open-mouthed smile"
+      },
+      "action": {
+        "zh": "歪头微笑，抬起一只前爪轻轻招呼一次",
+        "en": "Tilt the head, smile and lift one forepaw in a gentle greeting"
+      },
+      "anatomy": {
+        "zh": "双脚承重，前爪作为手臂活动，垂耳略滞后回落。保留爪形，始终直立",
+        "en": "Carry weight on the two hind feet and move the forepaws as arms. Let the ears settle with a slight delay. Keep paw shapes and stay upright"
+      },
+      "sheet": {
+        "style": "C07",
+        "src": "assets/characters/C07-momo-sheet.png"
+      }
+    },
+    {
+      "id": "dodo",
+      "name": "豆灯",
+      "en": "Dodo",
+      "kind": "机器人",
+      "keywords": [
+        "机器",
+        "robot",
+        "机械",
+        "玩具",
+        "AI",
+        "天线"
+      ],
+      "identity": {
+        "zh": "豆灯，双足小机器人，薄荷色圆角方头，深色面屏上两盏琥珀色竖椭圆眼灯，头顶一根橙色球头天线。奶白色短躯干，深灰关节，薄荷色手套形手掌与靴形脚",
+        "en": "Dodo, a little biped robot with a rounded mint-green box head, two amber oval eye lights on a dark screen and a single orange ball-tipped antenna on top. Short ivory torso, gray joints, mint mitten hands and boot-shaped feet"
+      },
+      "lock": {
+        "zh": "固定面屏比例、两盏眼灯的间距、天线数量和关节连接",
+        "en": "Maintain the screen proportions, spacing of both eye lights, one antenna and the joint connections"
+      },
+      "pose": {
+        "zh": "双脚稳稳着地，头部略偏，两盏琥珀色眼灯等亮",
+        "en": "Both feet firmly planted, head tilted slightly, two amber eye lights of equal brightness"
+      },
+      "action": {
+        "zh": "头部轻轻侧倾，两盏眼灯同步变亮一次",
+        "en": "Tilt the head slightly and brighten both eye lights once in sync"
+      },
+      "anatomy": {
+        "zh": "只沿机械转轴活动，外壳保持刚性，脚底贴地，天线随头部转动",
+        "en": "Move on mechanical pivots, keep the shell rigid and feet planted. The antenna follows the head"
+      },
+      "sheet": {
+        "style": "C09",
+        "src": "assets/characters/C09-dodo-sheet.png"
+      }
+    }
+  ],
+  "styles": [
+    {
+      "id": "C01",
+      "name": "写实摄影",
+      "en": "Studio Photography",
+      "usage": "实拍合成、广告角色定妆",
+      "shape": {
+        "zh": "贴近对象的自然比例，边缘随焦面渐软",
+        "en": "Lifelike proportions and contours that soften gently with depth"
+      },
+      "color": {
+        "zh": "保留固有色，暖灰中间调承接亮部与投影",
+        "en": "Local colors linked by warm gray midtones"
+      },
+      "material": {
+        "zh": "柔光棚拍，细微表面纹理和接地阴影清晰可见",
+        "en": "Diffused studio lighting, fine surface texture and distinct contact shadows"
+      },
+      "motion": {
+        "zh": "重心先移，惯性逐渐减弱，细节随焦点自然变化",
+        "en": "Shift weight first, let inertia decay and retain natural focus falloff"
+      },
+      "avoid": {
+        "zh": "蜡感磨皮、广角拉伸",
+        "en": "waxy smoothing and wide-angle distortion"
+      },
+      "keywords": [
+        "写实",
+        "摄影",
+        "真人",
+        "photo",
+        "realistic"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "半写实概念厚涂",
+      "en": "Painterly Concept Art",
+      "usage": "故事关键帧、冒险题材海报",
+      "shape": {
+        "zh": "大块明暗切出体积，轮廓受光处断开",
+        "en": "Sculpt believable volumes in broad planes with broken lit contours"
+      },
+      "color": {
+        "zh": "金色轮廓光对照低饱和冷紫阴影",
+        "en": "Gold rim light against muted violet shadows"
+      },
+      "material": {
+        "zh": "宽笔斜扫，亮面堆叠干厚笔触，焦点边缘锐利",
+        "en": "Diagonal bristle strokes, raised opaque highlights and crisp focal edges"
+      },
+      "motion": {
+        "zh": "分清蓄力与停顿，笔触贴着体块转动",
+        "en": "Separate anticipation from the hold and bind strokes to moving volumes"
+      },
+      "avoid": {
+        "zh": "全图同样锐利、笔刷逐帧闪烁",
+        "en": "uniform sharpness or flickering strokes"
+      },
+      "keywords": [
+        "油画",
+        "厚涂",
+        "concept",
+        "impasto"
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "动漫赛璐璐",
+      "en": "Cel Animation",
+      "usage": "动画分镜、表情演出",
+      "shape": {
+        "zh": "头部略放大，外轮廓利落，转折处线宽收细",
+        "en": "Slightly larger head, clean outlines tapering at turns"
+      },
+      "color": {
+        "zh": "高纯度底色配两级硬边阴影",
+        "en": "Saturated base colors with two hard-edged shadow tones"
+      },
+      "material": {
+        "zh": "平涂色块，只在转面留小片亮斑",
+        "en": "Flat fills with small highlights on turning planes"
+      },
+      "motion": {
+        "zh": "先定关键姿势，过渡干净，末拍稍停",
+        "en": "Use clear key poses, clean transitions and a short final hold"
+      },
+      "avoid": {
+        "zh": "空气刷渐变、线宽抖动",
+        "en": "airbrushed gradients or unstable line weight"
+      },
+      "keywords": [
+        "日漫",
+        "二次元",
+        "anime",
+        "卡通"
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "绘本水彩",
+      "en": "Watercolor Storybook",
+      "usage": "儿童读物、睡前故事",
+      "shape": {
+        "zh": "柔和自然比例，轮廓时隐时现，焦点留细线",
+        "en": "Soft natural proportions, lost and found edges, fine lines near the focal point"
+      },
+      "color": {
+        "zh": "透明暖色层叠，浅紫灰压住暗部，纸白透出",
+        "en": "Transparent warm washes, pale violet-gray shadows and exposed paper white"
+      },
+      "material": {
+        "zh": "粗纹纸上湿画晕开，干笔补少量细节",
+        "en": "Wet blooms on textured paper with sparse dry-brush details"
+      },
+      "motion": {
+        "zh": "动作轻缓，纸纹静止，水痕随形",
+        "en": "Move gently, anchor paper grain and attach wash edges to the forms"
+      },
+      "avoid": {
+        "zh": "不透明黑边、纸纹游走",
+        "en": "opaque black outlines or drifting paper grain"
+      },
+      "keywords": [
+        "水彩",
+        "童书",
+        "watercolour"
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "扁平矢量吉祥物",
+      "en": "Vector Mascot",
+      "usage": "品牌吉祥物、小尺寸贴纸",
+      "shape": {
+        "zh": "放大头部，肢体化成圆弧，负形一眼可辨",
+        "en": "Enlarge the head, simplify limbs into arcs and preserve legible negative space"
+      },
+      "color": {
+        "zh": "少量相邻纯色分区，以明度差分层",
+        "en": "Few clean local colors separated by value"
+      },
+      "material": {
+        "zh": "光滑矢量切边，弱化描线与细碎纹理",
+        "en": "Smooth vector edges with minimal outlines and surface detail"
+      },
+      "motion": {
+        "zh": "小幅弧线进出，停下时剪影清楚",
+        "en": "Ease along short arcs and finish on a readable silhouette"
+      },
+      "avoid": {
+        "zh": "写实投影、零碎高光",
+        "en": "photographic shadows or scattered highlights"
+      },
+      "keywords": [
+        "扁平",
+        "品牌",
+        "flat",
+        "图标"
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "东方水墨",
+      "en": "Ink Wash",
+      "usage": "节气短片、东方叙事",
+      "shape": {
+        "zh": "结构舒展，提按勾出断续外轮廓，留白透气",
+        "en": "Open forms with broken pressure-sensitive contours and generous empty space"
+      },
+      "color": {
+        "zh": "浓淡墨相衬，标记处保留少量本色",
+        "en": "Layered ink values with selective local color on key markings"
+      },
+      "material": {
+        "zh": "干笔飞白与湿墨渗边交替，露出纸纤维",
+        "en": "Alternate dry brush skips and wet ink bleeds on fibrous paper"
+      },
+      "motion": {
+        "zh": "动作有起收，停顿处墨色沉稳，轮廓不漂移",
+        "en": "Shape a clear onset and release, with steady ink and outlines during holds"
+      },
+      "avoid": {
+        "zh": "满幅铺色、均匀描边",
+        "en": "edge-to-edge color or uniform outlines"
+      },
+      "keywords": [
+        "水墨",
+        "国风",
+        "中国风",
+        "毛笔"
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "电影感 3D",
+      "en": "Cinematic 3D",
+      "usage": "动画长片、品牌短片",
+      "shape": {
+        "zh": "头部稍大，圆润体块由柔和轮廓光分离",
+        "en": "Slightly oversized head and rounded volumes separated by soft rim light"
+      },
+      "color": {
+        "zh": "清透亮部配冷调环境反光，主体色鲜明",
+        "en": "Clear highlights and cool bounce light against vivid local colors"
+      },
+      "material": {
+        "zh": "漫反射与局部高光有别，接触处有柔和遮蔽",
+        "en": "Distinct diffuse and specular response with soft contact occlusion"
+      },
+      "motion": {
+        "zh": "重心转移后附属部分延迟跟随，缓入缓出",
+        "en": "Ease in and out, with secondary motion trailing weight transfer"
+      },
+      "avoid": {
+        "zh": "统一塑料反光、悬浮接触点",
+        "en": "uniform plastic sheen or floating contacts"
+      },
+      "keywords": [
+        "三维",
+        "渲染",
+        "CG",
+        "3D动画"
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "手作黏土定格",
+      "en": "Clay Stop Motion",
+      "usage": "微缩短片、手作广告",
+      "shape": {
+        "zh": "头圆身短，粗细不一的手捏轮廓",
+        "en": "Round head and compact body with gently uneven modeled contours"
+      },
+      "color": {
+        "zh": "哑光色块拼接，暗部保留材质色",
+        "en": "Joined matte color masses with colored shadows"
+      },
+      "material": {
+        "zh": "表面有压痕与接缝，侧光勾出手塑起伏",
+        "en": "Pressed marks and joins picked out by raking light"
+      },
+      "motion": {
+        "zh": "每秒约十二个分明姿势，接触点保持稳定",
+        "en": "About twelve distinct poses per second with steady contacts"
+      },
+      "avoid": {
+        "zh": "液态变形、平滑补帧",
+        "en": "melting forms or interpolated smoothing"
+      },
+      "keywords": [
+        "黏土",
+        "粘土",
+        "定格",
+        "claymation"
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "针毡毛绒",
+      "en": "Needle Felt",
+      "usage": "温暖小剧场、手工玩偶",
+      "shape": {
+        "zh": "团状头身，蓬松轮廓内保留清晰骨架",
+        "en": "Compact rounded masses with a clear structure beneath a fuzzy silhouette"
+      },
+      "color": {
+        "zh": "染色绒面降低饱和度，亮点小而集中",
+        "en": "Muted dyed wool with tiny localized highlights"
+      },
+      "material": {
+        "zh": "针刺纤维、缝线与细绒在逆光下可见",
+        "en": "Needle-punched fibers, stitching and fine backlit fuzz"
+      },
+      "motion": {
+        "zh": "小步幅轻顿，绒毛贴身，接缝位置固定",
+        "en": "Use small measured beats with anchored fibers and stable seam positions"
+      },
+      "avoid": {
+        "zh": "光滑硬壳、长毛遮住识别点",
+        "en": "smooth hard shells or pile obscuring key marks"
+      },
+      "keywords": [
+        "毛毡",
+        "羊毛毡",
+        "毛绒",
+        "plush",
+        "wool"
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "Q 版潮玩",
+      "en": "Chibi Vinyl Toy",
+      "usage": "盲盒提案、周边展示",
+      "shape": {
+        "zh": "头约占一半高度，身体短小，转角饱满",
+        "en": "Head near half the total height, tiny body and plump bevels"
+      },
+      "color": {
+        "zh": "糖果色漆面，亮斑集中在弧顶",
+        "en": "Candy paint with highlights concentrated on curved crowns"
+      },
+      "material": {
+        "zh": "搪胶质感，平整涂层与硬质圆弧接缝",
+        "en": "Vinyl finish with a smooth coat and rounded molded joins"
+      },
+      "motion": {
+        "zh": "像摆件般小角度转动，硬质体块不拉伸",
+        "en": "Rotate through small angles and keep molded volumes rigid"
+      },
+      "avoid": {
+        "zh": "纤细长肢、橡皮拉伸",
+        "en": "elongated limbs or rubbery stretching"
+      },
+      "keywords": [
+        "Q版",
+        "手办",
+        "玩具",
+        "盲盒",
+        "潮玩"
+      ]
+    },
+    {
+      "id": "C11",
+      "name": "复古漫画网点",
+      "en": "Halftone Comics",
+      "usage": "漫画封面、复古片头",
+      "shape": {
+        "zh": "概括肌理，粗墨外线与尖细排线形成节奏",
+        "en": "Bold enclosing ink lines alternating with tapered hatching"
+      },
+      "color": {
+        "zh": "少色高反差，深黑压暗，用疏密网点过渡",
+        "en": "Limited high-contrast inks, solid blacks and variable halftone density"
+      },
+      "material": {
+        "zh": "旧纸色透出，印刷颗粒均匀可辨",
+        "en": "Visible vintage paper tone and regular print dots"
+      },
+      "motion": {
+        "zh": "姿势切换利落，保持网点尺度与套色对齐",
+        "en": "Snap into clean poses while holding dot scale and print registration"
+      },
+      "avoid": {
+        "zh": "连续渐变、网点闪烁",
+        "en": "smooth gradients or shimmering dots"
+      },
+      "keywords": [
+        "美漫",
+        "波普",
+        "印刷",
+        "pop art"
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "像素角色",
+      "en": "Pixel Sprite",
+      "usage": "复古游戏、循环小动画",
+      "shape": {
+        "zh": "头身紧凑，阶梯状外缘，细节合并成方块",
+        "en": "Compact proportions, stepped edges and clustered pixel details"
+      },
+      "color": {
+        "zh": "有限色阶，以成片亮暗块区分转面",
+        "en": "Limited ramps and grouped light and shadow clusters"
+      },
+      "material": {
+        "zh": "等大方格，硬边整数像素，保留清晰色块",
+        "en": "Even square grid with hard integer-pixel steps and crisp clusters"
+      },
+      "motion": {
+        "zh": "逐格移动，落点对齐网格，转动保持像素尺度",
+        "en": "Step between grid-aligned poses and preserve pixel scale on turns"
+      },
+      "avoid": {
+        "zh": "抗锯齿、亚像素漂移",
+        "en": "antialiasing or subpixel drift"
+      },
+      "keywords": [
+        "像素画",
+        "游戏",
+        "8bit",
+        "16bit"
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "id": "C01-lin",
+      "style": "C01",
+      "role": "lin",
+      "src": "assets/characters/C01-lin.png"
+    },
+    {
+      "id": "C01-yuzu",
+      "style": "C01",
+      "role": "yuzu",
+      "src": "assets/characters/C01-yuzu.png"
+    },
+    {
+      "id": "C01-momo",
+      "style": "C01",
+      "role": "momo",
+      "src": "assets/characters/C01-momo.png"
+    },
+    {
+      "id": "C01-dodo",
+      "style": "C01",
+      "role": "dodo",
+      "src": "assets/characters/C01-dodo.png"
+    },
+    {
+      "id": "C02-lin",
+      "style": "C02",
+      "role": "lin",
+      "src": "assets/characters/C02-lin.png"
+    },
+    {
+      "id": "C02-yuzu",
+      "style": "C02",
+      "role": "yuzu",
+      "src": "assets/characters/C02-yuzu.png"
+    },
+    {
+      "id": "C02-momo",
+      "style": "C02",
+      "role": "momo",
+      "src": "assets/characters/C02-momo.png"
+    },
+    {
+      "id": "C02-dodo",
+      "style": "C02",
+      "role": "dodo",
+      "src": "assets/characters/C02-dodo.png"
+    },
+    {
+      "id": "C03-lin",
+      "style": "C03",
+      "role": "lin",
+      "src": "assets/characters/C03-lin.png"
+    },
+    {
+      "id": "C03-yuzu",
+      "style": "C03",
+      "role": "yuzu",
+      "src": "assets/characters/C03-yuzu.png"
+    },
+    {
+      "id": "C03-momo",
+      "style": "C03",
+      "role": "momo",
+      "src": "assets/characters/C03-momo.png"
+    },
+    {
+      "id": "C03-dodo",
+      "style": "C03",
+      "role": "dodo",
+      "src": "assets/characters/C03-dodo.png"
+    },
+    {
+      "id": "C04-lin",
+      "style": "C04",
+      "role": "lin",
+      "src": "assets/characters/C04-lin.png"
+    },
+    {
+      "id": "C04-yuzu",
+      "style": "C04",
+      "role": "yuzu",
+      "src": "assets/characters/C04-yuzu.png"
+    },
+    {
+      "id": "C04-momo",
+      "style": "C04",
+      "role": "momo",
+      "src": "assets/characters/C04-momo.png"
+    },
+    {
+      "id": "C04-dodo",
+      "style": "C04",
+      "role": "dodo",
+      "src": "assets/characters/C04-dodo.png"
+    },
+    {
+      "id": "C05-lin",
+      "style": "C05",
+      "role": "lin",
+      "src": "assets/characters/C05-lin.png"
+    },
+    {
+      "id": "C05-yuzu",
+      "style": "C05",
+      "role": "yuzu",
+      "src": "assets/characters/C05-yuzu.png"
+    },
+    {
+      "id": "C05-momo",
+      "style": "C05",
+      "role": "momo",
+      "src": "assets/characters/C05-momo.png"
+    },
+    {
+      "id": "C05-dodo",
+      "style": "C05",
+      "role": "dodo",
+      "src": "assets/characters/C05-dodo.png"
+    },
+    {
+      "id": "C06-lin",
+      "style": "C06",
+      "role": "lin",
+      "src": "assets/characters/C06-lin.png"
+    },
+    {
+      "id": "C06-yuzu",
+      "style": "C06",
+      "role": "yuzu",
+      "src": "assets/characters/C06-yuzu.png"
+    },
+    {
+      "id": "C06-momo",
+      "style": "C06",
+      "role": "momo",
+      "src": "assets/characters/C06-momo.png"
+    },
+    {
+      "id": "C06-dodo",
+      "style": "C06",
+      "role": "dodo",
+      "src": "assets/characters/C06-dodo.png"
+    },
+    {
+      "id": "C07-lin",
+      "style": "C07",
+      "role": "lin",
+      "src": "assets/characters/C07-lin.png"
+    },
+    {
+      "id": "C07-yuzu",
+      "style": "C07",
+      "role": "yuzu",
+      "src": "assets/characters/C07-yuzu.png"
+    },
+    {
+      "id": "C07-momo",
+      "style": "C07",
+      "role": "momo",
+      "src": "assets/characters/C07-momo.png"
+    },
+    {
+      "id": "C07-dodo",
+      "style": "C07",
+      "role": "dodo",
+      "src": "assets/characters/C07-dodo.png"
+    },
+    {
+      "id": "C08-lin",
+      "style": "C08",
+      "role": "lin",
+      "src": "assets/characters/C08-lin.png"
+    },
+    {
+      "id": "C08-yuzu",
+      "style": "C08",
+      "role": "yuzu",
+      "src": "assets/characters/C08-yuzu.png"
+    },
+    {
+      "id": "C08-momo",
+      "style": "C08",
+      "role": "momo",
+      "src": "assets/characters/C08-momo.png"
+    },
+    {
+      "id": "C08-dodo",
+      "style": "C08",
+      "role": "dodo",
+      "src": "assets/characters/C08-dodo.png"
+    },
+    {
+      "id": "C09-lin",
+      "style": "C09",
+      "role": "lin",
+      "src": "assets/characters/C09-lin.png"
+    },
+    {
+      "id": "C09-yuzu",
+      "style": "C09",
+      "role": "yuzu",
+      "src": "assets/characters/C09-yuzu.png"
+    },
+    {
+      "id": "C09-momo",
+      "style": "C09",
+      "role": "momo",
+      "src": "assets/characters/C09-momo.png"
+    },
+    {
+      "id": "C09-dodo",
+      "style": "C09",
+      "role": "dodo",
+      "src": "assets/characters/C09-dodo.png"
+    },
+    {
+      "id": "C10-lin",
+      "style": "C10",
+      "role": "lin",
+      "src": "assets/characters/C10-lin.png"
+    },
+    {
+      "id": "C10-yuzu",
+      "style": "C10",
+      "role": "yuzu",
+      "src": "assets/characters/C10-yuzu.png"
+    },
+    {
+      "id": "C10-momo",
+      "style": "C10",
+      "role": "momo",
+      "src": "assets/characters/C10-momo.png"
+    },
+    {
+      "id": "C10-dodo",
+      "style": "C10",
+      "role": "dodo",
+      "src": "assets/characters/C10-dodo.png"
+    },
+    {
+      "id": "C11-lin",
+      "style": "C11",
+      "role": "lin",
+      "src": "assets/characters/C11-lin.png"
+    },
+    {
+      "id": "C11-yuzu",
+      "style": "C11",
+      "role": "yuzu",
+      "src": "assets/characters/C11-yuzu.png"
+    },
+    {
+      "id": "C11-momo",
+      "style": "C11",
+      "role": "momo",
+      "src": "assets/characters/C11-momo.png"
+    },
+    {
+      "id": "C11-dodo",
+      "style": "C11",
+      "role": "dodo",
+      "src": "assets/characters/C11-dodo.png"
+    },
+    {
+      "id": "C12-lin",
+      "style": "C12",
+      "role": "lin",
+      "src": "assets/characters/C12-lin.png"
+    },
+    {
+      "id": "C12-yuzu",
+      "style": "C12",
+      "role": "yuzu",
+      "src": "assets/characters/C12-yuzu.png"
+    },
+    {
+      "id": "C12-momo",
+      "style": "C12",
+      "role": "momo",
+      "src": "assets/characters/C12-momo.png"
+    },
+    {
+      "id": "C12-dodo",
+      "style": "C12",
+      "role": "dodo",
+      "src": "assets/characters/C12-dodo.png"
+    }
+  ],
+  "example": {
+    "name": "柚子与窗外的银杏叶",
+    "sample": "C03-yuzu",
+    "src": "assets/characters/yuzu-window.png",
+    "image": {
+      "zh": "参考图只用于角色外形。请画一个完整的竖屏 9∶16 场景，画面里只有一只猫。柚子是自然四足的小橘色虎斑猫，橄榄绿眼睛、粉鼻、白口鼻、白胸、白袜爪，只有一条橙色环纹尾巴，尾尖乳白。深青绿三角巾结在猫自己的右侧。细而有轻重的墨线，干净的两层赛璐璐明暗，背景用水粉笔触。雨天傍晚，旧书店木窗台，左边的黄铜台灯照亮几本旧书，窗外是虚焦的蓝灰街巷。柚子坐在画面左下，身体微侧，两只前爪并拢，尾巴贴着木台弯向前方。抬头望向右上方窗外唯一一片飘落的金色银杏叶。叶子下方留出下落的空间。保持全身入画，无拼图、文字或分屏。",
+      "en": "Use the reference only for the character's appearance. Create a single 9:16 vertical composition with exactly one cat. Yuzu is a natural quadruped orange tabby with olive-green eyes, pink nose, white muzzle, white chest, white sock paws and one orange ringed tail with a cream tip. The deep teal triangular bandana is knotted on the cat's right. Tapered ink lines and two-tone cel shadows against a hand-painted gouache background. At rainy dusk in an old bookshop, a brass lamp illuminates a few books on the left. A soft blue-grey street lies beyond the window. Yuzu sits in the lower left on the oak sill in three-quarter view, front paws together, tail curved forward. The cat looks up to the right at one golden ginkgo leaf floating outside the glass. Leave space below the leaf for its descent. Show the complete cat, no lettering or split panels."
+    },
+    "video": {
+      "zh": "沿用首帧，9∶16 竖屏，6 秒，固定机位，一镜到底。0–2 秒，窗外右上方那片金色银杏叶轻颤，柚子保持坐姿，耳尖微动。2–5 秒，叶子沿画面右侧缓缓飘至猫眼高度，柚子的视线先跟随，随后下巴慢慢放低，两只前爪始终落在原位。5–6 秒，叶子继续下落，柚子轻眨一次眼，尾尖微微一动。只保留一只猫、一条环纹尾巴和一片飘落的叶子。橘白花纹、青绿围巾结、赛璐璐线条和左暖右冷的光线始终一致。细雨轻敲窗玻璃，无对白、字幕、切镜或变焦。",
+      "en": "Continue from the supplied first frame. Vertical 9:16, six seconds, one locked-off shot. 0–2 s: the single golden ginkgo leaf trembles outside the upper-right window. Yuzu stays seated and an ear twitches. 2–5 s: the leaf drifts down the right side to eye level. The cat tracks it with the eyes first, then gently lowers the chin. Both front paws stay planted. 5–6 s: the leaf continues down. Yuzu blinks once and the tail tip stirs. Preserve one cat with one ringed tail and one falling leaf. Keep the orange and white markings, teal bandana knot, ink contours, cel shading and warm left light against cool window light stable. Quiet rain taps the glass. No dialogue, titles, cuts or zoom."
+    }
+  }
+}

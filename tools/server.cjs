@@ -16,11 +16,17 @@ const types = {
 const allowed = new Set([
   'index.html',
   'app.js',
+  'minimal.js',
+  'minimal-view.js',
+  'data/minimal.json',
+  ...require('./minimal.cjs'),
   'scene.js',
   'core.js',
   'view.js',
   'style.css',
   'data/library.json',
+  'data/characters.json',
+  ...require('./characters.cjs'),
   'data/library.js',
   'data/library.schema.json',
   'data/recipe.schema.json',
@@ -51,8 +57,16 @@ http
     const target = path.join(base, file)
     try {
       if (!target.startsWith(base + path.sep) || fs.realpathSync(target) !== target) return fail(404)
-      const body = fs.readFileSync(target),
-        ext = file.split('.').pop()
+      let body = fs.readFileSync(target)
+      if (file === 'index.html') {
+        // New servers can serve the PNGs directly. Skip the old server fallback.
+        for (const name of ['minimal', 'character']) {
+          const tag = Buffer.from('id="' + name + '-images">')
+          const i = body.indexOf(tag), j = body.indexOf('</script>', i)
+          if (i >= 0 && j > i) body = Buffer.concat([body.subarray(0, i + tag.length), body.subarray(j)])
+        }
+      }
+      const ext = file.split('.').pop()
       res.writeHead(200, {
         'Content-Type':
           types[ext] + (ext in { html: 1, js: 1, css: 1, json: 1 } ? '; charset=utf-8' : ''),

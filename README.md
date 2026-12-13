@@ -8,6 +8,31 @@
 | I · 图片插画 | 14 | 摄影用光、笔触、印刷、纸材与模型 |
 | V · 电影视频 | 19 | 景别、镜头、起止、光线、剪辑与声音 |
 | U · 网站与 App | 15 | 字体层级、配色、组件、布局、材质和交互 |
+| C · 人物与 IP | 12 × 4 | 身份、造型、体态、镜头与 48 张可下载单图 |
+| M · 极简与符号 | 16 | 造型 × 面部可见信息、姿态、材质与双语提示词 |
+
+## 用姿态表现情绪
+
+打开[极简与符号](index.html#characters/minimal)，按「造型」与「面部」交叉筛选。先试[极简火柴人](index.html#characters/minimal/M01)或[无五官剪纸人](index.html#characters/minimal/M05)，点「无五官怎么表达情绪」对比期待、失落与欢呼。选择一种姿态后，可改动作、场景，复制中英文单帧或 6 秒视频提示词，下载参考图与本例 JSON。
+
+这里的样图和编辑独立于原角色与组合台。修改只在当前页面会话中保留，刷新前请下载单例 JSON。完整的[极简 JSON](data/minimal.json)只含内置样例，配合[选型与使用说明](docs/minimal.md)交给 AI 即可。
+
+维护时编辑 `data/minimal.json` 中的样例字段，运行 `node tools/minimal.cjs` 重建提示词及离线镜像，再运行 `node tests/minimal.cjs`。可选的 `node tests/minimal-browser.cjs` 需要外部 Playwright Core 与 Chrome，默认断网验证本地文件。提供 `SITE=http://127.0.0.1:4173/` 可检查已启动的本机站点。
+
+## 用一个角色试十二种画法
+
+打开 [人物与 IP](index.html#characters)，点「四足猫」横看柚子的十二种造型，或从下拉框选同一种画法，并排比较人物、四足猫、拟人狗和机器人。想从成品参考开始，可直接看 [柚子与窗外的银杏叶](index.html#characters/yuzu-window)，下载竖屏首帧，复制中文或英文的六秒视频提示词。
+
+| 林夏 · 写实摄影 | 柚子 · 动漫赛璐璐 | 麦麦 · 电影感 3D | 豆灯 · 针毡毛绒 |
+|---|---|---|---|
+| ![林夏](assets/characters/C01-lin.png) | ![柚子](assets/characters/C03-yuzu.png) | ![麦麦](assets/characters/C07-momo.png) | ![豆灯](assets/characters/C09-dodo.png) |
+
+- 点样张看大图，用两侧箭头切换画法。详情可复制图片、视频和设定表三类双语提示词，或复制含六段提示词的单组 JSON。「导出」保存可重新导入的配方。收藏和命名配方都在「我的」，旧版个人备份仍可导入。请在新版中恢复含角色的备份。
+- 点「自定义角色」从空白身份开始。填写姓名、体态、脸、标志色、服饰和不能改变的细节。在「编辑动作、场景与镜头」中单独改动作、画幅和运镜。改写内置身份会切换到自定义，清除示例动作与场景。中文字段变化后，对应英文会清空。留空时沿用原文。
+- 选「带入组合台」可叠加原有流派、媒介、情绪和光色。角色模式套用或复制预设时保留身份与动作，重置只重置组合参数。角色预览显示对应的静态参考或自填描述，画法切换不会实时生成图片。点「退出角色模式」回到普通组合。
+- 所有角色图均为原创角色的 AI 预生成示例。按生成工具支持的输入类型使用角色设定表或单图。多视图适合核对特征，视频首帧应选单幅画面。逐次检查比例和标志，模型可能产生差异。本工具不调用生成服务。
+
+[选型手册与给 AI 的指令](docs/character-guide.md) · [首帧示例与双语提示词](docs/yuzu.md) · [人物数据](data/characters.json) · [配方与命令行](docs/ai.md#人物与-ip)
 
 ## 从一把红伞开始
 
@@ -21,7 +46,7 @@
 4:5 竖幅。初夏细雨，一座木拱桥从左下斜跨河面。右侧三分线上，一名行人撑一把朱红纸伞向右走。靛蓝远岸有松树、低屋与一层薄雾。借浮世绘的平面轮廓与墨线套印安排形体，五层剪纸呈现和纸纤维，切边精确，左上柔光在纸层间留下细影。水面用横向短纸条组织，天空留白。仅伞使用朱红色。避免文字、印章、额外人物和塑料反光。
 ```
 
-另有六组创作预设，示例依次为 Still. 水墨阅读站、ORBIT 拼贴科普片、暮帆旅行慢镜头、DAY 07 打卡 App、PULSE 音乐播放器、LIMEN 品牌海报。切换预设会整体替换组合。预览下方可放大原预设参考。
+另有六组创作预设，示例依次为 Still. 水墨阅读站、ORBIT 拼贴科普片、暮帆旅行慢镜头、DAY 07 打卡 App、PULSE 音乐播放器、LIMEN 品牌海报。普通模式切换预设会整体替换组合。预览下方可放大原预设参考。
 
 ![六个预设的预生成 AI 样张](assets/examples.png)
 
@@ -62,6 +87,9 @@ node tools/atlas.cjs presets
 node tools/atlas.cjs compose 1
 node tools/atlas.cjs compose 8 --json
 node tools/atlas.cjs compose guanxiang-recipe-v1.json --zh
+node tools/atlas.cjs characters 柚子
+node tools/atlas.cjs character C03-yuzu video --en
+node tools/atlas.cjs characters --json
 ```
 
 ## 添加风格与验证

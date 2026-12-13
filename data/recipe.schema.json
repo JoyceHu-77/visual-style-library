@@ -165,6 +165,71 @@
     "subjectEn": {
       "type": "string",
       "maxLength": 800
+    },
+    "character": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "custom",
+            "lin",
+            "yuzu",
+            "momo",
+            "dodo"
+          ]
+        },
+        "style": {
+          "enum": [
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09",
+            "C10",
+            "C11",
+            "C12"
+          ]
+        },
+        "seconds": {
+          "enum": [
+            4,
+            6,
+            8,
+            10,
+            12
+          ]
+        },
+        "action": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "actionEn": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "scene": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "sceneEn": {
+          "type": "string",
+          "maxLength": 400
+        }
+      },
+      "required": [
+        "role",
+        "style",
+        "seconds",
+        "action",
+        "actionEn",
+        "scene",
+        "sceneEn"
+      ]
     }
   },
   "required": [
@@ -185,37 +250,12 @@
   "allOf": [
     {
       "if": {
-        "properties": {
-          "target": {
-            "const": "video"
-          }
-        }
+        "required": [
+          "character"
+        ]
       },
       "then": {
         "properties": {
-          "video": {
-            "enum": [
-              "V01",
-              "V02",
-              "V03",
-              "V04",
-              "V05",
-              "V06",
-              "V07",
-              "V08",
-              "V09",
-              "V10",
-              "V11",
-              "V12",
-              "V13",
-              "V14",
-              "V15",
-              "V16",
-              "V17",
-              "V18",
-              "V19"
-            ]
-          },
           "motion": {
             "enum": [
               "push",
@@ -228,12 +268,154 @@
               "lock"
             ]
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "character": {
+                  "properties": {
+                    "role": {
+                      "const": "lin"
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "subject": {
+                  "const": "林夏，成年东亚女性，身形修长，齐刘海黑色短波波头，圆形琥珀色镜框。姜黄色翻领外套内搭浅色上衣，深青色阔腿长裤，白色低帮鞋"
+                },
+                "subjectEn": {
+                  "const": "Lin, an adult East Asian woman with a slender build, a short black bob with straight bangs and round amber glasses. Mustard collared jacket over a light top, dark teal wide-leg trousers and low white shoes"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "character": {
+                  "properties": {
+                    "role": {
+                      "const": "yuzu"
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "subject": {
+                  "const": "柚子，四足橘色虎斑猫，三角耳，白口鼻、白胸和白袜爪。颈系青绿色三角巾，一条带深浅环纹的蓬松长尾"
+                },
+                "subjectEn": {
+                  "const": "Yuzu, a quadruped orange tabby cat with triangular ears, a white muzzle, white chest and white sock paws. A teal triangular bandana around the neck and one fluffy ringed tail"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "character": {
+                  "properties": {
+                    "role": {
+                      "const": "momo"
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "subject": {
+                  "const": "麦麦，双足直立的拟人小猎犬，圆鼻，棕色长垂耳，白色额纹连着白口鼻。米色短袖上衣，蓝色卷边背带裤，胸前方口袋，白色爪尖"
+                },
+                "subjectEn": {
+                  "const": "Momo, an upright bipedal beagle with a round nose, long brown floppy ears and a white blaze meeting a white muzzle. Cream short-sleeve tee, blue cuffed overalls with a square bib pocket and white paw tips"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "character": {
+                  "properties": {
+                    "role": {
+                      "const": "dodo"
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "subject": {
+                  "const": "豆灯，双足小机器人，薄荷色圆角方头，深色面屏上两盏琥珀色竖椭圆眼灯，头顶一根橙色球头天线。奶白色短躯干，深灰关节，薄荷色手套形手掌与靴形脚"
+                },
+                "subjectEn": {
+                  "const": "Dodo, a little biped robot with a rounded mint-green box head, two amber oval eye lights on a dark screen and a single orange ball-tipped antenna on top. Short ivory torso, gray joints, mint mitten hands and boot-shaped feet"
+                }
+              }
+            }
+          }
+        ]
       },
       "else": {
-        "properties": {
-          "motion": {
-            "const": ""
+        "if": {
+          "properties": {
+            "target": {
+              "const": "video"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "video": {
+              "enum": [
+                "V01",
+                "V02",
+                "V03",
+                "V04",
+                "V05",
+                "V06",
+                "V07",
+                "V08",
+                "V09",
+                "V10",
+                "V11",
+                "V12",
+                "V13",
+                "V14",
+                "V15",
+                "V16",
+                "V17",
+                "V18",
+                "V19"
+              ]
+            },
+            "motion": {
+              "enum": [
+                "push",
+                "pull",
+                "left",
+                "right",
+                "hand",
+                "rise",
+                "race",
+                "lock"
+              ]
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "motion": {
+              "const": ""
+            }
           }
         }
       }

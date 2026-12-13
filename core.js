@@ -19,9 +19,53 @@
     Object.keys(x).length === Object.keys(model).length &&
     Object.keys(model).every((k) => has(x, k))
   const str = (x, n) => typeof x === 'string' && x.length <= n
+  const characters = typeof module === 'object'
+    ? require('./data/characters.json')
+    : JSON.parse(document.getElementById('character-data').textContent)
+  const index = (rows) => Object.fromEntries(rows.map((s) => [s.id, s]))
+  const roles = index(characters.roles)
+  const designs = index(characters.styles)
+  const samples = index(characters.samples)
+  const shotDefaults = {
+    role: 'custom', style: 'C01', seconds: 6,
+    action: '略向一侧转动，流露好奇', actionEn: 'Turn gently to one side with curiosity',
+    scene: '简洁的浅色背景，地面平整，环境安静',
+    sceneEn: 'Quiet pale backdrop with an even floor',
+  }
+  function characterRecipe(id) {
+    if (!has(samples, id) && id !== 'custom') throw Error('未知角色样张')
+    const sample = samples[id], role = roles[sample?.role]
+    const character = { ...shotDefaults }
+    if (role) Object.assign(character, {
+      style: sample.style, role: role.id, action: role.action.zh, actionEn: role.action.en,
+    })
+    return {
+      ...base, art: '', medium: '', video: '', motion: 'lock', ui: '', surface: '',
+      frame: 'center', ratio: '1:1', mood: 'quiet', target: 'image',
+      subject: role?.identity.zh || '', subjectEn: role?.identity.en || '', character,
+    }
+  }
+  // Editing a sample identity must also unlink its action, anatomy and translated text.
+  function editIdentity(x, field, value) {
+    if (x.character.role !== 'custom') {
+      x.character = { ...shotDefaults, style: x.character.style, seconds: x.character.seconds }
+      x.subject = x.subjectEn = ''
+    }
+    x[field] = value
+    if (field === 'subject') x.subjectEn = ''
+  }
+  function validCharacter(x) {
+    const c = x.character
+    return exact(c, shotDefaults) && has(designs, c.style) &&
+      (c.role === 'custom' || (has(roles, c.role) &&
+        x.subject === roles[c.role].identity.zh && x.subjectEn === roles[c.role].identity.en)) &&
+      [4, 6, 8, 10, 12].includes(c.seconds) &&
+      ['action', 'actionEn', 'scene', 'sceneEn'].every((key) => str(c[key], 400))
+  }
   function valid(x) {
+    const character = plain(x) && has(x, 'character')
     return (
-      exact(x, base) &&
+      (character ? exact(x, { ...base, character: 0 }) && validCharacter(x) : exact(x, base)) &&
       x.version === 1 &&
       has(targets, x.target) &&
       ratios.includes(x.ratio) &&
@@ -33,11 +77,17 @@
         ([k, g]) => x[k] === '' || (has(byId, x[k]) && byId[x[k]].category === g),
       ) &&
       (!x.surface || (x.ui && surfaces.includes(x.surface) && x.surface !== x.ui)) &&
-      (x.target === 'video' ? !!x.video && has(moves, x.motion) : x.motion === '') &&
+      (character ? has(moves, x.motion) :
+        x.target === 'video' ? !!x.video && has(moves, x.motion) : x.motion === '') &&
       (!['web', 'app'].includes(x.target) || !!x.ui)
     )
   }
   function target(x, t) {
+    if (x.character) {
+      if (['web', 'app'].includes(t))
+        return { ...x, target: t, ui: x.ui || 'U01', ratio: t === 'app' ? '9:16' : '16:9' }
+      return { ...x, target: t }
+    }
     const y = { ...x, target: t, motion: '' }
     if (t === 'video') {
       y.video ||= 'V04'
@@ -295,6 +345,12 @@
   }
   function compose(x, en = false) {
     if (!valid(x)) throw Error('无效配方，请检查版本、目标与选项')
+    if (x.character) {
+      if (['web', 'app'].includes(x.target))
+        return uiBrief(x, en) + (en ? '\nArtwork direction only. ' : '\n以下仅限定配图。') +
+          characterPrompt(x, 'image', en)
+      return characterPrompt(x, x.target, en)
+    }
     const l = en ? 'en' : 'zh',
       v = byId[x.video],
       ui = ['web', 'app'].includes(x.target)
@@ -348,6 +404,105 @@
       out.push((en ? 'Avoid ' : '避免') + [...new Set(negatives)].join(en ? ', ' : '、'))
     return out.map((line) => line.replace(/[.。]+$/, '') + (en ? '.' : '。')).join('\n')
   }
+  function characterSearch(q = '') {
+    const norm = (v) => v.toLowerCase().replace(/[\s_-]/g, '')
+    const words = q.trim().split(/\s+/).map(norm)
+    return characters.samples.filter(({ id, role, style }) => {
+      const r = roles[role], s = designs[style]
+      const terms = norm([id, 'IP 角色 形象 character', r.name, r.en, r.kind,
+        r.identity.zh, r.identity.en, ...r.keywords, s.name, s.en, ...s.keywords,
+        s.usage, s.shape.zh, s.color.zh, s.material.zh].join(' '))
+      return words.every((w) => terms.includes(w))
+    })
+  }
+  function characterPrompt(x, kind, en = false) {
+    if (!valid(x) || !x.character || !['image', 'video', 'sheet'].includes(kind))
+      throw Error('无效角色配方或输出类型')
+    const c = x.character, s = designs[c.style], r = roles[c.role]
+    const l = en ? 'en' : 'zh', pick = (zh, english) => en ? english : zh
+    const text = (zh, english) => pick(zh, english).trim() || pick(english, zh).trim()
+    const video = kind === 'video', sheet = kind === 'sheet'
+    const identity = text(x.subject, x.subjectEn)
+    if (!identity) return pick('请先填写角色身份', 'Enter a character identity first')
+    const lock = r?.lock[l] || pick(
+      '保持以上身份、外形、固有色与标志细节，同一角色的各部位数量与连接方式不变',
+      'Keep this identity, silhouette, colors, distinguishing marks, part count and connections consistent')
+    const action = text(c.action, c.actionEn) || shotDefaults['action' + (en ? 'En' : '')]
+    const scene = text(c.scene, c.sceneEn) || shotDefaults['scene' + (en ? 'En' : '')]
+    const out = [
+      sheet ? pick('绘制横版 3:2 单角色设定表', 'Draw a landscape 3:2 model sheet of one character') :
+        video ? pick('创作 ' + x.ratio + ' 视频，' + c.seconds + ' 秒连续单镜头',
+          'Create a ' + x.ratio + ' video in a single continuous ' + c.seconds + '-second take') :
+          pick('创作 ' + x.ratio + ' 单幅角色图', 'Create a single ' + x.ratio + ' character image'),
+      pick('固定身份 · ', 'Identity · ') + identity, lock,
+      [pick(s.name, s.en), s.shape[l], s.color[l], s.material[l]].join(pick('，', '. ')),
+    ]
+    const layers = [byId[x.art], byId[x.medium]].filter(Boolean)
+    if (layers.length) out.push(
+      pick('辅助风格仅影响环境与表面处理，保留主体识别色和轮廓 · ',
+        'Secondary influences on setting and finish only, preserve signature colors and silhouette · ') +
+      layers.map((v) => pick(v.name, v.en) + ' · ' + v.blend[l]).join(' / '))
+    if (sheet) {
+      out.push(
+        pick('纯浅底，均匀漫射光，无透视夸张。上排依次画同一角色正面、完整侧面与背面全身像，等高，共用基线，姿势中性，留足间距',
+          'Plain light background, even diffusion, minimal perspective. Top row, equally spaced full front, profile and back views of the same character at equal scale on one baseline, neutral pose'),
+        pick('下排画四个等大表情特写，平静、开心、惊讶、困惑。保持各视图比例和标记位置对应，不加文字、道具或其他角色',
+          'Bottom row, four equal close-ups showing calm, joy, surprise and confusion. Align proportions and markings across views. No text, props or extra characters'))
+    } else {
+      const shot = byId[x.video]
+      out.push([scene, moods[x.mood][en ? 2 : 1], frames[x.frame][en ? 2 : 1],
+        x.frame === 'close' ? pick('主要识别点入镜', 'keep key identifiers in view') :
+          pick('平视全身，四周留出活动空间', 'eye-level full view with room to move')].join(pick('，', ', ')))
+      if (shot) out.push(pick('电影光色 · ', 'Film treatment · ') +
+        pick(shot.name + '，' + shot.light, shot.en + ', ' + shot.shot.lighting))
+      if (video) {
+        const end = c.seconds - 1
+        out.push(
+          pick('全程仅用' + moves[x.motion][0], 'Camera throughout · ' + moves[x.motion][1] + ' only'),
+          pick('起始 0–1 秒，稳住自然姿势，重心有支撑',
+            'Start 0–1s, hold a natural balanced pose'),
+          pick('中段 1–' + end + ' 秒，', 'Middle 1–' + end + 's, ') + action,
+          pick('结束 ' + end + '–' + c.seconds + ' 秒，动作减速收住，保持最后姿势',
+            'End ' + end + '–' + c.seconds + 's, ease to rest and hold the final pose'),
+          r?.anatomy[l] || pick('动作沿自身结构展开，保持支撑点稳定',
+            'Move according to the described anatomy and keep support points steady'),
+          s.motion[l],
+          pick('各帧保持同一身份、比例和标记，遮挡后仍一致。避免切镜、闪烁、滑步、增减肢体或局部融化',
+            'Maintain identity, proportions and markings across frames and occlusions. No cuts, flicker, sliding contacts, changing limb count or melting parts'))
+      } else {
+        // Keep v1 recipes unchanged. Only the original action maps to the built-in still pose.
+        const preset = r && (action === r.action.zh || action === r.action.en)
+        out.push(preset
+          ? pick('姿态与神情 · ', 'Pose and expression · ') + r.pose[l]
+          : pick('只画以下动作中的一个瞬间 · ', 'Capture a single instant of this action · ') + action)
+      }
+      if (x.ui && ['image','video'].includes(x.target)) out.push(uiBrief(x, en))
+      if (layers.length || shot) out.push(pick('环境色参考 ', 'Environment palette ') +
+        palette(x).slice(0, 5).join(' '))
+    }
+    out.push(pick('避免', 'Avoid ') + s.avoid[l])
+    return out.map((line) => line.replace(/[.。]+$/, '') + pick('。', '.')).join('\n')
+  }
+  function characterPack(recipe) {
+    if (!valid(recipe) || !recipe.character || !(recipe.subject.trim() || recipe.subjectEn.trim()))
+      throw Error('请先填写角色身份')
+    const { role, style } = recipe.character
+    const reference = samples[style + '-' + role]
+    const prompts = Object.fromEntries(['image','video','sheet'].map((kind) => [kind, {
+      zh: characterPrompt(recipe, kind), en: characterPrompt(recipe, kind, true),
+    }]))
+    return {
+      recipe, identity: { zh: recipe.subject, en: recipe.subjectEn }, style: designs[style],
+      ...(reference ? { reference: reference.src, lock: roles[role].lock, anatomy: roles[role].anatomy } : {}),
+      prompts,
+    }
+  }
+  function characterLibrary() {
+    return { ...characters, samples: characters.samples.map((s) => {
+      const { recipe, prompts } = characterPack(characterRecipe(s.id))
+      return { ...s, recipe, prompts }
+    }) }
+  }
   const empty = () => ({ version: 1, favorites: [], notes: {}, recipes: [] })
   function validateProfile(x) {
     const okId = (id) => has(byId, id)
@@ -355,7 +510,7 @@
       exact(x, empty()) &&
       x.version === 1 &&
       Array.isArray(x.favorites) &&
-      x.favorites.every(okId) &&
+      x.favorites.every((id) => okId(id) || has(samples, id)) &&
       new Set(x.favorites).size === x.favorites.length &&
       plain(x.notes) &&
       Object.entries(x.notes).every(
@@ -373,12 +528,15 @@
       Array.isArray(x.recipes) &&
       x.recipes.length <= 200 &&
       x.recipes.every(
-        (y) => exact(y, { name: 0, recipe: 0 }) && str(y.name, 60) && y.name.trim() && valid(y.recipe),
+        (y) => exact(y, { name: 0, recipe: 0 }) && str(y.name, 60) && y.name.trim() && valid(y.recipe) &&
+          (!y.recipe.character || y.recipe.subject.trim() || y.recipe.subjectEn.trim()),
       ) &&
       new Set(x.recipes.map((y) => y.name)).size === x.recipes.length
     )
   }
   const api = {
+    characters, roles, designs, samples, characterRecipe, editIdentity, characterPrompt,
+    characterPack, characterSearch, characterLibrary,
     D,
     byId,
     targets,

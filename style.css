@@ -1778,3 +1778,280 @@ main .trip .plate,
 .stage .U03 .topline {
   font-size: 6cqw;
 }
+
+/* Character atlas */
+.ip-match:not(:empty) { margin: -8px 0 20px }
+.ip-resume:empty { display: none }
+.ip-line, .ip-controls, .ip-bio, .ip-stylebar, .ip-copy > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ip-bar {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 22px;
+}
+.ip-controls select, .ip-stylebar select { width: auto; margin: 0 }
+.ip-controls select { max-width: 200px }
+.ip-line { margin: 0 0 15px; align-items: baseline }
+.ip-line h2, .ip-bio h2 { font-size: 23px }
+.ip-line small { font: 13px var(--mono); color: var(--red) }
+.ip-line em, .ip-bio em { color: #82796b; font: italic 18px Georgia, serif }
+.ip-line span, .ip-bio p, .ip-tip { font-size: 14px; color: var(--muted) }
+.ip-line span { margin-left: auto }
+.ip-series + .ip-series { margin-top: 31px; border-top: 1px solid var(--line); padding-top: 24px }
+.ip-bio { margin-bottom: 20px; justify-content: space-between }
+.ip-bio p { margin-top: 5px }
+.ip-bio button { white-space: nowrap }
+.ip-sheet { color: var(--red); margin: 6px 0 }
+.ip-tip { margin-top: 30px }
+.grid .ip-card .picture, .ip-figure .picture { aspect-ratio: 1 }
+.ip-card .artwork > img, .ip-figure .artwork > img { object-fit: contain }
+.ip-card .artwork:hover > img, .ip-figure .artwork:hover > img { scale: none }
+.ip-card .artwork:hover, .ip-figure .artwork:hover { box-shadow: 0 0 0 2px var(--red) inset }
+.ip-card .actions button { min-height: 37px; min-width: 37px }
+.ip-card .actions :first-child:after, .ip-card .actions button:last-child:after { content: none }
+.ip-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start }
+.ip-head { margin-bottom: 15px }
+.ip-left { position: sticky; top: 0 }
+.ip-left, .ip-editor, .ip-card .name { min-width: 0 }
+.ip-figure .picture { max-height: 53dvh; margin: 0 auto 12px }
+.ip-figure .zoom { top: auto; bottom: 10px }
+.ip-figure .ip-sheet { margin: 4px 0 }
+.ip-stage { width: min(100%, 55dvh); aspect-ratio: 1 }
+.ip-stage img { width: 100%; height: 100%; object-fit: contain }
+.ip-placeholder { padding: 32px; overflow-wrap: anywhere; text-align: left }
+.ip-placeholder p { margin: 12px 0; white-space: pre-wrap }
+.ip-mix { margin: 15px 0 }
+.ip-mix small { display: block; margin-top: 5px }
+.ip-stylebar select { flex: 1 }
+.ip-stylebar button { border: 1px solid var(--line); min-height: 39px; min-width: 39px }
+.ip-tool { margin: 15px 0 9px }
+.ip-tool .sub { font-size: 13px; min-height: 33px }
+.ip-copy { display: grid; gap: 7px }
+.ip-copy > div { gap: 9px }
+.ip-copy b { width: 52px; font-size: 14px; font-weight: 500 }
+.ip-copy button { flex: 1 }
+.ip-copy button:first-of-type { color: #94331d; background: #fcf1e9; border-color: #edd0c0 }
+.ip-copy button:hover { background: #f1e7d9 }
+.ip-examples { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 12px }
+.ip-examples img { width: 100%; border-radius: 6px }
+.ip-facts { border-top: 1px solid var(--line); padding-top: 6px; margin-top: 20px }
+.ip-facts .fact { font-size: 14px }
+.ip-editor summary { font-size: 14px; font-weight: 550 }
+.ip-output { margin: 10px 0; font-size: 14px }
+.ip-shot .fields { margin: -10px 0 15px }
+.ip-shot .fields label:nth-child(5) select { padding-left: 6px }
+.ip-buttons { border-bottom: 1px solid var(--line); padding-bottom: 16px }
+.ip-buttons > button { padding: 0 10px }
+@media (max-width: 1010px) {
+  .ip-grid { grid-template-columns: repeat(4, minmax(0,1fr)) }
+  .ip-card .caption { display: block }
+  .ip-card .actions { margin-top: 8px }
+  .ip-card .actions button { flex: 1 }
+  .ip-controls select { max-width: 165px }
+}
+@media (max-width: 800px) {
+  nav { gap: clamp(18px, 6vw, 42px) }
+  .ip-detail { grid-template-columns: minmax(0,1fr); gap: 12px }
+  .ip-left { position: static }
+  .ip-figure .picture, .ip-examples { max-width: min(100%, 36dvh); margin: 0 auto 9px }
+  .ip-grid { grid-template-columns: repeat(2, minmax(0,1fr)) }
+  .ip-bar, .ip-top { flex-wrap: wrap }
+  .ip-top .buttons { gap: 6px }
+  .ip-bar { gap: 10px; margin-bottom: 15px; padding-bottom: 11px }
+  .ip-controls { width: 100%; justify-content: space-between }
+  .ip-controls select { height: 36px; font-size: 14px; max-width: 180px }
+  .ip-line span { display: none }
+  .ip-bio { display: block; margin-bottom: 12px }
+  .ip-line h2 { font-size: 20px }
+  .ip-line em { font-size: 16px }
+  .ip-card .actions :first-child:after { content: '复制' }
+  .ip-card .actions button:last-child:after { content: '下载' }
+  .ip-figure .row { justify-content: space-between }
+  .ip-left > .dim { font-size: 12px }
+  .ip-head h2 { font-size: 21px }
+  .ip-stylebar { gap: 6px }
+  .ip-copy > div { gap: 6px }
+  .ip-top .buttons button { font-size: 13px; padding: 0 8px }
+  .ip-left > .dim { margin-bottom: 2px }
+}
+@media (max-width: 560px) {
+  .pagehead:has([data-do='ip-library']) { flex-wrap: wrap }
+  .ip-top { margin-bottom: 15px }
+  .ip-top .buttons, .ip-bar .tabs { width: 100% }
+  .ip-top .buttons button, .ip-bar .tabs button { flex: 1 }
+  .ip-bar .tabs { gap: 1px }
+  .ip-bar .tabs button, .ip-bar .tabs button:first-child { padding: 0 7px }
+  .ip-buttons > button { padding: 0 7px; font-size: 13px }
+  .ip-card .name b { font-size: 16px }
+  .ip-line { gap: 8px; flex-wrap: wrap }
+  .ip-line em { font-size: 14px }
+  .ip-card .actions button { min-width: 0 }
+}
+@media (max-width: 370px) {
+  nav { gap: 16px }
+  nav a { font-size: 14px }
+  .ip-top .buttons svg, .ip-buttons .i { display: none }
+  .ip-bar .tabs button, .ip-bar .tabs button:first-child { padding: 0 4px }
+}
+
+.ip-links { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap }
+.ip-mix button + button { margin-left: 8px; font-size: 13px }
+.ip-case-dialog { width: min(940px,94vw) }
+.ip-case { display: grid; grid-template-columns: minmax(0, .74fr) minmax(0,1fr); gap: 26px; margin-top: 18px }
+.ip-case img { max-height: 72dvh; border-radius: 8px; object-fit: contain; margin: auto }
+.ip-case p { margin: 10px 0 15px }
+.ip-case h3 { margin-top: 18px }
+.ip-case .ip-quote { font-size: 14px; line-height: 1.8; padding: 13px 16px; border-radius: 8px; background: #efece5 }
+.ip-case .buttons button { font-size: 13px; padding: 0 10px }
+.ip-tip + button { margin-top: 10px }
+.ui .feature.ip-feature img { object-fit: contain; transform: none }
+@media(max-width:800px) {
+  .ip-case { grid-template-columns: minmax(0,1fr); gap: 14px }
+  .ip-case img { max-height: 40dvh }
+  .ip-case h3 { margin-top: 10px }
+  .ip-figure .picture, .ip-examples { max-width: min(100%, 32dvh) }
+  .ip-links .ip-sheet { gap: 4px; font-size: 12px }
+  .ip-links .i { width: 15px; height: 15px }
+}
+@media(max-width:560px) {
+  .ip-top .buttons:has(.ip-resume:not(:empty)) svg { display: none }
+  .ip-top .buttons button { white-space: nowrap; padding: 0 6px; gap: 4px }
+  .ip-top .buttons span:has(button) { flex: 1; display: flex }
+}
+@media(max-width:370px) {
+  .ip-top .buttons button { font-size: 12px; padding: 0 3px }
+}
+
+@media(max-width:1120px) {
+  .ip-hint { display: none }
+}
+@media(max-width:800px) {
+  .ip-head { position: sticky; top: 0; z-index: 3; background: var(--paper); box-shadow: 0 -22px var(--paper) }
+}
+
+/* Minimal figures */
+.ip-match:not(:empty) { display: flex; gap: 8px; flex-wrap: wrap }
+.mini-portal, .mini-nav a, .mini-pair, .mini-axis { display: flex; align-items: center }
+.mini-portal {
+  background: #f1ece2;
+  padding: 9px 20px 9px 10px;
+  margin: -4px 0 20px;
+  border-radius: 10px;
+  gap: 18px;
+}
+.mini-portal strong { font: bold 21px var(--serif) }
+.mini-portal:hover strong, .mini-nav a:hover, .mini-card .name:hover { color: var(--red) }
+.mini-portal small { display: block; margin-top: 3px }
+.mini-portal > span:last-of-type { color: var(--muted); font-size: 14px; margin-left: auto }
+.mini-portal .i { color: var(--red) }
+.mini-pair { gap: 5px }
+.mini-pair img { width: 64px; border-radius: 6px }
+.mini-nav { margin: -12px 0 14px }
+.mini-nav a { color: var(--muted); margin-left: -5px; font-size: 14px; min-height: 38px }
+.mini-nav .buttons button { padding: 0; min-width: 38px }
+.mini-head p, .mini-card p { font-size: 14px; color: var(--muted); margin-top: 6px }
+.mini-controls { border-block: 1px solid var(--line); margin-top: 20px; padding: 12px 0 }
+.mini-axis { gap: 18px }
+.mini-axis + .mini-axis { margin-top: 6px }
+.mini-axis b { font-weight: 550; font-size: 14px; color: var(--muted); white-space: nowrap }
+.mini-axis .tabs { flex-wrap: wrap; overflow: visible }
+.mini-axis .tabs button { min-height: 35px }
+.mini-total { min-height: 55px }
+.mini-total button { color: var(--red); font-size: 13px }
+.mini-grid .picture { aspect-ratio: 1 }
+.mini-grid .artwork img, .mini-art img { object-fit: contain }
+.mini-grid .artwork:hover img { scale: none }
+.mini-grid .picture:hover { outline: 2px solid var(--red) }
+.mini-grid .name small { font: 13px/1.45 -apple-system, sans-serif; letter-spacing: normal }
+.mini-grid .actions button::after { content: none }
+.mini-card p { font-size: 13px; margin-top: 2px }
+.mini-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 5%; align-items: start; max-width: 1270px; margin: auto }
+.mini-art { position: sticky; top: 20px }
+.mini-art > button:first-child { display: block; margin: auto; width: 100%; cursor: zoom-in }
+.mini-art img { width: auto; max-height: 66dvh; margin: auto; border-radius: 10px }
+.mini-art .row { margin: 13px 0 6px }
+.mini-link, .mini-editor > small, .mini-error, .mini-error button { color: var(--red) }
+.mini-editor { min-width: 0 }
+.mini-editor h1 { margin: 6px 0 10px }
+.mini-editor .mini-rule { padding: 11px 16px; background: #efece3; border-radius: 7px; margin: 12px 0 }
+.mini-editor .fact { font-size: 14px; margin: 5px 0; gap: 4px }
+.mini-fields { margin: 18px 0 15px; padding-top: 10px; border-top: 1px solid var(--line) }
+.mini-fields label { margin: 8px 0 }
+.mini-fields .row button { color: var(--muted); font-size: 13px }
+.mini-fields .mini-emotions button { font-size: 13px; min-height: 32px; border-radius: 24px }
+.mini-fields summary { font-size: 13px }
+.mini-fields textarea { margin-top: 4px; field-sizing: content; min-height: 42px; max-height: 130px }
+.mini-fields textarea[aria-invalid=true] { border-color: var(--red) }
+.mini-fields textarea::placeholder { color: #76736b }
+.mini-help { display: block; margin-top: 5px; font-size: 12px }
+.mini-error { font-size: 14px }
+.mini-error button { text-decoration: underline }
+.mini-copy button:disabled { opacity: .46; cursor: not-allowed }
+.mini-preview { margin-top: 24px }
+.mini-preview pre { font: 14px/1.75 -apple-system, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; padding: 16px; background: #efeee8; border-radius: 9px }
+.mini-pop { width: min(760px,94vw) }
+.mini-chart { margin-top: 16px; display: grid; align-items: center; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); gap: 18px }
+.mini-chart > div { display: grid; grid-template-rows: repeat(3,1fr); height: 100% }
+.mini-chart > div > div { display: grid; align-content: center; justify-items: start; gap: 8px; font-size: 14px }
+.mini-chart img { width: 100%; max-height: 65dvh; object-fit: contain; border-radius: 8px }
+@media (max-width: 1100px) {
+  .mini-card .caption { flex-wrap: wrap; gap: 8px }
+  .mini-grid .actions { width: 100% }
+  .mini-grid .actions button { flex: 1; min-height: 36px; font-size: 13px }
+  .mini-grid .actions button:first-child::after { content: "复制" }
+  .mini-grid .actions button:last-child::after { content: "下载" }
+  .mini-card p { display: none }
+}
+@media (max-width: 800px) {
+  .mini-portal > span:last-of-type { display: none }
+  .mini-portal .i { margin-left: auto }
+  .mini-detail { grid-template-columns: minmax(0,1fr); gap: 10px }
+  .mini-art { position: static }
+  .mini-art img { max-height: 35dvh }
+  .mini-art .row { margin-top: 9px }
+  .mini-art .mini-link { margin-top: -6px }
+  .mini-editor h1 { font-size: 29px }
+  .mini-editor details { margin: 12px 0 6px }
+  .mini-nav { margin-bottom: 10px }
+  .mini-nav button, .mini-copy button { font-size: 13px; padding: 0 8px }
+  .mini-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 12px }
+  .mini-grid .name b { font-size: 17px }
+  .mini-grid .actions { margin-top: 0 }
+  .mini-grid .caption { padding-top: 9px }
+  .mini-portal { gap: 10px; padding: 8px; margin-bottom: 13px }
+  .mini-pair img { width: 46px }
+  .mini-portal strong { font-size: 18px }
+  .mini-portal small { font-size: 12px; line-height: 1.35 }
+  .mini-axis { gap: 6px }
+  .mini-axis .tabs { gap: 3px }
+  .mini-axis .tabs button, .mini-axis .tabs button:first-child { padding: 0 7px; font-size: 13px }
+  .mini-controls { margin-top: 14px; padding: 9px 0 }
+  .mini-total { min-height: 45px }
+  .mini-total small { font-size: 12px }
+}
+@media (max-width: 560px) {
+  .mini-head h1 em { display: none }
+  .mini-head h1 { font-size: 31px }
+  .mini-axis .tabs { display: grid; grid-template-columns: .75fr repeat(4,1fr); flex: 1; gap: 0 }
+  .mini-axis .tabs button, .mini-axis .tabs button:first-child { padding: 0; min-width: 0; font-size: clamp(12px,3.3vw,14px) }
+  .mini-axis:last-child .tabs { grid-template-columns: .75fr repeat(3,1fr) }
+  .mini-axis b { font-size: 12px }
+  .mini-total small + small { display: none }
+  .mini-pop h2 { font-size: 20px }
+  .mini-chart { display: block }
+  .mini-chart > div { display: flex; gap: 6px; margin-top: 12px; justify-content: center }
+  .mini-chart > div button { padding: 0 6px; font-size: 13px }
+  .mini-chart > div p { display: none }
+  .mini-fields textarea { font-size: 16px }
+  .mini-grid .actions { margin-top: 8px }
+  .mini-copy b { width: 36px }
+}
+@media(max-width:370px) {
+  .mini-portal { gap: 6px }
+  .mini-pair img { width: 37px }
+  .mini-portal small { font-size: 11px }
+  .mini-copy button { font-size: 12px; padding: 0 6px }
+}

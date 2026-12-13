@@ -1,7 +1,7 @@
 'use strict'
 // ID enums are regenerated from the catalog for every release.
 const fs = require('node:fs')
-const { D, targets, surfaces, ratios } = require('../core')
+const { D, targets, surfaces, ratios, designs, roles, samples } = require('../core')
 const string = { type: 'string', minLength: 1 },
   number = { type: 'number' },
   version = { const: 1 }
@@ -33,11 +33,30 @@ const recipe = obj({
   subject: text(800),
   subjectEn: text(800),
 })
+recipe.properties.character = obj({
+  role: set('custom', ...Object.keys(roles)),
+  style: keys(designs),
+  seconds: set(4, 6, 8, 10, 12),
+  action: text(400),
+  actionEn: text(400),
+  scene: text(400),
+  sceneEn: text(400),
+})
 recipe.allOf = [
   {
-    if: { properties: { target: { const: 'video' } } },
-    then: { properties: { video: set(...styles('V')), motion: keys(D.moves) } },
-    else: { properties: { motion: { const: '' } } },
+    if: { required: ['character'] },
+    then: {
+      properties: { motion: keys(D.moves) },
+      allOf: Object.values(roles).map(({ id, identity }) => ({
+        if: { properties: { character: { properties: { role: { const: id } } } } },
+        then: { properties: { subject: { const: identity.zh }, subjectEn: { const: identity.en } } },
+      })),
+    },
+    else: {
+      if: { properties: { target: { const: 'video' } } },
+      then: { properties: { video: set(...styles('V')), motion: keys(D.moves) } },
+      else: { properties: { motion: { const: '' } } },
+    },
   },
   {
     if: { properties: { target: set('web', 'app') } },
@@ -117,23 +136,23 @@ const note = obj({
 })
 const profile = obj({
   version,
-  favorites: arr(set(...styles()), { uniqueItems: true }),
+  favorites: arr(set(...styles(), ...Object.keys(samples)), { uniqueItems: true }),
   notes: { type: 'object', propertyNames: set(...styles()), additionalProperties: note },
   recipes: arr(named, { maxItems: 200 }),
 })
 for (const [k, schema] of Object.entries({ recipe, library, profile })) {
   const file = k + '.schema.json'
-  fs.writeFileSync(
-    __dirname + '/../data/' + file,
-    JSON.stringify(
-      {
-        $schema: 'http://json-schema.org/draft-07/schema#',
-        $id: file,
-        title: 'Guanxiang · ' + k + ' v1',
-        ...schema,
-      },
-      null,
-      2,
-    ) + '\n',
-  )
+  const target = __dirname + '/../data/' + file
+  const contents = JSON.stringify(
+    {
+      $schema: 'http://json-schema.org/draft-07/schema#',
+      $id: file,
+      title: 'Guanxiang · ' + k + ' v1',
+      ...schema,
+    },
+    null,
+    2,
+  ) + '\n'
+  if (!fs.existsSync(target) || fs.readFileSync(target, 'utf8') !== contents)
+    fs.writeFileSync(target, contents)
 }

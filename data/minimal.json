@@ -1,0 +1,1280 @@
+{
+  "version": 1,
+  "name": "观象 · 极简与符号",
+  "guide": {
+    "zh": "按 form 造型和 face 画面可见信息交叉选取。每次仅用一张对应的 AI 预生成单图。保留 identity、medium 和 rule，图片取 pose 的单个瞬间，视频按 start、action、end 和 camera 表演。修改动作后同步更新姿态和提示词，不增加面部信息。背影无法推断正面，不补画。样图仅作参考，需复核结果。",
+    "en": "Filter by form and visible facial information independently. Attach one corresponding AI-generated reference. Keep identity, medium and rule fixed. Use pose for a still and start, action, end and camera for motion. Update pose and prompts together after edits. Never infer a front view from a back view. Review the generated result."
+  },
+  "forms": {
+    "line": {
+      "name": "线条角色",
+      "en": "Line figures"
+    },
+    "plane": {
+      "name": "平面角色",
+      "en": "Flat shapes"
+    },
+    "model": {
+      "name": "立体人偶",
+      "en": "Dimensional figures"
+    },
+    "symbol": {
+      "name": "拟人符号",
+      "en": "Anthropomorphic symbols"
+    }
+  },
+  "faces": {
+    "blank": {
+      "name": "无五官",
+      "en": "Faceless",
+      "aliases": [
+        "无脸",
+        "没有五官",
+        "没有脸",
+        "脸上没有五官",
+        "无面",
+        "没五官",
+        "无面人",
+        "无脸人",
+        "无表情",
+        "空白脸",
+        "无五官角色",
+        "no face",
+        "featureless",
+        "faceless",
+        "无眼睛"
+      ],
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      }
+    },
+    "dots": {
+      "name": "仅点眼",
+      "en": "Two dots only",
+      "aliases": [
+        "点眼",
+        "点点眼",
+        "两点眼",
+        "两粒眼睛",
+        "两只眼",
+        "豆豆眼",
+        "只有眼睛",
+        "两个点",
+        "无嘴",
+        "dot eyes",
+        "dot-eyed"
+      ],
+      "rule": {
+        "zh": "仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+        "en": "Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+      }
+    },
+    "back": {
+      "name": "背向遮挡",
+      "en": "Back view",
+      "aliases": [
+        "背影",
+        "背面",
+        "看不到脸",
+        "不露脸",
+        "不露面",
+        "背对",
+        "遮脸",
+        "遮挡",
+        "rear view",
+        "from behind"
+      ],
+      "rule": {
+        "zh": "全程只见背影，不推断正面长相，不回头、不转身，不绕拍或借反射露出正面。只靠背部姿态传情。",
+        "en": "Show the back only. Do not infer a front design. No head turn, body turn, orbit or revealing reflections. Express emotion through the back silhouette."
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": "M01",
+      "name": "极简火柴人",
+      "en": "Stick figure",
+      "src": "assets/minimal/M01.png",
+      "form": "line",
+      "face": "blank",
+      "aliases": [
+        "火柴人",
+        "棍子人",
+        "线条小人",
+        "stickman",
+        "stick man",
+        "stick figure",
+        "简笔人"
+      ],
+      "use": "知识动画、步骤示意",
+      "identity": {
+        "zh": "空心圆头、一条躯干、两臂两腿，用线段连接",
+        "en": "An open circular head, one spine, two arms and two legs joined as line segments"
+      },
+      "medium": {
+        "zh": "黑线从头到脚等宽，保持圆头和四肢线段，不长出真实手脚或肌肉，不加配饰",
+        "en": "Maintain a constant black stroke width on the head ring and all four line limbs. No anatomical hands, feet, muscles or accessories"
+      },
+      "perform": {
+        "zh": "只调整肩、髋、膝的夹角，线长不变",
+        "en": "Change shoulder, hip and knee angles while preserving segment lengths"
+      },
+      "scene": {
+        "zh": "米白色空地，大面积留白",
+        "en": "An uncluttered ivory field with ample negative space"
+      },
+      "pose": {
+        "zh": "两腿前后跨开，后脚微抬，一条手臂斜举",
+        "en": "An open stride, rear foot lifted slightly and one arm raised diagonally"
+      },
+      "start": {
+        "zh": "双脚分开落地，重心偏后",
+        "en": "Stand with feet apart and weight on the rear foot"
+      },
+      "action": {
+        "zh": "重心移向前脚，后腿屈膝向前迈一步，双臂反向摆动",
+        "en": "Shift weight forward, bend the back leg for one step and counter-swing the arms"
+      },
+      "end": {
+        "zh": "支撑脚落稳，定格半拍",
+        "en": "Settle weight over the support foot and hold"
+      },
+      "frame": {
+        "zh": "平视侧面，前进方向多留空",
+        "en": "side view at body height with space ahead"
+      },
+      "camera": {
+        "zh": "平视固定机位，背景不动",
+        "en": "locked side view with a stationary background"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个极简火柴人。空心圆头、一条躯干、两臂两腿，用线段连接。黑线从头到脚等宽，保持圆头和四肢线段，不长出真实手脚或肌肉，不加配饰。\n场景 · 米白色空地，大面积留白\n姿态 · 两腿前后跨开，后脚微抬，一条手臂斜举\n全身留边，平视侧面，前进方向多留空\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne stick figure. An open circular head, one spine, two arms and two legs joined as line segments. Maintain a constant black stroke width on the head ring and all four line limbs. No anatomical hands, feet, muscles or accessories.\nSetting — An uncluttered ivory field with ample negative space\nPose — An open stride, rear foot lifted slightly and one arm raised diagonally\nFull figure with margins, side view at body height with space ahead\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个极简火柴人。空心圆头、一条躯干、两臂两腿，用线段连接。黑线从头到脚等宽，保持圆头和四肢线段，不长出真实手脚或肌肉，不加配饰。\n场景 · 米白色空地，大面积留白\n0–1 秒 · 双脚分开落地，重心偏后。\n1–5 秒 · 重心移向前脚，后腿屈膝向前迈一步，双臂反向摆动。只调整肩、髋、膝的夹角，线长不变。\n5–6 秒 · 支撑脚落稳，定格半拍。\n全身留边，平视固定机位，背景不动\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne stick figure. An open circular head, one spine, two arms and two legs joined as line segments. Maintain a constant black stroke width on the head ring and all four line limbs. No anatomical hands, feet, muscles or accessories.\nSetting — An uncluttered ivory field with ample negative space\n0–1s — Stand with feet apart and weight on the rear foot.\n1–5s — Shift weight forward, bend the back leg for one step and counter-swing the arms. Change shoulder, hip and knee angles while preserving segment lengths.\n5–6s — Settle weight over the support foot and hold.\nFull figure with margins, locked side view with a stationary background\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M02",
+      "name": "一笔轮廓人",
+      "en": "Continuous-line figure",
+      "src": "assets/minimal/M02.png",
+      "form": "line",
+      "face": "blank",
+      "aliases": [
+        "一笔画",
+        "单线人",
+        "一线画",
+        "线描人",
+        "轮廓人",
+        "one line",
+        "continuous line"
+      ],
+      "use": "诗意片头、舞蹈海报",
+      "identity": {
+        "zh": "一条连续曲线绕出头、肩、腰与四肢，轮廓内留白",
+        "en": "One continuous curve traces the head, shoulders, waist and limbs with open space inside"
+      },
+      "medium": {
+        "zh": "钴蓝色细线勾勒舞者，线条随腰肢交叠，转折圆润",
+        "en": "Fine cobalt-blue line drawing of a dancer with smooth bends and crossings at the waist"
+      },
+      "perform": {
+        "zh": "让弧线沿肩腰传递重心，线不断开、不分叉",
+        "en": "Carry weight through the shoulder and waist curves without breaks or branching"
+      },
+      "scene": {
+        "zh": "浅蓝背景，均匀漫射光",
+        "en": "Pale blue ground in even diffuse light"
+      },
+      "pose": {
+        "zh": "双臂同向弧形上举，腰身侧弯，双腿伸展",
+        "en": "Both arms arcing overhead to one side, waist bent and legs extended"
+      },
+      "start": {
+        "zh": "身体直立，肩膀放松",
+        "en": "Begin upright with relaxed shoulders"
+      },
+      "action": {
+        "zh": "双臂沿平行弧线缓缓抬起，腰身随之侧弯",
+        "en": "Lift both arms slowly in parallel arcs and bend sideways through the waist"
+      },
+      "end": {
+        "zh": "弧线舒展后停住",
+        "en": "Hold the extended arc"
+      },
+      "frame": {
+        "zh": "正面偏左，弧线一侧留白",
+        "en": "frontal, left of center with room for the arc"
+      },
+      "camera": {
+        "zh": "正面静止镜头，线条保持清晰",
+        "en": "fixed frontal view with a crisp line"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个一笔轮廓人。一条连续曲线绕出头、肩、腰与四肢，轮廓内留白。钴蓝色细线勾勒舞者，线条随腰肢交叠，转折圆润。\n场景 · 浅蓝背景，均匀漫射光\n姿态 · 双臂同向弧形上举，腰身侧弯，双腿伸展\n全身留边，正面偏左，弧线一侧留白\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne continuous-line figure. One continuous curve traces the head, shoulders, waist and limbs with open space inside. Fine cobalt-blue line drawing of a dancer with smooth bends and crossings at the waist.\nSetting — Pale blue ground in even diffuse light\nPose — Both arms arcing overhead to one side, waist bent and legs extended\nFull figure with margins, frontal, left of center with room for the arc\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个一笔轮廓人。一条连续曲线绕出头、肩、腰与四肢，轮廓内留白。钴蓝色细线勾勒舞者，线条随腰肢交叠，转折圆润。\n场景 · 浅蓝背景，均匀漫射光\n0–1 秒 · 身体直立，肩膀放松。\n1–5 秒 · 双臂沿平行弧线缓缓抬起，腰身随之侧弯。让弧线沿肩腰传递重心，线不断开、不分叉。\n5–6 秒 · 弧线舒展后停住。\n全身留边，正面静止镜头，线条保持清晰\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne continuous-line figure. One continuous curve traces the head, shoulders, waist and limbs with open space inside. Fine cobalt-blue line drawing of a dancer with smooth bends and crossings at the waist.\nSetting — Pale blue ground in even diffuse light\n0–1s — Begin upright with relaxed shoulders.\n1–5s — Lift both arms slowly in parallel arcs and bend sideways through the waist. Carry weight through the shoulder and waist curves without breaks or branching.\n5–6s — Hold the extended arc.\nFull figure with margins, fixed frontal view with a crisp line\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M03",
+      "name": "粉笔涂鸦人",
+      "en": "Chalk doodle figure",
+      "src": "assets/minimal/M03.png",
+      "form": "line",
+      "face": "dots",
+      "aliases": [
+        "粉笔人",
+        "涂鸦小人",
+        "黑板小人",
+        "儿童简笔画",
+        "chalk figure"
+      ],
+      "use": "课堂讲解、趣味转场",
+      "identity": {
+        "zh": "白粉笔空心圆头、两枚白点眼，黄色斜线填充的三角身体，白色线状四肢",
+        "en": "A white chalk head ring with two white dot eyes, a triangle torso hatched yellow and white line limbs"
+      },
+      "medium": {
+        "zh": "粉笔颗粒与擦痕可见，线边略有断续",
+        "en": "Visible chalk grain and faint eraser traces, with slightly broken stroke edges"
+      },
+      "perform": {
+        "zh": "逐格小幅改画四肢，头身大小和粉尘底纹不跳动",
+        "en": "Redraw limb angles in small stepped increments, keeping head scale and chalk dust stable"
+      },
+      "scene": {
+        "zh": "深绿色黑板中央，周围留出空白",
+        "en": "Center of a dark green chalkboard with clear space around the figure"
+      },
+      "pose": {
+        "zh": "两臂斜举，一脚翘起，圆头微倾",
+        "en": "Both arms raised diagonally, one foot lifted and the round head slightly tilted"
+      },
+      "start": {
+        "zh": "脚尖落定，一臂弯曲",
+        "en": "Feet planted with one arm bent"
+      },
+      "action": {
+        "zh": "手臂举高，前臂左右摆动两拍打招呼",
+        "en": "Lift the arm and wave the forearm in two short beats"
+      },
+      "end": {
+        "zh": "举着手停在画面中",
+        "en": "Pause with the arm still raised"
+      },
+      "frame": {
+        "zh": "正面居中，黑板与画面平行",
+        "en": "frontal and centered, board parallel to frame"
+      },
+      "camera": {
+        "zh": "垂直黑板的固定镜头",
+        "en": "stationary camera square to the board"
+      },
+      "rule": {
+        "zh": "仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+        "en": "Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个粉笔涂鸦人。白粉笔空心圆头、两枚白点眼，黄色斜线填充的三角身体，白色线状四肢。粉笔颗粒与擦痕可见，线边略有断续。\n场景 · 深绿色黑板中央，周围留出空白\n姿态 · 两臂斜举，一脚翘起，圆头微倾\n全身留边，正面居中，黑板与画面平行\n仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One still image, 1:1.\nOne chalk doodle figure. A white chalk head ring with two white dot eyes, a triangle torso hatched yellow and white line limbs. Visible chalk grain and faint eraser traces, with slightly broken stroke edges.\nSetting — Center of a dark green chalkboard with clear space around the figure\nPose — Both arms raised diagonally, one foot lifted and the round head slightly tilted\nFull figure with margins, frontal and centered, board parallel to frame\nKeep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个粉笔涂鸦人。白粉笔空心圆头、两枚白点眼，黄色斜线填充的三角身体，白色线状四肢。粉笔颗粒与擦痕可见，线边略有断续。\n场景 · 深绿色黑板中央，周围留出空白\n0–1 秒 · 脚尖落定，一臂弯曲。\n1–5 秒 · 手臂举高，前臂左右摆动两拍打招呼。逐格小幅改画四肢，头身大小和粉尘底纹不跳动。\n5–6 秒 · 举着手停在画面中。\n全身留边，垂直黑板的固定镜头\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One continuous 6-second shot, 1:1.\nOne chalk doodle figure. A white chalk head ring with two white dot eyes, a triangle torso hatched yellow and white line limbs. Visible chalk grain and faint eraser traces, with slightly broken stroke edges.\nSetting — Center of a dark green chalkboard with clear space around the figure\n0–1s — Feet planted with one arm bent.\n1–5s — Lift the arm and wave the forearm in two short beats. Redraw limb angles in small stepped increments, keeping head scale and chalk dust stable.\n5–6s — Pause with the arm still raised.\nFull figure with margins, stationary camera square to the board\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        }
+      }
+    },
+    {
+      "id": "M04",
+      "name": "铁丝人",
+      "en": "Wire figure",
+      "src": "assets/minimal/M04.png",
+      "form": "line",
+      "face": "blank",
+      "aliases": [
+        "铁丝小人",
+        "金属线人",
+        "线材人",
+        "wire man"
+      ],
+      "use": "手工定格、工艺短片",
+      "identity": {
+        "zh": "扭绞铜丝躯干，头、双手与双脚都是空线圈，四肢细长",
+        "en": "A twisted copper-wire torso and slender limbs with open loops for head, hands and feet"
+      },
+      "medium": {
+        "zh": "细金属丝带窄高光，脚下有轻微接触影",
+        "en": "Fine metal wire with narrow highlights and soft contact shadows"
+      },
+      "perform": {
+        "zh": "定格式逐次弯折关节，保留回弹和支点，丝径固定",
+        "en": "Bend at joints in stop-motion increments with slight recoil, stable anchors and fixed wire gauge"
+      },
+      "scene": {
+        "zh": "沙色台面与背景，侧后方柔光",
+        "en": "Sand-colored tabletop and backdrop with soft rim lighting"
+      },
+      "pose": {
+        "zh": "一脚支撑，另一脚微抬，双臂向两旁展开",
+        "en": "Balancing on one foot with the other just clear of the table, arms out"
+      },
+      "start": {
+        "zh": "双脚着台，躯干竖直",
+        "en": "Start vertical with both feet on the table"
+      },
+      "action": {
+        "zh": "重心偏向一侧，一脚离地，两臂展开找平衡",
+        "en": "Shift sideways, lift one foot and open both arms for balance"
+      },
+      "end": {
+        "zh": "轻微回弹，维持平衡",
+        "en": "Settle from a small recoil and balance"
+      },
+      "frame": {
+        "zh": "平视略偏侧，线圈与支点分明",
+        "en": "slightly oblique at body level, loop and support leg separated"
+      },
+      "camera": {
+        "zh": "缓慢横移少许，让金属高光沿弧线变化",
+        "en": "a short slow lateral slide shifting the glint along the wire"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个铁丝人。扭绞铜丝躯干，头、双手与双脚都是空线圈，四肢细长。细金属丝带窄高光，脚下有轻微接触影。\n场景 · 沙色台面与背景，侧后方柔光\n姿态 · 一脚支撑，另一脚微抬，双臂向两旁展开\n全身留边，平视略偏侧，线圈与支点分明\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne wire figure. A twisted copper-wire torso and slender limbs with open loops for head, hands and feet. Fine metal wire with narrow highlights and soft contact shadows.\nSetting — Sand-colored tabletop and backdrop with soft rim lighting\nPose — Balancing on one foot with the other just clear of the table, arms out\nFull figure with margins, slightly oblique at body level, loop and support leg separated\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个铁丝人。扭绞铜丝躯干，头、双手与双脚都是空线圈，四肢细长。细金属丝带窄高光，脚下有轻微接触影。\n场景 · 沙色台面与背景，侧后方柔光\n0–1 秒 · 双脚着台，躯干竖直。\n1–5 秒 · 重心偏向一侧，一脚离地，两臂展开找平衡。定格式逐次弯折关节，保留回弹和支点，丝径固定。\n5–6 秒 · 轻微回弹，维持平衡。\n全身留边，缓慢横移少许，让金属高光沿弧线变化\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne wire figure. A twisted copper-wire torso and slender limbs with open loops for head, hands and feet. Fine metal wire with narrow highlights and soft contact shadows.\nSetting — Sand-colored tabletop and backdrop with soft rim lighting\n0–1s — Start vertical with both feet on the table.\n1–5s — Shift sideways, lift one foot and open both arms for balance. Bend at joints in stop-motion increments with slight recoil, stable anchors and fixed wire gauge.\n5–6s — Settle from a small recoil and balance.\nFull figure with margins, a short slow lateral slide shifting the glint along the wire\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M05",
+      "name": "无五官剪纸人",
+      "en": "Faceless paper cutout",
+      "src": "assets/minimal/M05.png",
+      "form": "plane",
+      "face": "blank",
+      "aliases": [
+        "无脸剪纸",
+        "没有五官的剪纸",
+        "剪纸小人",
+        "小纸人",
+        "纸片人",
+        "剪纸人",
+        "无脸纸人",
+        "paper cut",
+        "papercut",
+        "paper doll"
+      ],
+      "use": "情感短片、公益海报",
+      "identity": {
+        "zh": "棕色短发围着整片杏色空白头部，朱红长围巾、蓝绿大衣、藏青裤和姜黄短靴",
+        "en": "Short brown hair framing a blank apricot paper head, a long vermilion scarf, teal coat, navy trousers and mustard boots"
+      },
+      "medium": {
+        "zh": "哑光色纸，纸面始终平整，边缘投下薄影，不折出体积",
+        "en": "Matte colored paper, flat and uncreased with thin edge shadows and no sculpted volume"
+      },
+      "perform": {
+        "zh": "沿纸面平移并小角度摆动纸片，保留剪口，不能拉伸",
+        "en": "Slide and pivot flat pieces in-plane through small angles, preserving cuts without stretching"
+      },
+      "scene": {
+        "zh": "暖白衬纸，斜上方柔光",
+        "en": "Warm white backing paper with soft light from above and to one side"
+      },
+      "pose": {
+        "zh": "侧向迈步，两腿错开，长围巾向后舒展",
+        "en": "A side-on stride, feet apart with the long scarf trailing behind"
+      },
+      "start": {
+        "zh": "双靴落在同一条基线上，围巾略微斜垂",
+        "en": "Both boots on one baseline, scarf hanging at an angle"
+      },
+      "action": {
+        "zh": "两腿绕髋点交错迈一步，围巾纸片沿纸面向后小幅摆动",
+        "en": "Pivot the legs at the hips for one step and swing the scarf pieces slightly backward in the paper plane"
+      },
+      "end": {
+        "zh": "前靴落稳，围巾收势，纸边与投影稳定",
+        "en": "Plant the front boot and settle the scarf, edges and shadows"
+      },
+      "frame": {
+        "zh": "正对纸面，围巾与靴尖全部入画",
+        "en": "square to the paper with the entire scarf and both boot tips inside the frame"
+      },
+      "camera": {
+        "zh": "垂直纸面固定俯拍，纸面与镜头平行",
+        "en": "locked overhead view parallel to the sheet"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个无五官剪纸人。棕色短发围着整片杏色空白头部，朱红长围巾、蓝绿大衣、藏青裤和姜黄短靴。哑光色纸，纸面始终平整，边缘投下薄影，不折出体积。\n场景 · 暖白衬纸，斜上方柔光\n姿态 · 侧向迈步，两腿错开，长围巾向后舒展\n全身留边，正对纸面，围巾与靴尖全部入画\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne faceless paper cutout. Short brown hair framing a blank apricot paper head, a long vermilion scarf, teal coat, navy trousers and mustard boots. Matte colored paper, flat and uncreased with thin edge shadows and no sculpted volume.\nSetting — Warm white backing paper with soft light from above and to one side\nPose — A side-on stride, feet apart with the long scarf trailing behind\nFull figure with margins, square to the paper with the entire scarf and both boot tips inside the frame\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个无五官剪纸人。棕色短发围着整片杏色空白头部，朱红长围巾、蓝绿大衣、藏青裤和姜黄短靴。哑光色纸，纸面始终平整，边缘投下薄影，不折出体积。\n场景 · 暖白衬纸，斜上方柔光\n0–1 秒 · 双靴落在同一条基线上，围巾略微斜垂。\n1–5 秒 · 两腿绕髋点交错迈一步，围巾纸片沿纸面向后小幅摆动。沿纸面平移并小角度摆动纸片，保留剪口，不能拉伸。\n5–6 秒 · 前靴落稳，围巾收势，纸边与投影稳定。\n全身留边，垂直纸面固定俯拍，纸面与镜头平行\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne faceless paper cutout. Short brown hair framing a blank apricot paper head, a long vermilion scarf, teal coat, navy trousers and mustard boots. Matte colored paper, flat and uncreased with thin edge shadows and no sculpted volume.\nSetting — Warm white backing paper with soft light from above and to one side\n0–1s — Both boots on one baseline, scarf hanging at an angle.\n1–5s — Pivot the legs at the hips for one step and swing the scarf pieces slightly backward in the paper plane. Slide and pivot flat pieces in-plane through small angles, preserving cuts without stretching.\n5–6s — Plant the front boot and settle the scarf, edges and shadows.\nFull figure with margins, locked overhead view parallel to the sheet\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M06",
+      "name": "纯色剪影",
+      "en": "Solid silhouette",
+      "src": "assets/minimal/M06.png",
+      "form": "plane",
+      "face": "blank",
+      "aliases": [
+        "剪影",
+        "影子人",
+        "黑影人",
+        "侧影",
+        "实心剪影",
+        "silhouette"
+      ],
+      "use": "片头悬念、舞台叙事",
+      "identity": {
+        "zh": "侧身持一把撑开的伞，长衣与飘带迎风，人物和伞都是深靛蓝纯色剪影",
+        "en": "A profile figure holding an open parasol with a windswept long coat and ribbon, all in solid deep indigo"
+      },
+      "medium": {
+        "zh": "轮廓内完全不透光，无纹理、明暗或分界，仅靠外缘辨形",
+        "en": "Completely opaque, with no internal textures, shading or divisions, readable only through the outer contour"
+      },
+      "perform": {
+        "zh": "用肢体外缘与负空间读动作，避免两臂与躯干重叠",
+        "en": "Tell the action with contour and negative space, keeping arms clear of the torso"
+      },
+      "scene": {
+        "zh": "明亮均匀的杏黄色背景",
+        "en": "A flat bright apricot-yellow backdrop"
+      },
+      "pose": {
+        "zh": "跨步姿态，前后腿之间留三角形空隙",
+        "en": "Wide stride with a triangular gap between the legs"
+      },
+      "start": {
+        "zh": "重心压在后脚",
+        "en": "Weight resting on the rear foot"
+      },
+      "action": {
+        "zh": "持伞向前跨一步，伞杆保持竖直，长衣与飘带向后扬起",
+        "en": "Stride once with the parasol shaft upright as the long coat and ribbon stream back"
+      },
+      "end": {
+        "zh": "外轮廓清楚分开，停稳",
+        "en": "Settle with the limb contours clearly separated"
+      },
+      "frame": {
+        "zh": "平视侧面，伞尖、飘带、鞋底都不切边",
+        "en": "side-on at body level, keeping parasol tip, ribbon and soles clear of the edges"
+      },
+      "camera": {
+        "zh": "固定侧拍，亮度不变",
+        "en": "fixed side view and constant exposure"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个纯色剪影。侧身持一把撑开的伞，长衣与飘带迎风，人物和伞都是深靛蓝纯色剪影。轮廓内完全不透光，无纹理、明暗或分界，仅靠外缘辨形。\n场景 · 明亮均匀的杏黄色背景\n姿态 · 跨步姿态，前后腿之间留三角形空隙\n全身留边，平视侧面，伞尖、飘带、鞋底都不切边\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne solid silhouette. A profile figure holding an open parasol with a windswept long coat and ribbon, all in solid deep indigo. Completely opaque, with no internal textures, shading or divisions, readable only through the outer contour.\nSetting — A flat bright apricot-yellow backdrop\nPose — Wide stride with a triangular gap between the legs\nFull figure with margins, side-on at body level, keeping parasol tip, ribbon and soles clear of the edges\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个纯色剪影。侧身持一把撑开的伞，长衣与飘带迎风，人物和伞都是深靛蓝纯色剪影。轮廓内完全不透光，无纹理、明暗或分界，仅靠外缘辨形。\n场景 · 明亮均匀的杏黄色背景\n0–1 秒 · 重心压在后脚。\n1–5 秒 · 持伞向前跨一步，伞杆保持竖直，长衣与飘带向后扬起。用肢体外缘与负空间读动作，避免两臂与躯干重叠。\n5–6 秒 · 外轮廓清楚分开，停稳。\n全身留边，固定侧拍，亮度不变\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne solid silhouette. A profile figure holding an open parasol with a windswept long coat and ribbon, all in solid deep indigo. Completely opaque, with no internal textures, shading or divisions, readable only through the outer contour.\nSetting — A flat bright apricot-yellow backdrop\n0–1s — Weight resting on the rear foot.\n1–5s — Stride once with the parasol shaft upright as the long coat and ribbon stream back. Tell the action with contour and negative space, keeping arms clear of the torso.\n5–6s — Settle with the limb contours clearly separated.\nFull figure with margins, fixed side view and constant exposure\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M07",
+      "name": "导视小人",
+      "en": "Wayfinding pictogram",
+      "src": "assets/minimal/M07.png",
+      "form": "plane",
+      "face": "blank",
+      "aliases": [
+        "导视人",
+        "指示牌小人",
+        "标识小人",
+        "图标人",
+        "公共标识",
+        "路标",
+        "pictogram",
+        "signage"
+      ],
+      "use": "公共导向、动线说明",
+      "identity": {
+        "zh": "深青色独立圆头与规整块状躯干，头身间距固定，四肢为圆角粗条",
+        "en": "Dark teal detached circular head and block torso with a fixed gap and thick round-ended limbs"
+      },
+      "medium": {
+        "zh": "高对比矢量平涂，统一圆角与网格间距",
+        "en": "High-contrast flat vector fill with consistent corner radii and grid spacing"
+      },
+      "perform": {
+        "zh": "肢体以整段转动，动作干净明确，圆头始终悬离躯干",
+        "en": "Rotate limbs as rigid segments with clear stops, keeping the head separate"
+      },
+      "scene": {
+        "zh": "薄荷绿方形底板，无文字和标志",
+        "en": "Mint-green square sign without lettering or logos"
+      },
+      "pose": {
+        "zh": "单臂指往画面右侧，双腿分开",
+        "en": "One arm pointing right with legs apart"
+      },
+      "start": {
+        "zh": "双臂自然向下",
+        "en": "Start with both arms lowered"
+      },
+      "action": {
+        "zh": "一侧手臂沿圆弧抬到水平，指明方向",
+        "en": "Lift one arm on an arc to a horizontal pointing position"
+      },
+      "end": {
+        "zh": "保持水平指向",
+        "en": "Hold the horizontal direction"
+      },
+      "frame": {
+        "zh": "正面正投影，沿网格对齐",
+        "en": "front orthographic view aligned to a grid"
+      },
+      "camera": {
+        "zh": "锁定正面视角，不改变比例尺",
+        "en": "fixed orthographic view at constant scale"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个导视小人。深青色独立圆头与规整块状躯干，头身间距固定，四肢为圆角粗条。高对比矢量平涂，统一圆角与网格间距。\n场景 · 薄荷绿方形底板，无文字和标志\n姿态 · 单臂指往画面右侧，双腿分开\n全身留边，正面正投影，沿网格对齐\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne wayfinding pictogram. Dark teal detached circular head and block torso with a fixed gap and thick round-ended limbs. High-contrast flat vector fill with consistent corner radii and grid spacing.\nSetting — Mint-green square sign without lettering or logos\nPose — One arm pointing right with legs apart\nFull figure with margins, front orthographic view aligned to a grid\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个导视小人。深青色独立圆头与规整块状躯干，头身间距固定，四肢为圆角粗条。高对比矢量平涂，统一圆角与网格间距。\n场景 · 薄荷绿方形底板，无文字和标志\n0–1 秒 · 双臂自然向下。\n1–5 秒 · 一侧手臂沿圆弧抬到水平，指明方向。肢体以整段转动，动作干净明确，圆头始终悬离躯干。\n5–6 秒 · 保持水平指向。\n全身留边，锁定正面视角，不改变比例尺\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne wayfinding pictogram. Dark teal detached circular head and block torso with a fixed gap and thick round-ended limbs. High-contrast flat vector fill with consistent corner radii and grid spacing.\nSetting — Mint-green square sign without lettering or logos\n0–1s — Start with both arms lowered.\n1–5s — Lift one arm on an arc to a horizontal pointing position. Rotate limbs as rigid segments with clear stops, keeping the head separate.\n5–6s — Hold the horizontal direction.\nFull figure with margins, fixed orthographic view at constant scale\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M08",
+      "name": "几何拼贴人",
+      "en": "Geometric collage figure",
+      "src": "assets/minimal/M08.png",
+      "form": "plane",
+      "face": "blank",
+      "aliases": [
+        "几何人",
+        "色块人",
+        "拼贴人",
+        "包豪斯小人",
+        "collage"
+      ],
+      "use": "品牌插画、音乐节视觉",
+      "identity": {
+        "zh": "实心红圆头、黑色三角躯干，红黄蓝几何色块拼成关节和四肢",
+        "en": "A solid red circular head, black triangular torso and limbs pieced together from red, yellow and blue geometric shapes"
+      },
+      "medium": {
+        "zh": "不透明色片叠压，交界处保留清楚的前后层次",
+        "en": "Opaque overlapping color pieces with clear layer order"
+      },
+      "perform": {
+        "zh": "每块色片绕连接点转动，固定数量、形状与叠放顺序",
+        "en": "Pivot each piece around its joint with fixed count, shapes and stacking order"
+      },
+      "scene": {
+        "zh": "浅粉色底板，上方留出呼吸空间",
+        "en": "Light pink backing board with generous space above"
+      },
+      "pose": {
+        "zh": "双臂呈 V 形举起，一膝弯曲，另一腿向下伸展",
+        "en": "Arms raised in a V, one knee bent and the other leg extending down"
+      },
+      "start": {
+        "zh": "各色块处于平衡位置",
+        "en": "Start with the pieces in balance"
+      },
+      "action": {
+        "zh": "躯干轻摆，左右臂依次抬到不同高度",
+        "en": "Sway the torso and raise the arms in succession to different heights"
+      },
+      "end": {
+        "zh": "停在错落构图上",
+        "en": "Hold the staggered arrangement"
+      },
+      "frame": {
+        "zh": "纸面正视，强调斜向节奏",
+        "en": "front view of the board emphasizing a diagonal rhythm"
+      },
+      "camera": {
+        "zh": "镜头正对底板，保持静止",
+        "en": "locked camera square to the backing board"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个几何拼贴人。实心红圆头、黑色三角躯干，红黄蓝几何色块拼成关节和四肢。不透明色片叠压，交界处保留清楚的前后层次。\n场景 · 浅粉色底板，上方留出呼吸空间\n姿态 · 双臂呈 V 形举起，一膝弯曲，另一腿向下伸展\n全身留边，纸面正视，强调斜向节奏\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne geometric collage figure. A solid red circular head, black triangular torso and limbs pieced together from red, yellow and blue geometric shapes. Opaque overlapping color pieces with clear layer order.\nSetting — Light pink backing board with generous space above\nPose — Arms raised in a V, one knee bent and the other leg extending down\nFull figure with margins, front view of the board emphasizing a diagonal rhythm\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个几何拼贴人。实心红圆头、黑色三角躯干，红黄蓝几何色块拼成关节和四肢。不透明色片叠压，交界处保留清楚的前后层次。\n场景 · 浅粉色底板，上方留出呼吸空间\n0–1 秒 · 各色块处于平衡位置。\n1–5 秒 · 躯干轻摆，左右臂依次抬到不同高度。每块色片绕连接点转动，固定数量、形状与叠放顺序。\n5–6 秒 · 停在错落构图上。\n全身留边，镜头正对底板，保持静止\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne geometric collage figure. A solid red circular head, black triangular torso and limbs pieced together from red, yellow and blue geometric shapes. Opaque overlapping color pieces with clear layer order.\nSetting — Light pink backing board with generous space above\n0–1s — Start with the pieces in balance.\n1–5s — Sway the torso and raise the arms in succession to different heights. Pivot each piece around its joint with fixed count, shapes and stacking order.\n5–6s — Hold the staggered arrangement.\nFull figure with margins, locked camera square to the backing board\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M09",
+      "name": "关节木偶",
+      "en": "Wooden mannequin",
+      "src": "assets/minimal/M09.png",
+      "form": "model",
+      "face": "blank",
+      "aliases": [
+        "关节人偶",
+        "木头人",
+        "木人",
+        "木偶",
+        "木质人偶",
+        "素描木人",
+        "wooden doll"
+      ],
+      "use": "姿态参考、运动教学",
+      "identity": {
+        "zh": "原木椭圆头光滑留空，分段躯干、球形关节与细长四肢",
+        "en": "A smooth blank oval wooden head, segmented trunk, ball joints and long limbs"
+      },
+      "medium": {
+        "zh": "浅色木纹沿各段生长，关节轴钉清晰，柔光下有圆润明暗",
+        "en": "Pale grain runs along each part, with visible joint pins and rounded light falloff"
+      },
+      "perform": {
+        "zh": "髋、膝和肩依次转动，支撑脚锁在地面，肢段不弯曲",
+        "en": "Rotate hips, knees and shoulders in order, keeping limb segments rigid and the supporting foot planted"
+      },
+      "scene": {
+        "zh": "淡蓝无缝背景，脚下有柔和接触影",
+        "en": "Seamless pale blue backdrop with a soft contact shadow"
+      },
+      "pose": {
+        "zh": "单足站立，另一腿向外屈膝，双臂平展",
+        "en": "Balance on one foot, opposite knee bent outward and arms spread"
+      },
+      "start": {
+        "zh": "双脚着地，膝关节放松",
+        "en": "Stand with knees unlocked"
+      },
+      "action": {
+        "zh": "重心移到一侧，另一膝缓缓外抬，双臂向两边展开",
+        "en": "Shift weight to one side, raise the opposite knee outward and spread the arms"
+      },
+      "end": {
+        "zh": "在单脚平衡姿态上静止",
+        "en": "Hold the single-leg balance"
+      },
+      "frame": {
+        "zh": "正面平视，双手远离画面边缘",
+        "en": "straight-on at torso height, hands clear of the edges"
+      },
+      "camera": {
+        "zh": "正面固定机位，所有关节始终可见",
+        "en": "straight-on locked view keeping the joints visible"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个关节木偶。原木椭圆头光滑留空，分段躯干、球形关节与细长四肢。浅色木纹沿各段生长，关节轴钉清晰，柔光下有圆润明暗。\n场景 · 淡蓝无缝背景，脚下有柔和接触影\n姿态 · 单足站立，另一腿向外屈膝，双臂平展\n全身留边，正面平视，双手远离画面边缘\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne wooden mannequin. A smooth blank oval wooden head, segmented trunk, ball joints and long limbs. Pale grain runs along each part, with visible joint pins and rounded light falloff.\nSetting — Seamless pale blue backdrop with a soft contact shadow\nPose — Balance on one foot, opposite knee bent outward and arms spread\nFull figure with margins, straight-on at torso height, hands clear of the edges\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个关节木偶。原木椭圆头光滑留空，分段躯干、球形关节与细长四肢。浅色木纹沿各段生长，关节轴钉清晰，柔光下有圆润明暗。\n场景 · 淡蓝无缝背景，脚下有柔和接触影\n0–1 秒 · 双脚着地，膝关节放松。\n1–5 秒 · 重心移到一侧，另一膝缓缓外抬，双臂向两边展开。髋、膝和肩依次转动，支撑脚锁在地面，肢段不弯曲。\n5–6 秒 · 在单脚平衡姿态上静止。\n全身留边，正面固定机位，所有关节始终可见\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne wooden mannequin. A smooth blank oval wooden head, segmented trunk, ball joints and long limbs. Pale grain runs along each part, with visible joint pins and rounded light falloff.\nSetting — Seamless pale blue backdrop with a soft contact shadow\n0–1s — Stand with knees unlocked.\n1–5s — Shift weight to one side, raise the opposite knee outward and spread the arms. Rotate hips, knees and shoulders in order, keeping limb segments rigid and the supporting foot planted.\n5–6s — Hold the single-leg balance.\nFull figure with margins, straight-on locked view keeping the joints visible\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M10",
+      "name": "折纸人",
+      "en": "Origami traveler",
+      "src": "assets/minimal/M10.png",
+      "form": "model",
+      "face": "blank",
+      "aliases": [
+        "折纸小人",
+        "纸艺人",
+        "折面人",
+        "折纸旅人",
+        "origami"
+      ],
+      "use": "旅行故事、纸艺定格",
+      "identity": {
+        "zh": "靛蓝纸帽下是米白空白折面，黄色雨披、红背包、深蓝裤靴",
+        "en": "An indigo hat over blank ivory facets, a yellow poncho, red backpack and dark blue trousers and boots"
+      },
+      "medium": {
+        "zh": "硬挺折纸，棱线清楚，面与面之间有窄阴影，折痕位置固定",
+        "en": "Stiff folded paper with crisp ridges, narrow shadows and fixed crease positions"
+      },
+      "perform": {
+        "zh": "仅沿已有折痕小幅开合，背包随躯干移动，纸片不软化",
+        "en": "Hinge subtly at existing creases, move the pack with the torso and keep panels rigid"
+      },
+      "scene": {
+        "zh": "蜜桃色底面，浅浅的落地阴影",
+        "en": "Peach ground with a faint cast shadow"
+      },
+      "pose": {
+        "zh": "侧身向左迈步，前靴翘起，雨披下摆张开",
+        "en": "In profile stepping left, front toe raised and poncho hem flared"
+      },
+      "start": {
+        "zh": "双靴错开，帽檐水平",
+        "en": "Boots staggered, brim level"
+      },
+      "action": {
+        "zh": "后脚蹬地迈出小步，雨披下摆沿折痕轻轻张开",
+        "en": "Push off the rear boot for a short step, opening the poncho hem along its folds"
+      },
+      "end": {
+        "zh": "靴底落稳，下摆合拢",
+        "en": "Settle the boot and close the hem"
+      },
+      "frame": {
+        "zh": "侧面平视，帽尖与背包轮廓完整",
+        "en": "side-on at body height with hat tip and backpack visible"
+      },
+      "camera": {
+        "zh": "平行缓跟一步，保持画面比例",
+        "en": "track slowly alongside for one step at constant scale"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个折纸人。靛蓝纸帽下是米白空白折面，黄色雨披、红背包、深蓝裤靴。硬挺折纸，棱线清楚，面与面之间有窄阴影，折痕位置固定。\n场景 · 蜜桃色底面，浅浅的落地阴影\n姿态 · 侧身向左迈步，前靴翘起，雨披下摆张开\n全身留边，侧面平视，帽尖与背包轮廓完整\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne origami traveler. An indigo hat over blank ivory facets, a yellow poncho, red backpack and dark blue trousers and boots. Stiff folded paper with crisp ridges, narrow shadows and fixed crease positions.\nSetting — Peach ground with a faint cast shadow\nPose — In profile stepping left, front toe raised and poncho hem flared\nFull figure with margins, side-on at body height with hat tip and backpack visible\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个折纸人。靛蓝纸帽下是米白空白折面，黄色雨披、红背包、深蓝裤靴。硬挺折纸，棱线清楚，面与面之间有窄阴影，折痕位置固定。\n场景 · 蜜桃色底面，浅浅的落地阴影\n0–1 秒 · 双靴错开，帽檐水平。\n1–5 秒 · 后脚蹬地迈出小步，雨披下摆沿折痕轻轻张开。仅沿已有折痕小幅开合，背包随躯干移动，纸片不软化。\n5–6 秒 · 靴底落稳，下摆合拢。\n全身留边，平行缓跟一步，保持画面比例\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne origami traveler. An indigo hat over blank ivory facets, a yellow poncho, red backpack and dark blue trousers and boots. Stiff folded paper with crisp ridges, narrow shadows and fixed crease positions.\nSetting — Peach ground with a faint cast shadow\n0–1s — Boots staggered, brim level.\n1–5s — Push off the rear boot for a short step, opening the poncho hem along its folds. Hinge subtly at existing creases, move the pack with the torso and keep panels rigid.\n5–6s — Settle the boot and close the hem.\nFull figure with margins, track slowly alongside for one step at constant scale\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M11",
+      "name": "无脸软胶人",
+      "en": "Faceless vinyl figure",
+      "src": "assets/minimal/M11.png",
+      "form": "model",
+      "face": "blank",
+      "aliases": [
+        "软胶人",
+        "软胶公仔",
+        "无脸人偶",
+        "无脸潮玩",
+        "面罩人",
+        "玩具人",
+        "vinyl toy"
+      ],
+      "use": "情绪贴纸、产品短片",
+      "identity": {
+        "zh": "橙色连帽软胶衣，纯深蓝椭圆面罩没有图案，短粗手臂和青色雨靴",
+        "en": "An orange hooded suit, plain dark navy oval visor with no markings, stubby arms and teal rain boots"
+      },
+      "medium": {
+        "zh": "圆角软胶外壳，宽柔高光，面罩只有整片色面",
+        "en": "Rounded vinyl shell with broad soft highlights and an uninterrupted visor surface"
+      },
+      "perform": {
+        "zh": "用兜帽倾角表达好奇，短臂轻摆，靴底不滑动",
+        "en": "Show curiosity through hood tilt with a small arm sway and no sliding soles"
+      },
+      "scene": {
+        "zh": "粉紫棚拍背景，左上方柔光",
+        "en": "Lilac studio with a soft upper-left light"
+      },
+      "pose": {
+        "zh": "大兜帽偏向一侧，双手低垂，两只靴子平放",
+        "en": "Oversized hood tilted sideways, arms low and both boots planted"
+      },
+      "start": {
+        "zh": "身体竖直，手臂贴近两侧",
+        "en": "Stand upright, arms low"
+      },
+      "action": {
+        "zh": "身体轻向一侧倾斜，兜帽稍后跟上，双臂自然摆开",
+        "en": "Lean gently to one side, letting the hood follow and the arms swing out"
+      },
+      "end": {
+        "zh": "保持倾斜姿势静止",
+        "en": "Hold the tilt still"
+      },
+      "frame": {
+        "zh": "正面略低机位，头脚留边",
+        "en": "slightly low frontal view with clear headroom and foot room"
+      },
+      "camera": {
+        "zh": "固定机位，不推近面罩",
+        "en": "fixed framing at a constant distance"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个无脸软胶人。橙色连帽软胶衣，纯深蓝椭圆面罩没有图案，短粗手臂和青色雨靴。圆角软胶外壳，宽柔高光，面罩只有整片色面。\n场景 · 粉紫棚拍背景，左上方柔光\n姿态 · 大兜帽偏向一侧，双手低垂，两只靴子平放\n全身留边，正面略低机位，头脚留边\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne faceless vinyl figure. An orange hooded suit, plain dark navy oval visor with no markings, stubby arms and teal rain boots. Rounded vinyl shell with broad soft highlights and an uninterrupted visor surface.\nSetting — Lilac studio with a soft upper-left light\nPose — Oversized hood tilted sideways, arms low and both boots planted\nFull figure with margins, slightly low frontal view with clear headroom and foot room\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个无脸软胶人。橙色连帽软胶衣，纯深蓝椭圆面罩没有图案，短粗手臂和青色雨靴。圆角软胶外壳，宽柔高光，面罩只有整片色面。\n场景 · 粉紫棚拍背景，左上方柔光\n0–1 秒 · 身体竖直，手臂贴近两侧。\n1–5 秒 · 身体轻向一侧倾斜，兜帽稍后跟上，双臂自然摆开。用兜帽倾角表达好奇，短臂轻摆，靴底不滑动。\n5–6 秒 · 保持倾斜姿势静止。\n全身留边，固定机位，不推近面罩\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne faceless vinyl figure. An orange hooded suit, plain dark navy oval visor with no markings, stubby arms and teal rain boots. Rounded vinyl shell with broad soft highlights and an uninterrupted visor surface.\nSetting — Lilac studio with a soft upper-left light\n0–1s — Stand upright, arms low.\n1–5s — Lean gently to one side, letting the hood follow and the arms swing out. Show curiosity through hood tilt with a small arm sway and no sliding soles.\n5–6s — Hold the tilt still.\nFull figure with margins, fixed framing at a constant distance\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M12",
+      "name": "针织背影人",
+      "en": "Knitted backpacker from behind",
+      "src": "assets/minimal/M12.png",
+      "form": "model",
+      "face": "back",
+      "aliases": [
+        "针织人",
+        "针织小人",
+        "毛线人",
+        "背包客",
+        "毛线背影",
+        "背影人",
+        "knit doll"
+      ],
+      "use": "告别片尾、旅途留白",
+      "identity": {
+        "zh": "只见红绒球帽、棕色发梢、绿色毛衣、蓝裤靴和驼色针织背包的背面",
+        "en": "Only the back of a red pom-pom hat, brown hair ends, green sweater, blue trousers and boots and a camel-colored knitted backpack"
+      },
+      "medium": {
+        "zh": "粗针织线圈清楚，帽球松软，背包贴合背部",
+        "en": "Visible chunky knit stitches, fluffy pom-pom and a backpack resting against the back"
+      },
+      "perform": {
+        "zh": "从肩膀起伏和帽球的延迟摆动读情绪，背包始终朝镜头",
+        "en": "Express feeling through shoulder movement and delayed pom-pom sway, keeping the backpack facing the camera"
+      },
+      "scene": {
+        "zh": "淡黄色柔光背景，脚边有一小片阴影",
+        "en": "Pale yellow softly lit ground with a small shadow by the boots"
+      },
+      "pose": {
+        "zh": "背向镜头，双脚分开，肩膀微微下沉",
+        "en": "Back to camera, feet apart and shoulders slightly lowered"
+      },
+      "start": {
+        "zh": "背向站定，双脚踩实",
+        "en": "Stand still from behind with both feet planted"
+      },
+      "action": {
+        "zh": "肩膀缓缓提起又松下，绒球随之轻晃",
+        "en": "Lift and lower the shoulders slowly as the pom-pom sways"
+      },
+      "end": {
+        "zh": "绒球停稳，保持原朝向",
+        "en": "Let the pom-pom settle in the same orientation"
+      },
+      "frame": {
+        "zh": "正后方平视，背包居中",
+        "en": "straight rear view at torso height, backpack centered"
+      },
+      "camera": {
+        "zh": "正后方固定镜头，始终不绕到侧面",
+        "en": "camera locked directly behind, no lateral reveal"
+      },
+      "rule": {
+        "zh": "全程只见背影，不推断正面长相，不回头、不转身，不绕拍或借反射露出正面。只靠背部姿态传情。",
+        "en": "Show the back only. Do not infer a front design. No head turn, body turn, orbit or revealing reflections. Express emotion through the back silhouette."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个针织背影人。只见红绒球帽、棕色发梢、绿色毛衣、蓝裤靴和驼色针织背包的背面。粗针织线圈清楚，帽球松软，背包贴合背部。\n场景 · 淡黄色柔光背景，脚边有一小片阴影\n姿态 · 背向镜头，双脚分开，肩膀微微下沉\n全身留边，正后方平视，背包居中\n全程只见背影，不推断正面长相，不回头、不转身，不绕拍或借反射露出正面。只靠背部姿态传情。",
+          "en": "One still image, 1:1.\nOne knitted backpacker from behind. Only the back of a red pom-pom hat, brown hair ends, green sweater, blue trousers and boots and a camel-colored knitted backpack. Visible chunky knit stitches, fluffy pom-pom and a backpack resting against the back.\nSetting — Pale yellow softly lit ground with a small shadow by the boots\nPose — Back to camera, feet apart and shoulders slightly lowered\nFull figure with margins, straight rear view at torso height, backpack centered\nShow the back only. Do not infer a front design. No head turn, body turn, orbit or revealing reflections. Express emotion through the back silhouette."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个针织背影人。只见红绒球帽、棕色发梢、绿色毛衣、蓝裤靴和驼色针织背包的背面。粗针织线圈清楚，帽球松软，背包贴合背部。\n场景 · 淡黄色柔光背景，脚边有一小片阴影\n0–1 秒 · 背向站定，双脚踩实。\n1–5 秒 · 肩膀缓缓提起又松下，绒球随之轻晃。从肩膀起伏和帽球的延迟摆动读情绪，背包始终朝镜头。\n5–6 秒 · 绒球停稳，保持原朝向。\n全身留边，正后方固定镜头，始终不绕到侧面\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。全程只见背影，不推断正面长相，不回头、不转身，不绕拍或借反射露出正面。只靠背部姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne knitted backpacker from behind. Only the back of a red pom-pom hat, brown hair ends, green sweater, blue trousers and boots and a camel-colored knitted backpack. Visible chunky knit stitches, fluffy pom-pom and a backpack resting against the back.\nSetting — Pale yellow softly lit ground with a small shadow by the boots\n0–1s — Stand still from behind with both feet planted.\n1–5s — Lift and lower the shoulders slowly as the pom-pom sways. Express feeling through shoulder movement and delayed pom-pom sway, keeping the backpack facing the camera.\n5–6s — Let the pom-pom settle in the same orientation.\nFull figure with margins, camera locked directly behind, no lateral reveal\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Show the back only. Do not infer a front design. No head turn, body turn, orbit or revealing reflections. Express emotion through the back silhouette."
+        }
+      }
+    },
+    {
+      "id": "M13",
+      "name": "灯泡头",
+      "en": "Lightbulb figure",
+      "src": "assets/minimal/M13.png",
+      "form": "symbol",
+      "face": "blank",
+      "aliases": [
+        "灯泡人",
+        "灯泡脑袋",
+        "灯头人",
+        "物件头",
+        "物体头",
+        "bulb head"
+      ],
+      "use": "灵感时刻、科普片头",
+      "identity": {
+        "zh": "整颗暖光磨砂灯泡作头部，银色螺口接深蓝西装，姜黄鞋",
+        "en": "A glowing warm frosted bulb for a head, silver screw base, navy suit and mustard shoes"
+      },
+      "medium": {
+        "zh": "雾面玻璃透光均匀，银色金属有细窄亮边，西装保留织纹",
+        "en": "Even light through frosted glass, narrow highlights on silver metal and a woven suit"
+      },
+      "perform": {
+        "zh": "靠挺胸与亮度缓变传情，螺口与衣领连在一起，灯泡表面无图案",
+        "en": "Use chest lift and a gradual brightness change, keeping socket and collar joined and glass unmarked"
+      },
+      "scene": {
+        "zh": "暮蓝色无缝背景，灯泡周围有暖光晕",
+        "en": "Twilight blue backdrop with a warm halo around the bulb"
+      },
+      "pose": {
+        "zh": "双手叉腰，胸口挺起，双腿交叉迈步",
+        "en": "Hands on hips, chest lifted and legs crossed in a stride"
+      },
+      "start": {
+        "zh": "灯光温和，双手叉腰",
+        "en": "Soft glow, hands on hips"
+      },
+      "action": {
+        "zh": "挺起胸口向前跨一小步，灯光随动作平滑增强",
+        "en": "Lift the chest for a short forward step as the glow rises gradually"
+      },
+      "end": {
+        "zh": "双脚站稳，亮度停在柔和暖调",
+        "en": "Stand firmly with a steady warm glow"
+      },
+      "frame": {
+        "zh": "平视居中，灯泡光晕完整",
+        "en": "centered at body height, with room around the halo"
+      },
+      "camera": {
+        "zh": "固定机位并锁定曝光",
+        "en": "stationary camera with locked exposure"
+      },
+      "rule": {
+        "zh": "头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+        "en": "Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个灯泡头。整颗暖光磨砂灯泡作头部，银色螺口接深蓝西装，姜黄鞋。雾面玻璃透光均匀，银色金属有细窄亮边，西装保留织纹。\n场景 · 暮蓝色无缝背景，灯泡周围有暖光晕\n姿态 · 双手叉腰，胸口挺起，双腿交叉迈步\n全身留边，平视居中，灯泡光晕完整\n头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One still image, 1:1.\nOne lightbulb figure. A glowing warm frosted bulb for a head, silver screw base, navy suit and mustard shoes. Even light through frosted glass, narrow highlights on silver metal and a woven suit.\nSetting — Twilight blue backdrop with a warm halo around the bulb\nPose — Hands on hips, chest lifted and legs crossed in a stride\nFull figure with margins, centered at body height, with room around the halo\nKeep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个灯泡头。整颗暖光磨砂灯泡作头部，银色螺口接深蓝西装，姜黄鞋。雾面玻璃透光均匀，银色金属有细窄亮边，西装保留织纹。\n场景 · 暮蓝色无缝背景，灯泡周围有暖光晕\n0–1 秒 · 灯光温和，双手叉腰。\n1–5 秒 · 挺起胸口向前跨一小步，灯光随动作平滑增强。靠挺胸与亮度缓变传情，螺口与衣领连在一起，灯泡表面无图案。\n5–6 秒 · 双脚站稳，亮度停在柔和暖调。\n全身留边，固定机位并锁定曝光\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。头部始终空白，不添加眼、眉、鼻、嘴或表情符号。只用姿态传情。",
+          "en": "One continuous 6-second shot, 1:1.\nOne lightbulb figure. A glowing warm frosted bulb for a head, silver screw base, navy suit and mustard shoes. Even light through frosted glass, narrow highlights on silver metal and a woven suit.\nSetting — Twilight blue backdrop with a warm halo around the bulb\n0–1s — Soft glow, hands on hips.\n1–5s — Lift the chest for a short forward step as the glow rises gradually. Use chest lift and a gradual brightness change, keeping socket and collar joined and glass unmarked.\n5–6s — Stand firmly with a steady warm glow.\nFull figure with margins, stationary camera with locked exposure\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep the head completely blank. Add no eyes, brows, nose, mouth or expression marks. Convey feeling through posture alone."
+        }
+      }
+    },
+    {
+      "id": "M14",
+      "name": "纸箱人",
+      "en": "Cardboard box figure",
+      "src": "assets/minimal/M14.png",
+      "form": "symbol",
+      "face": "dots",
+      "aliases": [
+        "纸盒人",
+        "纸箱小人",
+        "箱子人",
+        "瓦楞纸人",
+        "物件头",
+        "箱子头",
+        "box head"
+      ],
+      "use": "快递品牌、问候动画",
+      "identity": {
+        "zh": "大方纸箱头、顶面封箱胶带、两粒黑点眼，橙围巾和短纸板四肢",
+        "en": "An oversized box head sealed with tape on top, two black dot eyes, orange scarf and short cardboard limbs"
+      },
+      "medium": {
+        "zh": "牛皮纸哑面与瓦楞切边清晰，围巾带柔软织纹",
+        "en": "Matte kraft board with exposed corrugated edges and a soft woven scarf"
+      },
+      "perform": {
+        "zh": "纸板关节分段摆动，箱体保持直角，围巾略有滞后",
+        "en": "Swing rigid board segments at their joins with a delayed scarf motion, keeping box corners square"
+      },
+      "scene": {
+        "zh": "薄荷色背景和柔软的地面阴影",
+        "en": "Mint background and a soft floor shadow"
+      },
+      "pose": {
+        "zh": "一只短臂举起，另一只下垂，一脚向前抬",
+        "en": "One short arm raised and the other lowered, one foot lifted forward"
+      },
+      "start": {
+        "zh": "两脚落地，纸箱头居中",
+        "en": "Feet grounded with box head centered"
+      },
+      "action": {
+        "zh": "迈一小步，抬起一只纸板手臂打招呼，围巾向后摆",
+        "en": "Take a small step and lift a cardboard arm in greeting as the scarf trails"
+      },
+      "end": {
+        "zh": "手臂停在半空，围巾垂落",
+        "en": "Hold the arm up as the scarf settles"
+      },
+      "frame": {
+        "zh": "斜前方略俯，露出箱顶胶带",
+        "en": "slightly elevated three-quarter front view showing the tape"
+      },
+      "camera": {
+        "zh": "镜头保持同一斜前方视角",
+        "en": "fixed three-quarter front view"
+      },
+      "rule": {
+        "zh": "仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+        "en": "Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个纸箱人。大方纸箱头、顶面封箱胶带、两粒黑点眼，橙围巾和短纸板四肢。牛皮纸哑面与瓦楞切边清晰，围巾带柔软织纹。\n场景 · 薄荷色背景和柔软的地面阴影\n姿态 · 一只短臂举起，另一只下垂，一脚向前抬\n全身留边，斜前方略俯，露出箱顶胶带\n仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One still image, 1:1.\nOne cardboard box figure. An oversized box head sealed with tape on top, two black dot eyes, orange scarf and short cardboard limbs. Matte kraft board with exposed corrugated edges and a soft woven scarf.\nSetting — Mint background and a soft floor shadow\nPose — One short arm raised and the other lowered, one foot lifted forward\nFull figure with margins, slightly elevated three-quarter front view showing the tape\nKeep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个纸箱人。大方纸箱头、顶面封箱胶带、两粒黑点眼，橙围巾和短纸板四肢。牛皮纸哑面与瓦楞切边清晰，围巾带柔软织纹。\n场景 · 薄荷色背景和柔软的地面阴影\n0–1 秒 · 两脚落地，纸箱头居中。\n1–5 秒 · 迈一小步，抬起一只纸板手臂打招呼，围巾向后摆。纸板关节分段摆动，箱体保持直角，围巾略有滞后。\n5–6 秒 · 手臂停在半空，围巾垂落。\n全身留边，镜头保持同一斜前方视角\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One continuous 6-second shot, 1:1.\nOne cardboard box figure. An oversized box head sealed with tape on top, two black dot eyes, orange scarf and short cardboard limbs. Matte kraft board with exposed corrugated edges and a soft woven scarf.\nSetting — Mint background and a soft floor shadow\n0–1s — Feet grounded with box head centered.\n1–5s — Take a small step and lift a cardboard arm in greeting as the scarf trails. Swing rigid board segments at their joins with a delayed scarf motion, keeping box corners square.\n5–6s — Hold the arm up as the scarf settles.\nFull figure with margins, fixed three-quarter front view\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        }
+      }
+    },
+    {
+      "id": "M15",
+      "name": "点眼团子",
+      "en": "Dot-eyed dumpling",
+      "src": "assets/minimal/M15.png",
+      "form": "symbol",
+      "face": "dots",
+      "aliases": [
+        "团子",
+        "两点眼团子",
+        "豆豆眼团子",
+        "团子精灵",
+        "糯米团",
+        "blob",
+        "dumpling"
+      ],
+      "use": "轻快动效、治愈贴纸",
+      "identity": {
+        "zh": "薄荷绿色圆团，两粒深色椭圆点眼，底部只有两只小脚，无手无臂",
+        "en": "A rounded mint-green mound with two dark oval dot eyes and only two tiny feet, no hands or arms"
+      },
+      "medium": {
+        "zh": "细绒哑面，边缘柔软，体积饱满",
+        "en": "Fine fuzzy matte surface, soft edges and plump volume"
+      },
+      "perform": {
+        "zh": "仅用小脚蹬地，整体轻弹，落地时重心下沉，不长手臂",
+        "en": "Push off with the tiny feet for a small bounce and lower the center of mass on landing, never adding arms"
+      },
+      "scene": {
+        "zh": "桃色背景，地面有柔和椭圆投影",
+        "en": "Peach setting with a soft oval ground shadow"
+      },
+      "pose": {
+        "zh": "身体微斜悬在空中，小脚与投影之间有间隙",
+        "en": "Body tilted slightly in the air with space between the feet and their shadow"
+      },
+      "start": {
+        "zh": "双脚踩地，重心降低",
+        "en": "Begin grounded with a low center of mass"
+      },
+      "action": {
+        "zh": "两脚蹬地轻跳，沿小弧线落回原处",
+        "en": "Push off with both feet for one soft hop in a short arc back to the same spot"
+      },
+      "end": {
+        "zh": "两脚落稳，身体轻轻回正",
+        "en": "Land on both feet and settle upright"
+      },
+      "frame": {
+        "zh": "正面低机位，保留脚下投影",
+        "en": "low frontal view including the shadow"
+      },
+      "camera": {
+        "zh": "低机位静止，起落始终入画",
+        "en": "locked low view covering the entire hop"
+      },
+      "rule": {
+        "zh": "仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+        "en": "Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个点眼团子。薄荷绿色圆团，两粒深色椭圆点眼，底部只有两只小脚，无手无臂。细绒哑面，边缘柔软，体积饱满。\n场景 · 桃色背景，地面有柔和椭圆投影\n姿态 · 身体微斜悬在空中，小脚与投影之间有间隙\n全身留边，正面低机位，保留脚下投影\n仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One still image, 1:1.\nOne dot-eyed dumpling. A rounded mint-green mound with two dark oval dot eyes and only two tiny feet, no hands or arms. Fine fuzzy matte surface, soft edges and plump volume.\nSetting — Peach setting with a soft oval ground shadow\nPose — Body tilted slightly in the air with space between the feet and their shadow\nFull figure with margins, low frontal view including the shadow\nKeep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个点眼团子。薄荷绿色圆团，两粒深色椭圆点眼，底部只有两只小脚，无手无臂。细绒哑面，边缘柔软，体积饱满。\n场景 · 桃色背景，地面有柔和椭圆投影\n0–1 秒 · 双脚踩地，重心降低。\n1–5 秒 · 两脚蹬地轻跳，沿小弧线落回原处。仅用小脚蹬地，整体轻弹，落地时重心下沉，不长手臂。\n5–6 秒 · 两脚落稳，身体轻轻回正。\n全身留边，低机位静止，起落始终入画\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One continuous 6-second shot, 1:1.\nOne dot-eyed dumpling. A rounded mint-green mound with two dark oval dot eyes and only two tiny feet, no hands or arms. Fine fuzzy matte surface, soft edges and plump volume.\nSetting — Peach setting with a soft oval ground shadow\n0–1s — Begin grounded with a low center of mass.\n1–5s — Push off with both feet for one soft hop in a short arc back to the same spot. Push off with the tiny feet for a small bounce and lower the center of mass on landing, never adding arms.\n5–6s — Land on both feet and settle upright.\nFull figure with margins, locked low view covering the entire hop\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        }
+      }
+    },
+    {
+      "id": "M16",
+      "name": "幽灵猫",
+      "en": "Ghost cat",
+      "src": "assets/minimal/M16.png",
+      "form": "symbol",
+      "face": "dots",
+      "aliases": [
+        "小幽灵",
+        "猫幽灵",
+        "幽灵小猫",
+        "布偶猫",
+        "幽灵猫咪",
+        "幽灵布",
+        "ghost kitty"
+      ],
+      "use": "奇幻片头、悬浮动效",
+      "identity": {
+        "zh": "白布罩出两只尖耳，两粒黑圆点眼，画面左侧仅一条上弯猫尾，波浪下摆，无脚爪与胡须",
+        "en": "A white drape with two pointed ears, two black dot eyes, a single upcurled tail on screen left and a wavy hem, no feet, paws or whiskers"
+      },
+      "medium": {
+        "zh": "柔软细织白布，褶间柔影，底部离地",
+        "en": "Fine white woven cloth with soft shadows in the folds, floating clear of the floor"
+      },
+      "perform": {
+        "zh": "整体悬浮，衣摆和尾尖稍后跟随，耳尖与眼距固定",
+        "en": "Float as one mass, letting the hem and tail tip lag slightly with fixed ear tips and eye spacing"
+      },
+      "scene": {
+        "zh": "淡紫色背景，下方有一枚模糊投影",
+        "en": "Lavender backdrop with a diffuse shadow below"
+      },
+      "pose": {
+        "zh": "身体悬空略向右倾，尾尖朝上，波浪下摆展开",
+        "en": "Floating with a slight right tilt, tail tip up and scalloped hem spread"
+      },
+      "start": {
+        "zh": "保持离地悬浮",
+        "en": "Hover above the ground"
+      },
+      "action": {
+        "zh": "缓慢上浮一小段，衣摆轻荡，尾尖随之向上卷",
+        "en": "Drift slightly upward as the hem ripples and tail tip curls higher"
+      },
+      "end": {
+        "zh": "悬停，布褶渐渐静止",
+        "en": "Hover still as the folds settle"
+      },
+      "frame": {
+        "zh": "正面略偏右，为左侧猫尾留白",
+        "en": "front view offset slightly right with space for the tail on the left"
+      },
+      "camera": {
+        "zh": "固定镜头，离地投影始终可见",
+        "en": "locked camera keeping the ground shadow visible"
+      },
+      "rule": {
+        "zh": "仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+        "en": "Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+      },
+      "prompts": {
+        "image": {
+          "zh": "1:1 单张定格画面。\n单个幽灵猫。白布罩出两只尖耳，两粒黑圆点眼，画面左侧仅一条上弯猫尾，波浪下摆，无脚爪与胡须。柔软细织白布，褶间柔影，底部离地。\n场景 · 淡紫色背景，下方有一枚模糊投影\n姿态 · 身体悬空略向右倾，尾尖朝上，波浪下摆展开\n全身留边，正面略偏右，为左侧猫尾留白\n仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One still image, 1:1.\nOne ghost cat. A white drape with two pointed ears, two black dot eyes, a single upcurled tail on screen left and a wavy hem, no feet, paws or whiskers. Fine white woven cloth with soft shadows in the folds, floating clear of the floor.\nSetting — Lavender backdrop with a diffuse shadow below\nPose — Floating with a slight right tilt, tail tip up and scalloped hem spread\nFull figure with margins, front view offset slightly right with space for the tail on the left\nKeep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        },
+        "video": {
+          "zh": "1:1，6 秒单镜头。\n单个幽灵猫。白布罩出两只尖耳，两粒黑圆点眼，画面左侧仅一条上弯猫尾，波浪下摆，无脚爪与胡须。柔软细织白布，褶间柔影，底部离地。\n场景 · 淡紫色背景，下方有一枚模糊投影\n0–1 秒 · 保持离地悬浮。\n1–5 秒 · 缓慢上浮一小段，衣摆轻荡，尾尖随之向上卷。整体悬浮，衣摆和尾尖稍后跟随，耳尖与眼距固定。\n5–6 秒 · 悬停，布褶渐渐静止。\n全身留边，固定镜头，离地投影始终可见\n逐帧保持比例、材质与部件数量，不闪烁、不变形、不增生肢体。仅留两枚固定点眼，保持大小、间距和颜色，不闭合、不变形，不补眉鼻嘴。情绪只靠体态表达。",
+          "en": "One continuous 6-second shot, 1:1.\nOne ghost cat. A white drape with two pointed ears, two black dot eyes, a single upcurled tail on screen left and a wavy hem, no feet, paws or whiskers. Fine white woven cloth with soft shadows in the folds, floating clear of the floor.\nSetting — Lavender backdrop with a diffuse shadow below\n0–1s — Hover above the ground.\n1–5s — Drift slightly upward as the hem ripples and tail tip curls higher. Float as one mass, letting the hem and tail tip lag slightly with fixed ear tips and eye spacing.\n5–6s — Hover still as the folds settle.\nFull figure with margins, locked camera keeping the ground shadow visible\nKeep proportions, material and part count fixed across frames. No flicker, morphing or extra limbs. Keep exactly two fixed dot eyes, constant in size, spacing and color. They never close or change shape. Add no brows, nose or mouth. Express emotion by pose alone."
+        }
+      }
+    }
+  ],
+  "expressions": {
+    "src": "assets/minimal/poses.png",
+    "guide": "左列 M01，右列 M05。从上到下依次是期待、失落和欢呼。对照图用于读姿态，生成时请只附选中角色的单图。",
+    "rows": [
+      {
+        "name": "期待",
+        "M01": {
+          "zh": "双手背到身后，身体前倾，脚跟略微抬起",
+          "en": "Bring both hands behind the back, lean forward and lift the heels slightly"
+        },
+        "M05": {
+          "zh": "双手背到身后，身体前倾，脚跟略微抬起，围巾向后平展",
+          "en": "Bring both hands behind the back, lean forward and lift the heels slightly as the scarf streams horizontally behind"
+        }
+      },
+      {
+        "name": "失落",
+        "M01": {
+          "zh": "低头弓背，双臂自然下垂，双膝微弯",
+          "en": "Lower the head, round the back, let both arms hang and soften the knees"
+        },
+        "M05": {
+          "zh": "低头弓背，双臂自然下垂，双膝微弯，围巾贴背垂落",
+          "en": "Lower the head, round the back, let both arms hang and soften the knees as the scarf hangs down along the back"
+        }
+      },
+      {
+        "name": "欢呼",
+        "M01": {
+          "zh": "双脚蹬地跃起，双臂打开成 V 形，双腿前后分开",
+          "en": "Spring upward, open both arms into a V and split the legs front to back"
+        },
+        "M05": {
+          "zh": "双脚蹬地跃起，双臂打开成 V 形，双腿前后分开，围巾向后扬起",
+          "en": "Spring upward, open both arms into a V and split the legs front to back as the scarf lifts behind"
+        }
+      }
+    ]
+  }
+}
